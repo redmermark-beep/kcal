@@ -2745,7 +2745,7 @@ body.bal-open .tip4,li.editing .tip4{display:none}
 /* ================= Measure and the glass panels (26 Dec, canvas «Measure · финал» + 13 / 15) ================= */
 .mn{font-family:var(--mono);font-size:.94em;letter-spacing:-.02em}
 #secMeasure .m6,.m6-pg,.m6-full,.sheet.gs{font:510 15px/20px var(--sans);letter-spacing:-.15px;color:#111115;-webkit-tap-highlight-color:transparent}
-.m6 button,.m6-pg button,.m6-full button,.sheet.gs button:where(:not(.nu-pick *)){font:inherit;letter-spacing:inherit;color:inherit;border:0;background:none;padding:0;margin:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.m6 button,.m6-pg button,.m6-full button,.sheet.gs button:where(:not(.nu-pick *):not(.pl-w *)){font:inherit;letter-spacing:inherit;color:inherit;border:0;background:none;padding:0;margin:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .m6{margin:0 -16px;padding:24px 0 110px}
 .m6-n{display:flex;align-items:baseline;padding-left:24px;height:72px;white-space:nowrap}
 .m6-n b,.gs-r .nv b{font:600 72px/72px var(--mono);letter-spacing:-3.6px}.m6-n b i,.gs-r .nv b i{font-style:normal;font-size:43px;letter-spacing:-2.2px}
@@ -2844,6 +2844,75 @@ html:has(.sheet.ps.show) .scrim.show{background:transparent}html:has(.sheet.ps.s
 .m6-full{position:fixed;inset:0;z-index:29;background:#f6f6fa;opacity:0;transition:opacity .28s;display:flex;flex-direction:column;box-sizing:border-box;padding:calc(var(--sat,env(safe-area-inset-top,0px)) + 16px) 16px calc(var(--f31-tb) + 91px)}.m6-full.show{opacity:1}
 .m6-full>*{width:100%;max-width:430px;margin-left:auto;margin-right:auto}.m6-full .gs-h{padding:0 10px;box-sizing:border-box}.m6-full .gs-r{flex:1;min-height:0;height:auto}.m6-full.typ .gs-r{flex:none;height:170px;margin-top:20px}.m6-full.typ .gs-pad{margin-top:auto}.m6-full.typ .gs-r .nv{left:8px}.m6-full.typ .gs-r .ls{left:10px}
 body.m6-fs{overflow:hidden}
+/* ================= Budget, Nutrients, Settings, popups (26 Dec, the same language as Measure) ================= */
+html body #secBudget,html body #secNut,html body #secSettings,html body.gr.ma #secBudget,html body.gr.ma #secNut,html body.gr.ma #secSettings,body.lk-new.gr.ma #secNut{padding:0!important}
+html body.tab-nutrients #app header.plan,html body.tab-budget #app header.plan,html body.tab-settings #app header.plan{display:none!important}
+.m7{font:510 15px/20px var(--sans);letter-spacing:-.15px;color:#111115;-webkit-tap-highlight-color:transparent;padding-top:0!important}
+.m7-h{display:flex;align-items:center;justify-content:space-between;height:20px;margin:calc(var(--sat,env(safe-area-inset-top,0px)) + 16px) 26px 24px;white-space:nowrap}
+.m7-h .t{display:flex;align-items:center;gap:8px;min-width:0;position:relative}.m7-h .t span{overflow:hidden;text-overflow:ellipsis}.m7-h .t svg{flex:none}.m7-h button::after{content:"";position:absolute;inset:-12px}
+.m7-h .r{position:relative;display:flex;align-items:center;gap:6px;color:rgba(60,60,67,.78)!important}.m7-h .r.ic{color:#111115!important}
+.m6-n b.big{word-spacing:-24px}.m6-n.s b{font-size:56px;letter-spacing:-2.8px}.m6-n.s b i{font-size:34px}
+.m7 .rd,.m6-pg .rd{color:#d02c2a}.m7 .bl,.m6-pg .bl{color:#2669ed}.m6-l em b.rd{color:#d02c2a}
+.m6-a>div small,.m6-a>div span{overflow:hidden;text-overflow:ellipsis}.m6-a>div{padding-right:10px}
+.m7-c{display:flex;justify-content:space-between;margin:28px 26px 6px;color:#111115}.m7-c em{font:400 13px/20px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78)}.m7 .m7-c button{color:rgba(60,60,67,.78);position:relative}.m7-c button::after{content:"";position:absolute;inset:-12px}
+/* budget */
+.bu-b{display:flex;gap:2px;height:8px;margin:26px 26px 0}.bu-b i{min-width:2px;border-radius:2px;background:rgba(118,118,128,.24)}.bu-b i.on{background:#111115}.bu-b i:first-child{border-radius:4px 2px 2px 4px}.bu-b i:last-child{border-radius:2px 4px 4px 2px}
+.bu-l{margin-top:22px}.m7-c+.bu-l{margin-top:0}
+.bu-r{display:flex;height:56px;padding:0 26px;align-items:stretch}.m7 .bu-r .m{flex:1;min-width:0;display:flex;align-items:center;gap:14px;text-align:left}.bu-r .m span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bu-r small{display:block;margin-top:2px;font:400 12px/16px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78)}
+.bu-r .m i{flex:none;width:24px;height:24px;box-sizing:border-box;border-radius:12px;border:1.5px solid rgba(60,60,67,.3);display:flex;align-items:center;justify-content:center;transition:background-color .2s,border-color .2s,transform .35s var(--spring)}.bu-r .m i svg{width:14px;height:14px;opacity:0}.bu-r .m:active i{transform:scale(.86)}
+.bu-r.on .m i{background:#111115;border-color:#111115}.bu-r.on .m i svg{opacity:1}.bu-r.on .m span,.bu-r.on .m small,.m7 .bu-r.on .p{color:rgba(60,60,67,.6)}
+.m7 .bu-r .p{flex:none;min-width:64px;padding-left:16px;text-align:right;font:600 14px/20px var(--mono);letter-spacing:0}.m7 .bu-r .p.add{font:510 15px/20px var(--sans);letter-spacing:-.15px;color:#2669ed}
+/* nutrients */
+.nu-b{position:relative;display:flex;gap:12px;margin:18px 26px 0;height:186px;align-items:flex-end;touch-action:pan-y;-webkit-user-select:none;user-select:none;cursor:pointer}
+.nu-b em{position:absolute;left:-26px;right:-26px;bottom:131px;height:0;border-top:1px solid rgba(17,17,21,.12)}.nu-b em::after{content:"100%";position:absolute;right:26px;top:-18px;font:400 12px/14px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78)}
+.nu-b .g{min-width:0}.nu-b .g div{display:flex;align-items:flex-end;gap:2px;height:160px}.nu-b .g i{flex:1;min-width:0;border-radius:2.5px;background:#2669ed;transition:opacity .15s}.nu-b .g i.ok{background:#111115}.nu-b .g i.over{background:#d02c2a}.nu-b .g i.nd{background:rgba(60,60,67,.24)}
+.nu-b .g:last-child span{direction:rtl}.nu-b.scr .g i{opacity:.25}.nu-b.scr .g i.sel{opacity:1}
+.nu-b .g span{display:block;margin-top:8px;font:400 12px/16px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78);white-space:nowrap}
+.m6-pg .m7-n{display:grid;grid-template-columns:1fr 72px 56px;align-items:center;gap:10px;width:100%;height:44px;padding:0 26px;text-align:left;white-space:nowrap}.m7-n span{overflow:hidden;text-overflow:ellipsis}
+.m7-n i{height:4px;border-radius:2px;background:rgba(118,118,128,.16);overflow:hidden}.m7-n i u{display:block;height:4px;border-radius:2px;background:#2669ed}.m7-n.ok i u{background:#111115}.m7-n.over i u{background:#d02c2a}.m7-n em{font:600 13px/20px var(--mono);letter-spacing:0;font-style:normal;text-align:right}.m7-n.over em{color:#d02c2a}
+.m7-n.nd span{color:rgba(60,60,67,.78)}.m7-n.nd i{opacity:0}.m7-n.nd em{font:400 12px/20px var(--sans);color:rgba(60,60,67,.78)}
+.m7-n:active,.m7-g:active,button.m7-f:active,.bu-r .p:active{opacity:.5}
+.m6-pg .m7-g{display:grid;grid-template-columns:1fr auto;gap:10px 12px;width:100%;padding:14px 26px;text-align:left}.m7-g em{font:400 13px/20px var(--sans);letter-spacing:0;font-style:normal;color:rgba(60,60,67,.78)}.m7-g em b{font:600 13px/20px var(--mono);color:#111115}.m7-g.over em b{color:#d02c2a}
+.m7-g i,.m7-w{position:relative;height:6px;border-radius:3px;background:rgba(118,118,128,.16)}.m7-g i{grid-column:1/3}.m7-g i u,.m7-w u{display:block;height:6px;border-radius:3px;background:#111115}.m7-g.over u,.m7-w.over u{background:#d02c2a}.m7-w.short u{background:#2669ed}.m7-g i::after,.m7-w::after{content:"";position:absolute;left:66.67%;top:-4px;width:2px;height:14px;margin-left:-1px;border-radius:1px;background:#111115;box-shadow:0 0 0 2px #f6f6fa}
+.m7-w{margin:30px 26px 0}
+.m7-f{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;padding:0 26px;white-space:nowrap}.m6-pg button.m7-f{width:100%;padding:0 26px;text-align:left}.m7-f span{overflow:hidden;text-overflow:ellipsis}.m7-f em{font:600 13px/20px var(--mono);letter-spacing:0;font-style:normal}.m7-f em.bl,.m6-pg .m7-f button{font:510 15px/20px var(--sans);letter-spacing:-.15px;color:#2669ed;height:44px;display:flex;align-items:center}
+.m7-t{margin:22px 26px 0;font-weight:400;color:rgba(60,60,67,.86);line-height:22px}.m7-t p{margin:0 0 12px}.m7-t b{font-weight:510;color:#111115;margin-right:4px}.m7-t b.bl{color:#2669ed}.m7-t b.rd{color:#d02c2a}
+.m7-q{display:flex;align-items:center;gap:8px;height:44px;margin:0 16px;padding:0 14px;border-radius:22px;background:rgba(118,118,128,.12);color:rgba(60,60,67,.78)}.m7-q input{flex:1;min-width:0;border:0;background:none;outline:0;padding:0;font:510 16px/20px var(--sans);letter-spacing:-.2px;color:#111115;caret-color:#2669ed}.m7-q input::placeholder{color:rgba(60,60,67,.6);opacity:1}
+.m7-i .rc{height:64px!important;grid-template-columns:1fr auto!important;gap:12px}.m7-i .rc>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.m6-r.m7-i small{display:block;margin-top:2px;font:400 12px/16px var(--sans);overflow:hidden;text-overflow:ellipsis}.m7-i em{font-style:normal;color:#2669ed}.m7-i em.q{font:400 13px/20px var(--sans);letter-spacing:0}
+.m7-i.sw em{opacity:0}
+/* settings */
+.m7-h+.m6-ls{margin-top:0}.m6-ls+.m6-ls{margin-top:28px}#secSettings .m6-l em{overflow:visible}.m6-l.m7-tg .swt{margin-left:auto;flex:none}
+.m7-ft{margin:24px 26px 0;font:400 13px/18px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78)}
+.m7-lab{padding:0 26px}.m7-lab .ml-r,.m7-lab .ml-demo{border:0!important;box-shadow:none!important}.m7-lab .ml-r::before,.m7-lab .ml-r::after{display:none!important}.m7-lab button{font:510 15px/20px var(--sans)}
+/* text scrolls away under a soft edge, not through the clock */
+#edge7{position:fixed;z-index:12;left:0;right:0;top:0;height:calc(var(--sat,env(safe-area-inset-top,0px)) + 14px);background:linear-gradient(to top,rgba(246,246,250,0),#f6f6fa 18px);pointer-events:none;display:none}
+body.tab-budget #edge7,body.tab-nutrients #edge7,body.tab-settings #edge7,body.tab-measure #edge7{display:block}
+.m6-pg .m6-bar{position:sticky;top:calc(var(--sat,env(safe-area-inset-top,0px)) + 4px);z-index:4}.m6-pg .m6-bar::before{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:-10px;height:calc(var(--sat,env(safe-area-inset-top,0px)) + 62px);background:linear-gradient(to top,rgba(246,246,250,0),#f6f6fa 16px);pointer-events:none}
+/* panels */
+.sheet.gs .gs-in{display:block;width:100%;box-sizing:border-box;margin:18px 0 6px;padding:0;border:0;background:none;outline:0;font:510 26px/34px var(--sans);letter-spacing:-.5px;color:#111115;caret-color:#2669ed;border-radius:0}.sheet.gs .gs-in::placeholder{color:rgba(60,60,67,.36);opacity:1}
+.sheet.gs .gs-sg{overflow-x:auto;scrollbar-width:none}.gs-sg::-webkit-scrollbar{display:none}.sheet.gs .gs-sg button{flex:none;white-space:nowrap}@media(max-width:350px){.sheet.gs .gs-sg button{padding:0 11px}.sheet.pd .pd-mc.four b{font-size:20px}}
+.gs-tx{margin:10px 0 4px;font:400 15px/21px var(--sans);letter-spacing:-.15px;color:rgba(60,60,67,.86)}.gs-b .ok.red{background:#d02c2a!important}
+.sheet.gs .gs-b .gr2{background:rgba(118,118,128,.12);flex:1}
+.gs-rs{margin:14px 0 0;max-height:min(352px,calc(100dvh - 360px));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}.gs-rs::-webkit-scrollbar{display:none}.gs-rw{display:flex}.sheet.gs .gs-rw button{display:flex;align-items:center;gap:8px;flex:1;min-width:0;height:44px;text-align:left;white-space:nowrap}.gs-rw em{margin-left:auto;font:400 15px/20px var(--sans);font-style:normal;color:rgba(60,60,67,.78);overflow:hidden;text-overflow:ellipsis}.gs-rw svg{flex:none;color:rgba(60,60,67,.78)}.sheet.gs .gs-rw .x{flex:0 0 36px;justify-content:flex-end}.sheet.gs .bl{color:#2669ed}
+.sheet.pd:has(.ps-title:focus) .pd-r,.sheet.pd:has(.ps-title:focus) .pd-mc.four,.sheet.pd:has(.ps-title:focus) .gt-l{display:none}html body .sheet.pd:has(.ps-title:focus){height:auto}.sheet.pd:has(.ps-title:focus) .gs-b{margin-top:20px}
+.sheet.pd .pd-r .two{height:52px}.sheet.pd .pd-r small{display:block;font:400 12px/16px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78)}.sheet.pd .pd-r small.rd{color:#d02c2a}
+.sheet.gs .grab{display:none}
+/* plans and goals */
+.sheet.gs .pl-list{margin:14px -14px 0;max-height:min(420px,calc(100dvh - 300px));overflow-y:auto;scrollbar-width:none}.sheet.gs .pl-r{padding:10px 14px;min-height:52px}.sheet.gs .pl-m .pm-k i,.sheet.gs .pl-m i,.sheet.gs .gl-sub,.sheet.gs .gl-k{color:rgba(60,60,67,.78)}.sheet.gs .gl-sub{font-size:12px;line-height:16px}.sheet.gs .gl-sub b{font-size:12px}
+/* balance */
+html body .sheet.ps.gs.bl{display:flex;flex-direction:column}.sheet.bl #blBody{flex:0 1 auto;min-height:0;overflow-y:auto;scrollbar-width:none;margin-top:10px}.sheet.bl .bl-r{padding:0;min-height:48px}.sheet.bl .bl-fx,.sheet.bl .bl-none{padding:0}.sheet.bl .bl-n small{font-size:12px;line-height:16px;color:rgba(60,60,67,.78)}.sheet.bl .gs-b,.sheet.bl .gs-h{flex:none}
+.bl-st{display:flex;align-items:center;gap:4px;margin:-12px -12px -12px 0}.sheet.gs .bl-st button{width:36px;height:44px;display:flex;align-items:center;justify-content:center}.bl-st svg{width:8px;height:13px}.bl-st path{stroke:#111115}.bl-st span{font:400 13px/20px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78)}.bl-st button:first-child svg{transform:rotate(180deg)}
+/* the goal */
+html body .sheet.ps.gs.pd.gl{height:min(600px,calc(100dvh - var(--f31-tb) - var(--sat,env(safe-area-inset-top,0px)) - 12px))}html body .sheet.ps.gs.pd.gl.ask{height:min(740px,calc(100dvh - var(--f31-tb) - var(--sat,env(safe-area-inset-top,0px)) - 12px))}
+.gs-sg.gt{flex:none}.sheet.gs .gt button{padding:0 14px}.sheet.gl:not(.typ) .gs-r{flex:1 1 200px;height:auto;min-height:168px;max-height:240px;margin:6px 0}.sheet.gl #gB{flex:none}.sheet.gl .pd-r{flex:0 1 auto;margin-top:8px;min-height:48px}.sheet.gl.ask .pd-r{flex:1 1 auto}.sheet.gl.ask .pd-r button{height:44px}html body .sheet.gl.ask:not(.typ) .gs-r{min-height:140px;flex:1 1 140px}
+.sheet.gl .pd-mc.four{grid-template-columns:1.35fr 1fr 1fr 1fr;margin-top:14px}.sheet.gl #gB+.pd-r{margin-top:26px}
+.gt-l{display:flex;justify-content:space-between;gap:10px;margin:14px 0 6px;min-height:20px;font:400 13px/20px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78);white-space:nowrap;flex:none}.sheet.gs .gt-l button{font:510 13px/20px var(--sans);color:#2669ed;position:relative}.gt-l button::after{content:"";position:absolute;inset:-12px}
+/* menu and toast: the same glass */
+html body .menu,html body .menu.mp,html body .menu.ms,html body .toast{background:rgba(255,255,255,.76)!important;-webkit-backdrop-filter:blur(18px) saturate(1.7)!important;backdrop-filter:blur(18px) saturate(1.7)!important;box-shadow:0 14px 44px rgba(17,17,21,.16),0 1px 3px rgba(17,17,21,.06),inset 0 0 0 .5px rgba(255,255,255,.8),inset 1.5px 1.5px 1px -1px #fff,inset -1.5px -1.5px 1px -1px #fff!important}
+html body .menu:not(.mp):not(.ms){min-width:176px;border-radius:26px;padding:6px}.menu .mi{font:510 15px/20px var(--sans);letter-spacing:-.15px;color:#111115;border-radius:20px;padding:0 16px;gap:10px}.menu .mi .ck:empty{display:none}.menu.ckd .mi .ck:empty{display:grid}.menu .mi .ck{order:3;width:14px}.menu .mi .ml{order:1}.menu .mi .mr{order:2;font:400 13px/20px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78)}.menu .mi.danger{color:#d02c2a}.menu .mi:active{background:rgba(118,118,128,.14)}.menu .mlab{padding:10px 16px 6px;font:400 13px/18px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78)}
+html body .toast{width:auto;max-width:calc(min(430px,100vw) - 32px);height:52px;border-radius:26px;padding:0 20px;gap:0;color:#111115}html body .toast:has(button){padding-right:6px}html body .toast button{height:40px;border-radius:20px;padding:0 14px;margin-left:6px;font-weight:510}
+@media (prefers-reduced-transparency:reduce){html body .menu,html body .toast{background:#fff!important}}
 </style>
 
 <div class="app" id="app">
@@ -2928,26 +2997,13 @@ body.m6-fs{overflow:hidden}
   </section>
 
   <section class="tabsec" id="secBudget" hidden>
-    <div class="bud-top">
-      <button class="mtitle" id="budPlanBtn" aria-label="Choose meal plan"><h1 id="budPlan">Пробы</h1><svg viewBox="0 0 12 12" fill="none"><path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="black" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <button class="dots" id="budMore" aria-label="Shopping options"><svg width="40" height="24" viewBox="0 0 40 24" fill="none"><rect width="40" height="24" rx="12" fill="black" fill-opacity="0.06"/><circle cx="12" cy="12" r="2" fill="black"/><circle cx="20" cy="12" r="2" fill="black"/><circle cx="28" cy="12" r="2" fill="black"/></svg></button>
-    </div>
-    <div class="bud-hero"><div class="bh-num"><span id="bhVal">0</span><span class="bh-u" id="bhCur">RSD</span></div><div class="bh-sub" id="bhSub"></div></div>
-    <div class="seg" id="bseg" data-v="15"><i class="thumb"></i><button data-v="7">7 days</button><button data-v="15">15 days</button><button data-v="30">30 days</button></div>
-    <div id="bcards"></div>
-  </section>
+    </section>
 
   <section class="tabsec" id="secNut" hidden>
-    <div class="nu-line"></div>
-    <div class="nu-head"><button class="mtitle" id="nutPlanBtn" aria-label="Choose what you eat"><h2 id="nutTitle">Пробы</h2><svg class="pchev" viewBox="0 0 12 12" fill="none"><path d="M2.5 4.25L6 7.75L9.5 4.25" stroke="black" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <div class="tools"><button class="ibtn" id="nutSearch" aria-label="Find a nutrient"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.4-4.4"/></svg></button></div></div>
-    <div id="nutBody"></div>
-  </section>
+    </section>
 
   <section class="tabsec" id="secSettings" hidden>
-    <div class="bud-top"><h1 class="st-title">Settings</h1></div>
-    <div id="setBody"></div>
-  </section>
+    </section>
 </div>
 
 <nav class="tabbar" id="tabbar">
@@ -3612,78 +3668,6 @@ function mlabHTML() {
       if (row) { const pr = row.querySelector('.pill').getBoundingClientRect(); openPrecise(row.dataset.id, row, pr.top + pr.height / 2, false); } }, 450); }
   });
 })();
-function renderSettings() {
-  const u = S.ui, box = $('#setBody'), cv = c => u.theme === 'black' ? preInv(c) : c;
-  box.innerHTML = `
-    <div class="st-themes" hidden>${THEMES.map(([k, l, bg, ac]) => `<button class="st-th${(u.theme || 'light') === k ? ' on' : ''}" data-th="${k}" aria-pressed="${(u.theme || 'light') === k}">
-      <span class="st-sw${k === 'black' ? ' dk' : ''}" style="background:${cv(bg)}"><i style="background:${cv(k === 'black' ? '#f2f2f2' : '#000')}"></i><i style="background:${cv(ac)}"></i><i class="o"></i></span><span>${l}</span></button>`).join('')}</div>
-    <div class="st-h">Main screen</div>
-    <div class="st-g">
-      <div class="st-r st-col"><div><b>Chips</b><span>${(CHIP_STYLES.find(x => x[0] === (u.chips || 'soft')) || CHIP_STYLES[0])[2]}</span></div>
-        <div class="st-seg">${CHIP_STYLES.map(([k, l]) => `<button data-chips="${k}" class="${(u.chips || 'soft') === k ? 'on' : ''}">${l}</button>`).join('')}</div></div>
-      ${(u.chips || 'soft') === 'hero' ? `<div class="st-r st-col"><div><b>Hero on scroll</b><span>${u.heroCol === 'stack' ? 'KCAL stays on top, P F C below — both rows shrink' : 'Folds into one row: KCAL two columns, then P F C'}</span></div>
-        <div class="st-seg">${[['row', 'One row'], ['stack', 'Two rows']].map(([k, l]) => `<button data-herocol="${k}" class="${(u.heroCol === 'stack' ? 'stack' : 'row') === k ? 'on' : ''}">${l}</button>`).join('')}</div></div>` : ''}
-      <div class="st-r st-col"><div><b>Amounts</b><span>${(AMT_STYLES.find(x => x[0] === amtOf()) || AMT_STYLES[0])[2]}</span></div>
-        <div class="st-seg">${AMT_STYLES.map(([k, l]) => `<button data-amt="${k}" class="${amtOf() === k ? 'on' : ''}">${l}</button>`).join('')}</div></div>
-      <div class="st-r"><div><b>Blue amounts</b><span>Amounts tinted blue, like Balance</span></div>${swHTML('tint', !!u.tint)}</div>
-      <div class="st-r"><div><b>Collapse header on scroll</b><span>Chips shrink when you scroll the list</span></div>${swHTML('collapse', u.collapse !== false)}</div>
-      <div class="st-r"><div><b>Haptics</b><span>iPhone: iOS 18+, felt when you lift the finger</span></div>${swHTML('haptics', u.haptics !== false)}</div>
-      <div class="st-r"><div><b>Ruler step</b><span>Grams per notch when you hold an amount</span></div>
-        <div class="st-seg">${[1, 5, 10].map(v => `<button data-step="${v}" class="${(u.step || 5) === v ? 'on' : ''}">${v} g</button>`).join('')}</div></div>
-    </div>
-    <div class="st-h">Measure chart</div>
-    <div class="st-g ml" id="msSet">
-      <label class="ml-r"><span>Smoothing</span><em data-msv="sm">${(u.msSm ?? 4) ? (u.msSm ?? 4) + ' d' : '7-day average'}</em><input type="range" min="0" max="8" step=".5" value="${u.msSm ?? 4}" data-ms="msSm"></label>
-      <label class="ml-r"><span>Plan lane · ± kg</span><em data-msv="lane">${(u.msLane ?? .4).toFixed(2)}</em><input type="range" min=".1" max="1" step=".05" value="${u.msLane ?? .4}" data-ms="msLane"></label>
-      <div class="st-r"><div><b>Weigh-in dots</b><span>Each weigh-in as a grey dot under the line</span></div><button type="button" class="swt${u.msDots ? ' on' : ''}" data-msdots aria-checked="${!!u.msDots}" role="switch"><i></i></button></div>
-    </div>
-    <div class="st-h">Motion lab</div>
-    <div class="st-g ml" id="mlab">${mlabHTML()}</div>
-    <div class="st-h">Data</div>
-    <div class="st-g">
-      <button class="st-r st-a" data-act="export"><div><b>Export backup</b><span>Save all products, plans and measurements as a file</span></div></button>
-      <label class="st-r st-a"><div><b>Import backup</b><span>Replace data on this device with a backup file</span></div><input type="file" accept="application/json,.json" id="stImport" hidden></label>
-      <button class="st-r st-a" data-act="feedback"><div><b>Send feedback</b><span>Or tap anywhere with three fingers</span></div></button>
-      <button class="st-r st-a danger" data-act="reset"><div><b>Reset demo data</b><span>Replace everything with the demo set</span></div></button>
-    </div>
-    <p class="st-foot">Rovno · data is stored only on this device</p>`;
-}
-$('#secSettings').addEventListener('click', e => {
-  const th = e.target.closest('.st-th[data-th]'), sw = e.target.closest('[data-set]'), st = e.target.closest('[data-step]'), act = e.target.closest('[data-act]');
-  if (th) { haptic(); S.ui.theme = th.dataset.th; save(); syncTabs(); renderSettings(); return; }
-  if (sw) { const k = sw.dataset.set; S.ui[k] = k === 'tint' ? !S.ui[k] : S.ui[k] === false; save(); syncTabs(); renderSettings(); if (S.ui[k] !== false) haptic(); return; }
-  if (st) { haptic(); S.ui.step = +st.dataset.step; save(); renderSettings(); return; }
-  const vbb = e.target.closest('[data-vbs]');
-  if (vbb) { haptic(); S.ui.vbs = vbb.dataset.vbs; save(); syncTabs(); renderAll(false); renderSettings(); return; }
-  const hcb = e.target.closest('[data-herocol]');
-  if (hcb) { haptic(); S.ui.heroCol = hcb.dataset.herocol; save(); syncTabs(); renderSettings(); return; }
-  const amb = e.target.closest('[data-amt]');
-  if (amb) { haptic(); S.ui.amt = amb.dataset.amt; save(); syncTabs(); renderSettings(); return; }
-  const chb = e.target.closest('[data-chips]');
-  if (chb) { haptic(); S.ui.chips = chb.dataset.chips; save(); syncTabs(); renderSettings(); return; }
-  if (!act) return;
-  if (act.dataset.act === 'feedback') return window.kcalFeedback();
-  if (act.dataset.act === 'export') {
-    save(); const blob = new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' }), a = document.createElement('a');
-    a.href = URL.createObjectURL(blob); a.download = `rovno-backup-${new Date().toISOString().slice(0, 10)}.json`; document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(() => URL.revokeObjectURL(a.href), 2000); toast('Backup saved');
-  }
-  if (act.dataset.act === 'reset') confirmSheet('Reset demo data?', 'All products, plans and measurements on this device are replaced with the demo set.', 'Reset', () => {
-    ghostOff(); const th = S.ui.theme; S = seed(); S.ui.theme = th; S.ui.tab = 'settings'; applyGrams(plan()); save(); syncTabs(); renderAll(false); toast('Demo data restored'); });
-});
-$('#secSettings').addEventListener('input', e => { const r = e.target.closest('#msSet input[data-ms]'); if (!r) return; S.ui[r.dataset.ms] = +r.value; save();
-  const em = r.dataset.ms === 'msSm' ? $('[data-msv="sm"]') : $('[data-msv="lane"]'); em.textContent = r.dataset.ms === 'msSm' ? (+r.value ? r.value + ' d' : '7-day average') : (+r.value).toFixed(2); });
-$('#secSettings').addEventListener('click', e => { const b = e.target.closest('[data-msdots]'); if (!b) return; haptic(); S.ui.msDots = !S.ui.msDots; save(); renderSettings(); });
-$('#secSettings').addEventListener('change', e => {
-  if (e.target.id !== 'stImport' || !e.target.files[0]) return;
-  e.target.files[0].text().then(txt => {
-    let o; try { o = JSON.parse(txt); } catch (err) { return toast('Not a Rovno backup'); }
-    if (!o || o.v !== 2 || !o.items || !o.goals) return toast('Not a Rovno backup');
-    confirmSheet('Import this backup?', 'Everything on this device is replaced with the data from the file.', 'Import', () => {
-      ghostOff(); o.ui = Object.assign({ ...UI0 }, o.ui || {}, { tab: 'settings' }); S = o; applyGrams(plan()); save(); syncTabs(); renderAll(false); toast('Backup imported'); });
-  });
-  e.target.value = '';
-});
 
 /* ================= toast ================= */
 let toastT;
@@ -3796,7 +3780,7 @@ function revRemove(id, host) {
   delete r[id];
   if (rv.nw) { f.arr.splice(f.i, 1); S.plans.forEach(q => { delete q.g[id]; if (q.rev) delete q.rev[id]; }); }
   save(); renderMeal(true);
-  toast(rv.nw ? `Removed ${name}` : `${name} is back in Other products`, { label: 'Undo', fn: () => {
+  toast(rv.nw ? `Removed ${name}` : `${name} is back in Not included`, { label: 'Undo', fn: () => {
     if (rv.nw) { S.items = JSON.parse(keep); keepG.forEach(([q, g, x]) => { if (g != null) q.g[id] = g; if (x) revOf(q)[id] = x; }); }
     revOf(p)[id] = rv; save(); renderMeal(true); } });
 }
@@ -3959,7 +3943,7 @@ function merge(src, tgt) {
   if (src.t === 'g') { const full = src.g >= maxOf(src); src.ch.push(tgt); if (full) src.g = maxOf(src); items.splice(items.indexOf(src), 1); items.splice(items.indexOf(tgt), 1, src); src.open = true; return src.id; }
   const gr = { id: uid(), t: 'g', name: 'New group', open: true, ch: [src, tgt], g: 0 }; gr.g = maxOf(gr);
   items.splice(items.indexOf(src), 1); items.splice(items.indexOf(tgt), 1, gr);
-  toast('Group created · tap its name to rename');
+  toast('Group created');
   return gr.id;
 }
 
@@ -4399,35 +4383,33 @@ function balanceSheet() {
     return `<div class="bl-r"><span class="bl-n"><b>${esc(e.name)}</b>${sub ? `<small>${sub}</small>` : ''}</span><span class="bl-v"><i>${F(f)} → </i><b>${F(t)}</b><u>${u}</u></span></div>`; };
   const fx = () => { const o = L()[i]; if (!o) return '';
     if (kind === 'nut') { const all = o.fixed, k = all.length; if (!k) return '';
-      return more ? `Fixes ${k} of ${o.before} · ${esc(all.join(', '))} <button type="button" class="bl-more" data-more>Less</button>`
-        : `Fixes ${k} · ${esc(all.slice(0, 3).join(', '))}${k > 3 ? ` <button type="button" class="bl-more" data-more>+${k - 3}</button>` : ''}`; }
+      return more ? `Fixes ${k} of ${o.before}: ${esc(all.join(', '))} <button type="button" class="bl-more" data-more>Less</button>`
+        : `Fixes ${k}: ${esc(all.slice(0, 3).join(', '))}${k > 3 ? ` <button type="button" class="bl-more" data-more>+${k - 3}</button>` : ''}`; }
     if (kind === 'cheap') return `<b>${sgn(o.money)} ${cur}</b> for ${days} days`; return ''; };
-  const tags = () => kinds.length > 1 ? `<div class="bl-tags">${kinds.map(([k, l]) => `<button type="button" data-kind="${k}" class="${k === kind ? 'on' : ''}" aria-pressed="${k === kind}">${l}</button>`).join('')}</div>` : '';
+  const tags = () => kinds.length > 1 ? `<div class="gs-sg">${kinds.map(([k, l]) => `<button type="button" data-kind="${k}" class="${k === kind ? 'on' : ''}" aria-pressed="${k === kind}">${l}</button>`).join('')}</div>` : '';
   const body = () => { const o = L()[i]; if (!o) return `<p class="bl-none">Couldn't find a plan that fits with these products. Add a few more products and try again.</p>`;
-    const f = fx(); return `<div class="ps-cap"><span>Changes</span>${L().length > 1 ? `<span class="bl-cnt">${i + 1} of ${L().length}</span>` : ''}</div>
-      <div class="bl-rows">${o.changes.map(row).join('')}</div>${f ? `<div class="bl-fx">${f}</div>` : ''}`; };
+    const f = fx(); return `<div class="bl-rows">${o.changes.map(row).join('')}</div>${f ? `<div class="bl-fx">${f}</div>` : ''}`; };
   /* live preview on Meal's chips */
   let shown = null;
   const unshow = () => { if (!shown) return; shown.slice().reverse().forEach(([e, g, p]) => setGrams(e, g, p)); shown = null; };
   const show = () => { unshow(); const o = L()[i]; if (!o) { renderAll(true); return; } shown = o.changes.map(ch => [ch.e, ch.from, ch.parent]); o.changes.forEach(ch => setGrams(ch.e, ch.to, ch.parent)); renderAll(true); };
-  sheet(`<div class="ps-bar"><button type="button" class="ps-c" id="blX" aria-label="Close">${PSI.x}</button><span class="ps-kick ps-ttl">${build ? 'Build the plan' : 'Balance'}</span></div>
+  sheet(`<div class="gs-h"><span class="t">${build ? 'Build the plan' : 'Balance'}</span><div class="bl-st" id="blSt"></div></div>
     <div id="blTags">${tags()}</div><div id="blBody">${body()}</div>
-    ${L().length ? `<div class="ps-acts bl-foot"><button type="button" class="ps-pill bl-prev" id="blPrev" aria-label="Previous way"${L().length < 2 ? ' disabled' : ''}>${PSI.back}</button><button type="button" class="ps-pill" id="blAlt"${L().length < 2 ? ' disabled' : ''}>Another way</button><button type="button" class="ps-pill bl-go" id="blGo">Apply</button></div>` : ''}`, s => {
+    ${L().length ? `<div class="gs-b"><button type="button" class="ok" id="blGo">Apply</button></div>` : ''}`, s => {
     const fit = () => { const t = $('#planTitle'); if (!t) return; const top = Math.max(satPx() + 8, t.getBoundingClientRect().top - 16); s.style.maxHeight = (innerHeight - top - (innerHeight - s.getBoundingClientRect().bottom)) + 'px'; };
-    const paint = () => { s.querySelector('#blTags').innerHTML = tags(); s.querySelector('#blBody').innerHTML = body(); const a = s.querySelector('#blAlt'), pv = s.querySelector('#blPrev'); if (a) a.disabled = L().length < 2; if (pv) pv.disabled = L().length < 2; show(); };
-    s.addEventListener('click', e => { const k = e.target.closest('[data-kind]'), m = e.target.closest('[data-more]');
+    const paint = () => { s.querySelector('#blTags').innerHTML = tags(); s.querySelector('#blBody').innerHTML = body(); step(); show(); };
+    const step = () => { s.querySelector('#blSt').innerHTML = L().length > 1 ? `<button type="button" data-st="-1" aria-label="Previous way">${M6CH}</button><span>${i + 1} of ${L().length}</span><button type="button" data-st="1" aria-label="Another way">${M6CH}</button>` : ''; }; step();
+    s.addEventListener('click', e => { const k = e.target.closest('[data-kind]'), m = e.target.closest('[data-more]'), st = e.target.closest('[data-st]');
+      if (st) { haptic(); i = (i + +st.dataset.st + L().length) % L().length; more = false; return paint(); }
       if (k && k.dataset.kind !== kind) { haptic(); kind = k.dataset.kind; i = 0; more = false; paint(); }
       else if (m) { haptic(); more = !more; s.querySelector('#blBody').innerHTML = body(); } });
-    const alt = s.querySelector('#blAlt'); if (alt) alt.addEventListener('click', () => { if (L().length < 2) return; haptic(); i = (i + 1) % L().length; more = false; paint(); });
-    const prv = s.querySelector('#blPrev'); if (prv) prv.addEventListener('click', () => { if (L().length < 2) return; haptic(); i = (i - 1 + L().length) % L().length; more = false; paint(); });
-    s.querySelector('#blX').addEventListener('click', () => { haptic(); closeSheet(); });
     s._guard = () => { unshow(); renderAll(true); return false; };   // closing without Apply: grams back, chips back
     const go = s.querySelector('#blGo'); if (go) go.addEventListener('click', () => {
       const o = L()[i], undo = shown || o.changes.map(ch => [ch.e, ch.from, ch.parent]); if (!shown) o.changes.forEach(ch => setGrams(ch.e, ch.to, ch.parent));
       shown = null; s._guard = null; save(); closeSheet(); haptic(); renderAll(true);
       toast('Plan balanced', { label: 'Undo', fn: () => { undo.slice().reverse().forEach(([e, g, p]) => setGrams(e, g, p)); save(); renderAll(true); } }); });
     document.body.classList.add('bal-open'); show(); requestAnimationFrame(fit); setTimeout(fit, 400);
-  }, 'ps');
+  }, 'ps gs bl');
 }
 $('#balBtn').addEventListener('click', () => { haptic(); balanceSheet(); });
 $('#ghostBtn').addEventListener('click', () => {
@@ -4442,12 +4424,12 @@ let openMenu = null;
 function menu(anchor, items) {
   closeMenu();
   const m = document.createElement('div'); m.className = 'menu'; m.setAttribute('role', 'menu');
-  m.innerHTML = items.map((it, i) => it === '-' ? '<div class="msep"></div>' : it.head ? `<div class="mlab">${esc(it.head)}</div>` :
+  m.classList.toggle('ckd', items.some(it => it.check)); m.innerHTML = items.map((it, i) => it === '-' ? '<div class="msep"></div>' : it.head ? `<div class="mlab">${esc(it.head)}</div>` :
     `<button class="mi${it.danger ? ' danger' : ''}" data-i="${i}" role="menuitem" ${it.disabled ? 'disabled' : ''}>
       <span class="ck">${it.check ? ICON.check : ''}</span><span class="ml">${esc(it.label)}</span>${it.icon ? `<span class="mr mic">${it.icon}</span>` : it.right != null ? `<span class="mr">${esc(it.right)}</span>` : ''}</button>`).join('');
   document.body.appendChild(m);
   const a = anchor.getBoundingClientRect(), w = m.offsetWidth, h = m.offsetHeight;
-  const left = Math.min(Math.max(12, a.left), innerWidth - w - 12);
+  const rt = a.left + a.width / 2 > innerWidth / 2, left = Math.min(Math.max(12, rt ? a.right + 14 - w : a.left - 14), innerWidth - w - 12);
   let top = a.bottom + 8; if (top + h > innerHeight - 12) top = Math.max(12, a.top - h - 8);
   m.style.left = left + 'px'; m.style.top = top + 'px';
   m.style.setProperty('--ox', (a.left + a.width / 2 - left) + 'px'); m.style.setProperty('--oy', (top > a.top ? 0 : h) + 'px');
@@ -4716,41 +4698,14 @@ function foodSheet(e, isNew) {
   }, 'ps gs pd');
 }
 /* group: swipe → edit only renames it (canvas «Группа · переименование», variant 1); delete is the red swipe tile */
-function groupSheet(g) {
-  sheet(`<div class="ps-bar"><button type="button" class="ps-c" id="gX" aria-label="Close">${PSI.x}</button><span class="ps-kick">Rename group</span><button type="button" class="ps-c ps-ok off" id="gSave" aria-label="Save" style="margin-left:auto">${PSI.ok}</button></div>
-    <div class="ps-field"><input id="gName" value="${esc(g.name)}" placeholder="Group name" autocomplete="off" enterkeyhint="done" aria-label="Group name"></div>`, s => {
-    const gi = s.querySelector('#gName'), ok = s.querySelector('#gSave');
-    const changed = () => gi.value.trim() !== g.name, valid = () => !!gi.value.trim();
-    const sync = () => ok.classList.toggle('off', !valid());
-    const done = () => { if (!valid()) { nudge(gi); gi.focus(); return; } if (!changed()) { haptic(); s._guard = null; closeSheet(); return; } haptic(); s._guard = null; g.name = gi.value.trim(); save(); closeSheet(); renderMeal(true); };
-    gi.addEventListener('input', sync);
-    gi.addEventListener('keydown', ev => { if (ev.key === 'Enter') { ev.preventDefault(); done(); } });
-    ok.addEventListener('click', done);
-    s.querySelector('#gX').addEventListener('click', () => { haptic(); closeSheet(); });
-    s._guard = () => { if (!changed()) return false; haptic(); menu(s.querySelector('#gX'), [{ head: 'Discard changes?' }, { label: 'Discard', danger: true, now: true, do: () => { s._guard = null; closeSheet(); } }, { label: 'Keep editing', do: () => {} }]); return true; };
-    setTimeout(() => { gi.focus(); gi.select(); }, 380);
-  }, 'ps ps-short');
-}
-function nameSheet(title, value, cta, cb) {
-  sheet(`<h3>${title}${XBTN}</h3><div class="card">${ftxt('nName', value, 'Name')}</div><button class="sbtn primary" id="nSave">${cta}</button>`, s => {
-    const i = s.querySelector('#nName'); setTimeout(() => { i.focus(); i.select(); }, 350);
-    const go = () => { const v = i.value.trim(); if (!v) return nudge(i); closeSheet(); cb(v); };
-    s.querySelector('#nSave').addEventListener('click', go); i.addEventListener('keydown', e => { if (e.key === 'Enter') go(); });
-  });
-}
-function confirmSheet(title, text, cta, fn) {
-  sheet(`<h3>${title}</h3><p class="note">${text}</p><div class="btnrow wide"><button class="sbtn plain" data-close>Keep</button><button class="sbtn danger fill" id="cYes">${cta}</button></div>`, s => {
-    s.querySelector('#cYes').addEventListener('click', () => { closeSheet(); fn(); });
-  });
-}
 
 /* ---- meal plans ---- */
 function switchPlan(id) {
   save();
   S.active = id; applyGrams(plan()); save();
   if (RM) return renderAll(false);
-  (S.ui.tab === 'budget' ? $('#bcards') : list).animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateX(-12px)' }], { duration: 140, easing: EASE }).onfinish = () => {
-    renderAll(false); const L = S.ui.tab === 'budget' ? $('#bcards') : list; L.animate([{ opacity: 0, transform: 'translateX(12px)' }, { opacity: 1, transform: 'none' }], { duration: 360, easing: SPRING });
+  (S.ui.tab === 'budget' ? $('#secBudget') : list).animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateX(-12px)' }], { duration: 140, easing: EASE }).onfinish = () => {
+    renderAll(false); const L = S.ui.tab === 'budget' ? $('#secBudget') : list; L.animate([{ opacity: 0, transform: 'translateX(12px)' }, { opacity: 1, transform: 'none' }], { duration: 360, easing: SPRING });
   };
 }
 // generic anchored popup in the menu style (same placement, scrim and close as menu())
@@ -4791,28 +4746,15 @@ function planTotals(p) {
 }
 /* Meal plans (8 Nov 2026, canvas «Meal plans · финал», variant 2.1): a sheet — plans as rows with KCAL P F C like products on Meal
    (colour only on what's off), ✎ renames the selected one, New / Duplicate / Delete at the bottom. Sort is gone for now. */
-function psName(title, value, cb, o = {}) {   // a short sheet with one name field — New plan, Rename plan
-  sheet(`<div class="ps-bar"><button type="button" class="ps-c" id="nmX" aria-label="Close">${PSI.x}</button><span class="ps-kick">${esc(title)}</span><button type="button" class="ps-c ps-ok off" id="nmOk" aria-label="Save" style="margin-left:auto">${PSI.ok}</button></div>
-    <div class="ps-field"><input id="nmIn" value="${esc(value || '')}" placeholder="${esc(o.ph || 'Name')}" autocomplete="off" enterkeyhint="done" aria-label="${esc(o.ph || 'Name')}"></div>`, s => {
-    const i = s.querySelector('#nmIn'), ok = s.querySelector('#nmOk'), f = s.querySelector('.ps-field'), v0 = value || '';
-    const valid = () => !!i.value.trim(), changed = () => o.isNew || i.value.trim() !== v0;
-    const sync = () => { ok.classList.toggle('off', !valid()); f.classList.toggle('err', ok.dataset.tried === '1' && !valid()); };
-    const done = () => { if (!valid()) { ok.dataset.tried = '1'; sync(); haptic(); nudge(i); i.focus(); return; } if (!changed()) { haptic(); s._guard = null; closeSheet(); if (o.back) setTimeout(o.back, 300); return; } haptic(); s._guard = null; const v = i.value.trim(); closeSheet(true); cb(v); };
-    i.addEventListener('input', sync); i.addEventListener('keydown', ev => { if (ev.key === 'Enter') { ev.preventDefault(); done(); } });
-    ok.addEventListener('click', done); s.querySelector('#nmX').addEventListener('click', () => { haptic(); closeSheet(); if (o.back) setTimeout(o.back, 300); });
-    s._guard = () => { if (o.isNew || !changed() || !valid()) return false; haptic(); menu(s.querySelector('#nmX'), [{ head: 'Discard changes?' }, { label: 'Discard', danger: true, now: true, do: () => { s._guard = null; closeSheet(); } }, { label: 'Keep editing', do: () => {} }]); return true; };
-    sync(); setTimeout(() => { i.focus(); if (o.select !== false) i.select(); }, 380);
-  }, 'ps ps-short');
-}
 function planMenu(anchor, hl) {
   save();
   const row = p => { const t = planTotals(p), on = p.id === S.active, st = t.k > 0 || t.p > 0 || t.f > 0 || t.c > 0 ? statusOf(t) : ['z', 'z', 'z', 'z'];
     const mac = ['k', 'p', 'f', 'c'].map((k, j) => `<span class="pm-${st[j]}"><b>${r0(t[k])}</b><i>${['KCAL', 'P', 'F', 'C'][j]}</i></span>`).join('');
     return `<div class="pl-w" data-pid="${p.id}"><div class="pl-acts"><button type="button" class="pl-sa ed" aria-label="Rename">${PSI.pen}</button><button type="button" class="pl-sa del" aria-label="Delete">${PSI.bin}</button></div>
       <button type="button" class="pl-r${on ? ' on' : ''}"><span class="pl-t"><span class="pl-n">${esc(p.name)}</span><span class="pl-m">${mac}</span></span>${on ? `<span class="pl-ck">${PSI.ok}</span>` : ''}</button></div>`; };
-  sheet(`<div class="ps-bar"><button type="button" class="ps-c" id="plX" aria-label="Close">${PSI.x}</button><span class="ps-kick ps-ttl">Meal plans</span></div>
+  sheet(`<div class="gs-h"><span class="t">Meal plans</span></div>
     <div class="pl-list"></div>
-    <div class="ps-acts pl-acts2"><button type="button" class="ps-pill" id="plNew">${SHI.plus}<span>New plan</span></button><button type="button" class="ps-pill" id="plDup">${SHI.copy}<span>Duplicate</span></button></div>`, s => {
+    <div class="gs-b"><button type="button" class="gr2" id="plNew">New plan</button><button type="button" id="plDup">Duplicate</button></div>`, s => {
     const L = s.querySelector('.pl-list');
     const draw = h => { L.innerHTML = S.plans.map(row).join(''); L.querySelectorAll('.pl-w').forEach(bindSwipe); if (h) { const r = L.querySelector(`[data-pid="${h}"] .pl-r`); if (r) { r.classList.add('hl'); setTimeout(() => r.classList.remove('hl'), 1600); } } };
     /* swipe left on a plan, like a product on Meal: edit (rename) and delete tiles grow into the freed space; past 60 % the bin takes it all */
@@ -4852,11 +4794,10 @@ function planMenu(anchor, hl) {
         const tt = $('#toast'); tt.style.bottom = (innerHeight - s.getBoundingClientRect().top + 12) + 'px'; };
       if (w && !RM) { w.style.transition = 'height .3s var(--ease), opacity .2s'; w.style.height = w.offsetHeight + 'px'; requestAnimationFrame(() => { w.style.height = '0px'; w.style.opacity = '0'; }); setTimeout(gone, 300); } else gone(); }
     draw(hl);
-    s.querySelector('#plX').addEventListener('click', () => { haptic(); closeSheet(); });
     s.querySelector('#plNew').addEventListener('click', () => { haptic(); psName('New plan', 'New meal', v => { const p = { id: uid(), name: v, g: {} }; save(); S.plans.push(p); switchPlan(p.id); toast(`${v} created`); }, { ph: 'Plan name', isNew: true, back: () => planMenu(anchor) }); });
     s.querySelector('#plDup').addEventListener('click', () => { haptic(); save(); const base = plan().name.replace(/\s+\d+$/, ''), used = new Set(S.plans.map(q => q.name)); let n = 2; while (used.has(`${base} ${n}`)) n++;
       const c = { id: uid(), name: `${base} ${n}`, g: { ...plan().g } }; S.plans.splice(S.plans.indexOf(plan()) + 1, 0, c); switchPlan(c.id); setTimeout(() => draw(c.id), 200); });
-  }, 'ps');
+  }, 'ps gs');
 }
 // Sort 1: rows + a tray (direction, sort inside groups). Stays open so you see the list re-order behind it.
 const SORTS = [['k', 'K', 'Calories', e => mac(e).k], ['p', 'P', 'Protein', e => mac(e).p], ['g', 'g', 'Amount', e => e.g], ['n', 'A', 'Name', null]];
@@ -4957,7 +4898,7 @@ function goalMacros(type, base, pin) {   // pinned values stay, everything else 
   return { k, p, f, c };
 }
 const fmtKg = v => (Math.round(v * 10) / 10).toFixed(1).replace(/\.0$/, '');
-const goalSub = x => `${typeName(x.type)} · <b>${fmtKg(x.tw)} kg</b> · <b>${x.rate > 0 ? '+' : x.rate < 0 ? '−' : ''}${Math.abs(x.rate)} kg/wk</b>`;
+const goalSub = x => x.type === 'cut' || x.type === 'bulk' ? `to <b>${fmtKg(x.tw)}</b> kg, <b>${r0(Math.abs(x.rate) * 1000)}</b> g a week` : x.type === 'maintain' ? `stay at <b>${fmtKg(x.tw)}</b> kg` : x.tbf ? `<b>${fmtKg(x.tbf)}</b>% fat, same weight` : 'same weight, less fat';
 function setTodayWeight(w) {
   const d = todayISO(), e = S.log.find(x => x.d === d);
   if (e) e.w = w; else S.log.push({ id: uid(), d, w });
@@ -4966,9 +4907,9 @@ function goalMenu(hl) {
   const row = x => { const on = x.id === S.goalActive;
     return `<div class="pl-w" data-gid="${x.id}"><div class="pl-acts"><button type="button" class="pl-sa ed" aria-label="Edit">${PSI.pen}</button><button type="button" class="pl-sa del" aria-label="Delete">${PSI.bin}</button></div>
       <button type="button" class="pl-r gl-r${on ? ' on' : ''}"><span class="pl-t"><span class="pl-n">${esc(x.name)}</span><span class="gl-sub">${goalSub(x)}</span></span><span class="gl-k"><b>${r0(x.k)}</b> kcal</span>${on ? `<span class="pl-ck">${PSI.ok}</span>` : ''}</button></div>`; };
-  sheet(`<div class="ps-bar"><button type="button" class="ps-c" id="glX" aria-label="Close">${PSI.x}</button><span class="ps-kick ps-ttl">Goal plans</span></div>
+  sheet(`<div class="gs-h"><span class="t">Goals</span></div>
     <div class="pl-list"></div>
-    <div class="ps-acts pl-acts2"><button type="button" class="ps-pill" id="glNew">${SHI.plus}<span>New goal</span></button><button type="button" class="ps-pill" id="glDup">${SHI.copy}<span>Duplicate</span></button></div>`, s => {
+    <div class="gs-b"><button type="button" class="gr2" id="glNew">New goal</button><button type="button" id="glDup">Duplicate</button></div>`, s => {
     const L = s.querySelector('.pl-list');
     const draw = h => { L.innerHTML = S.goals.map(row).join(''); L.querySelectorAll('.pl-w').forEach(bindSwipe); if (h) { const r = L.querySelector(`[data-gid="${h}"] .pl-r`); if (r) { r.classList.add('hl'); setTimeout(() => r.classList.remove('hl'), 1600); } } };
     /* swipe left like a meal plan: edit and delete grow into the freed space; past 60 % the bin takes it all */
@@ -5005,132 +4946,10 @@ function goalMenu(hl) {
         $('#toast').style.bottom = (innerHeight - s.getBoundingClientRect().top + 12) + 'px'; };
       if (w && !RM) { w.style.transition = 'height .3s var(--ease), opacity .2s'; w.style.height = w.offsetHeight + 'px'; requestAnimationFrame(() => { w.style.height = '0px'; w.style.opacity = '0'; }); setTimeout(gone, 300); } else gone(); }
     draw(hl);
-    s.querySelector('#glX').addEventListener('click', () => { haptic(); closeSheet(); });
     s.querySelector('#glNew').addEventListener('click', () => { haptic(); goalSheet(null, true, () => goalMenu()); });
     s.querySelector('#glDup').addEventListener('click', () => { haptic(); const g = goal(), base = g.name.replace(/\s+\d+$/, ''), used = new Set(S.goals.map(q => q.name)); let n = 2; while (used.has(`${base} ${n}`)) n++;
       const c = JSON.parse(JSON.stringify(g)); c.id = uid(); c.name = `${base} ${n}`; S.goals.splice(S.goals.indexOf(g) + 1, 0, c); S.goalActive = c.id; save(); renderAll(true); draw(c.id); });
-  }, 'ps');
-}
-function goalSheet(g0, isNew, back) {
-  const src = g0 || goal(), b0 = S.body || {}, needAbout = !bodyReady();
-  let now = latest('w') ?? src.sw ?? 70;
-  const now0 = now;
-  let type = isNew ? 'cut' : src.type, rate = isNew ? TYPE_RATE.cut : src.rate;
-  let tw = isNew ? Math.round(now - 3) : (src.tw ?? now);
-  const pin = isNew ? {} : { ...(src.pin || {}) };
-  if (!isNew && !src.pin) ['k', 'p', 'f', 'c'].forEach(k => pin[k] = src[k]);   // old goals were typed by hand — keep their numbers as yours
-  const TY = [['bulk', 'Bulk'], ['cut', 'Cut'], ['maintain', 'Maintain'], ['recomp', 'Recomp']];
-  const pill = (id, opts, v) => `<div class="gt-seg" id="${id}">${opts.map(([k, l]) => `<button type="button" data-v="${k}"${k === v ? ' class="on"' : ''}>${l}</button>`).join('')}</div>`;
-  const about = needAbout ? `<div class="ps-cap"><span>About you</span><span class="gt-r">once</span></div>
-    ${pill('gSex', [['m', 'Male'], ['f', 'Female']], b0.sex || 'm')}
-    <div class="ps-three">${fnum('gAge', 'Age', b0.age || '', '', '—')}${fnum('gAw', 'Weight', fmtKg(now), 'kg', '—')}${fnum('gH', 'Height', b0.h || '', 'cm', '—')}</div>
-    ${pill('gAct', [['l', 'Desk'], ['m', 'Desk + gym'], ['h', 'Active']], b0.act || 'm')}<div class="gt-hint" id="gActT">${ACT_T[b0.act || 'm']}</div>` : '';
-  sheet(`<div class="ps-bar"><button type="button" class="ps-c" id="gX" aria-label="Close">${PSI.x}</button><span class="ps-kick ps-ttl">${isNew ? 'New goal' : 'Goal'}</span><button type="button" class="ps-c ps-ok" id="gOk" aria-label="Save" style="margin-left:auto">${PSI.ok}</button></div>
-    <input class="sh-name ps-head" id="gN" value="${esc(isNew ? '' : src.name)}" placeholder="Goal name" autocomplete="off" aria-label="Goal name">
-    ${about}
-    <div class="gt-ty${needAbout ? ' gap' : ''}">${pill('gT', TY, type)}</div>
-    <div id="gRulB"><div class="gr" id="gRul"><div class="gr-t"></div><i class="gr-c"></i>
-        <div class="gr-v"><span class="gr-l">Target weight</span><b><span id="gTwV"></span><i>kg</i></b><span class="gr-s" id="gEta"></span></div>
-        <label class="gr-now"><span>Now</span><input id="gNow" inputmode="decimal" value="${fmtKg(now)}" autocomplete="off" aria-label="Current weight, kg"><span>kg</span></label></div>
-      <div class="ps-cap gp-cap"><span>Kg a week</span><span class="gt-r"><i class="gp-dot"></i>best for you</span></div><div class="gp" id="gPace"></div>
-      <div class="gt-warn" id="gWarn" hidden></div></div>
-    <div id="gPlB" hidden><div class="ps-cap"><span>Body</span><span class="gt-r" id="gBfNow"></span></div>
-      <div class="ps-two">${fnum('gKw', 'Keep weight', fmtKg(now), 'kg', '—')}<div class="vt gt-ro" id="gWin"><span class="l">Window</span><b><span class="v">±0.3</span><span class="u">kg</span></b></div>${fnum('gBf', 'Target body fat', src.tbf ?? '', '%', '—')}</div></div>
-    <div class="ps-cap"><span>Daily target</span><span class="gt-r" id="gSrc"></span></div>
-    <div class="ps-chips">${fnum('gK', 'KCAL', '', '', '—')}${fnum('gP', 'P', '', 'g', '—')}${fnum('gF', 'F', '', 'g', '—')}${fnum('gC', 'C', '', 'g', '—')}</div>
-    <div class="gt-warn" id="gLow" hidden></div>
-    <div class="gt-use"><button type="button" id="gUse" hidden>Use calculated</button></div>`, s => {
-    const q = id => s.querySelector('#' + id), KS = ['k', 'p', 'f', 'c'], IDS = { k: 'gK', p: 'gP', f: 'gF', c: 'gC' };
-    const dir = () => type === 'cut' ? -1 : type === 'bulk' ? 1 : 0;
-    /* the name writes itself from what is set (#36) until it is typed by hand (#35) */
-    const autoName = () => type === 'cut' || type === 'bulk' ? `${typeName(type)} → ${fmtKg(tw)} kg` : type === 'maintain' ? `Maintain ${fmtKg(now)} kg` : val(s, 'gBf') > 0 ? `Recomp → ${r0(val(s, 'gBf'))}%` : 'Recomp';
-    let named = !isNew;
-    const body = () => needAbout ? { sex: q('gSex').querySelector('.on').dataset.v, age: val(s, 'gAge'), h: val(s, 'gH'), act: q('gAct').querySelector('.on').dataset.v } : S.body;
-    let cur = null, rng = null;
-    /* ruler: 32 px a kilo, a tick every half kilo; drag up or down */
-    const T = q('gRul').querySelector('.gr-t');
-    const drawRul = () => { let h = '';
-      for (let v = Math.floor((tw - 4.5) * 2) / 2; v <= tw + 4.5; v += .5) { const y = 124 - (v - tw) * 32; if (y < 4 || y > 244) continue;
-        const whole = Math.abs(v - Math.round(v)) < .01, op = Math.max(.15, 1 - Math.abs(y - 124) / 150);
-        h += `<span style="top:${y.toFixed(1)}px;width:${whole ? 42 : 26}px;opacity:${op.toFixed(2)};background:rgba(17,17,21,${whole ? .2 : .1})"></span>`; }
-      T.innerHTML = h; q('gTwV').textContent = fmtKg(tw); };
-    const paces = () => { const L = type === 'cut' ? [.25, .5, .75, 1, 1.25, 1.5] : [.1, .25, .5, .75, 1];
-      if (rate && !L.some(x => Math.abs(x - Math.abs(rate)) < 1e-6)) { L.push(Math.abs(rate)); L.sort((x, y) => x - y); }
-      const want = now * (type === 'cut' ? .007 : .0035), best = L.reduce((m, x) => Math.abs(x - want) < Math.abs(m - want) ? x : m, L[0]);
-      q('gPace').innerHTML = L.map(x => { const v = Math.round(x * dir() * 100) / 100; return `<button type="button" data-v="${v}"${Math.abs(v - rate) < 1e-6 ? ' class="on"' : ''}>${v > 0 ? '+' : '−'}${x}${x === best ? '<i></i>' : ''}</button>`; }).join(''); };
-    const eta = () => { const d = tw - now, el = q('gEta');
-      if (!rate || Math.sign(d) !== Math.sign(rate) || Math.abs(d) < .05) { el.textContent = Math.abs(d) < .05 ? 'You are there' : `${d > 0 ? '+' : '−'}${fmtKg(Math.abs(d))} kg · other way`; return; }
-      el.innerHTML = `<em>by ${shortDate(Date.now() + d / rate * 7 * DAY)}</em><span>${d > 0 ? '+' : '−'}${fmtKg(Math.abs(d))} kg</span>`; };
-    const calc = () => {
-      const bd = body(), c0 = goalCalc(type, rate, now, bd);
-      const src = c0 ? (c0.src === 'data' ? 'from your data' : '') : 'by hand';
-      const np = KS.filter(k => pin[k] != null).length; q('gSrc').textContent = np === 4 ? 'yours' : np && c0 && src ? src.replace('from', 'partly from') : src;
-      cur = c0 ? goalMacros(type, c0, pin) : { ...pin };
-      rng = {}; KS.forEach(k => { const v = cur[k], i = q(IDS[k]);
-        if (pin[k] == null) { if (document.activeElement !== i) i.value = v != null ? r0(v) : ''; } else if (document.activeElement !== i) i.value = r0(pin[k]);
-        if (v != null) rng[k] = [r0(v - RNG_W[k]), r0(v + RNG_W[k])];
-        const t = i.closest('.vt'); t.classList.toggle('pin', pin[k] != null);
-        let hn = t.querySelector('.h'); if (!hn) { hn = document.createElement('span'); hn.className = 'h'; t.appendChild(hn); }
-        hn.textContent = pin[k] != null ? (c0 ? 'yours' : '') : rng[k] ? `${rng[k][0]}–${rng[k][1]}` : ''; });
-      q('gUse').hidden = !c0 || !KS.some(k => pin[k] != null);
-      const lo = q('gLow'), bmr = bmrOf(now, bd); lo.hidden = !(bmr && cur.k && cur.k < bmr);
-      if (!lo.hidden) lo.textContent = `Below what your body burns at rest, ${r0(bmr)} kcal`;
-      const w = q('gWarn'), fast = rate && Math.abs(rate) > now * .01; w.hidden = !fast;
-      if (fast) w.textContent = `${rate > 0 ? '+' : '−'}${Math.abs(rate)} kg a week is more than 1% of your weight`;
-      if (!named) q('gN').value = autoName();
-      q('gOk').classList.toggle('off', !(val(s, 'gK') > 0));
-      s.dispatchEvent(new Event('input'));
-    };
-    const layout = () => {
-      const ru = type === 'cut' || type === 'bulk';
-      q('gRulB').hidden = !ru; q('gPlB').hidden = ru; q('gWin').hidden = type !== 'maintain'; q('gBf').closest('.vt').hidden = type !== 'recomp';
-      const bf = latest('bf'); q('gBfNow').textContent = type === 'recomp' && bf != null ? `now ${bf.toFixed(1)}%` : '';
-      if (ru) { if ((tw - now) * dir() <= 0) tw = Math.round(now + (type === 'cut' ? -3 : 4)); if (rate * dir() <= 0) rate = TYPE_RATE[type]; drawRul(); paces(); eta(); }
-      else rate = 0;
-      calc(); };
-    /* type, pace */
-    q('gT').addEventListener('click', e => { const bt = e.target.closest('button'); if (!bt || bt.dataset.v === type) return; haptic();
-      q('gT').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === bt)); type = bt.dataset.v; layout(); });
-    ['gSex', 'gAct'].forEach(id => { const el = q(id); if (el) el.addEventListener('click', e => { const bt = e.target.closest('button'); if (!bt) return; haptic(); el.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === bt)); if (id === 'gAct') q('gActT').textContent = ACT_T[bt.dataset.v]; calc(); }); });
-    q('gPace').addEventListener('click', e => { const bt = e.target.closest('button'); if (!bt) return; haptic(); rate = +bt.dataset.v;
-      q('gPace').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === bt)); eta(); calc(); });
-    /* ruler drag */
-    let D = null;
-    q('gRul').addEventListener('pointerdown', e => { if (e.target.closest('.gr-now')) return; D = { y: e.clientY, v: tw, kg: Math.round(tw) }; q('gRul').setPointerCapture(e.pointerId); });
-    q('gRul').addEventListener('pointermove', e => { if (!D) return; tw = Math.min(250, Math.max(30, Math.round(D.v + (e.clientY - D.y) / 32)));
-      if (Math.round(tw) !== D.kg) { D.kg = Math.round(tw); haptic(); } drawRul(); eta(); });
-    const up = () => { if (!D) return; D = null; calc(); };
-    q('gRul').addEventListener('pointerup', up); q('gRul').addEventListener('pointercancel', up);
-    /* numbers typed by hand: current weight (three places show it), macros (pinned) */
-    s.addEventListener('input', e => { if (e.target === s) return; const id = e.target && e.target.id; if (!id) return;
-      if (['gNow', 'gKw', 'gAw'].includes(id)) { const v = numIn(e.target.value); if (v > 20) { now = v; ['gNow', 'gKw', 'gAw'].forEach(o => { if (o !== id && q(o)) q(o).value = fmtKg(v); }); if (type === 'cut' || type === 'bulk') { eta(); } calc(); } return; }
-      if (['gAge', 'gH'].includes(id)) { calc(); return; }
-      const k = KS.find(k => IDS[k] === id); if (!k) return;
-      const v = numIn(e.target.value); if (v == null || isNaN(v)) delete pin[k]; else pin[k] = v; calc(); });
-    if (!isNew) named = q('gN').value !== autoName();
-    q('gN').addEventListener('input', () => { named = !!q('gN').value.trim(); });
-    q('gRul').addEventListener('pointermove', () => { if (!named) q('gN').value = autoName(); });
-    Object.values(IDS).forEach(id => q(id).addEventListener('blur', () => setTimeout(calc, 0)));
-    q('gUse').addEventListener('click', () => { haptic(); KS.forEach(k => delete pin[k]); calc(); });
-    /* close / save */
-    const snap = () => JSON.stringify([type, rate, tw, now, pin, q('gN') ? q('gN').value : '', q('gBf').value, needAbout ? body() : 0]), snap0 = (layout(), snap());
-    const leave = () => { if (back) setTimeout(back, 300); };
-    s._guard = () => { if (snap() === snap0) return false; haptic(); menu(q('gX'), [{ head: 'Discard changes?' }, { label: 'Discard', danger: true, now: true, do: () => { s._guard = null; closeSheet(); leave(); } }, { label: 'Keep editing', do: () => {} }]); return true; };
-    q('gX').addEventListener('click', () => { haptic(); if (s._guard && s._guard()) return; s._guard = null; closeSheet(); leave(); });
-    q('gOk').addEventListener('click', () => { if (!(val(s, 'gK') > 0)) { haptic(); nudge(q('gK')); return; }
-      if (!isNew && snap() === snap0) { haptic(); s._guard = null; closeSheet(); leave(); return; }
-      haptic();
-      if (needAbout) { const bd = body(); S.body = { ...(S.body || {}), ...bd, age: bd.age ? r0(bd.age) : (S.body || {}).age }; }
-      if (Math.abs(now - (now0 ?? now)) > .001 || latest('w') == null) setTodayWeight(r1(now));
-      const ru = type === 'cut' || type === 'bulk';
-      const out = { type, k: r0(val(s, 'gK')), p: r0(val(s, 'gP') || 0), f: r0(val(s, 'gF') || 0), c: r0(val(s, 'gC') || 0), rng,
-        tw: ru ? tw : r1(now), rate: ru ? rate : 0, tbf: val(s, 'gBf') ?? src.tbf, sw: r1(now), pin: { ...pin } };
-      s._guard = null; closeSheet(true);
-      if (isNew) { const base = q('gN').value.trim() || autoName(), used = new Set(S.goals.map(x => x.name)); let name = base, n = 2; while (used.has(name)) name = `${base} ${n++}`;
-        const ng = { id: uid(), name, ...out }; S.goals.push(ng); S.goalActive = ng.id; save(); renderAll(true); toast(`${name} created`); setTimeout(() => goalMenu(ng.id), 120); }
-      else { const nm = q('gN').value.trim() || autoName(); Object.assign(g0, out, nm ? { name: nm } : {}); save(); renderAll(true); if (back) setTimeout(back, 120); }
-    });
-  }, 'ps');
+  }, 'ps gs');
 }
 
 /* ================= budget ================= */
@@ -5148,42 +4967,6 @@ const qty = (e, g) => isPc(e) ? `${r0(g / e.uw)} pc` : g >= 1000 ? `${r1(g / 100
 function perSet(el, v) { el.querySelectorAll('button').forEach(b => { const on = b.dataset.v === v; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); }
 const CHK_W = '<svg viewBox="0 0 14 14" fill="none"><path d="M2.5 7.5L5.5 10.5L11.5 3.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const bought = () => (S.ui.bought ||= {});
-function renderBudget() {
-  const b = budget(), days = S.ui.bdays, cur = esc(S.ui.cur), B = bought();
-  $('#budPlan').textContent = plan().name; $('#bhCur').textContent = S.ui.cur;
-  const seg = $('#bseg'); if (seg.dataset.v !== String(days) || !seg.querySelector('.on')) requestAnimationFrame(() => segSet(seg, String(days)));
-  const todo = b.rows.filter(r => !B[r.e.id]), done = b.rows.filter(r => B[r.e.id]);
-  const sum = rs => rs.reduce((s, r) => s + (r.cost || 0), 0), left = sum(todo), inCart = sum(done);
-  tween('bh', $('#bhVal'), left, money);
-  $('#bhSub').textContent = !b.rows.length ? 'Nothing planned yet'
-    : !todo.length ? `All in the cart · ${money(b.total)} ${S.ui.cur} for ${days} days`
-    : inCart ? `left to buy · ${money(inCart)} already in the cart` : `for ${days} days · about ${money(b.total / days)} a day`;
-  const row = r => {
-    const e = r.e, muted = r.cost == null, bits = [];
-    if (r.packs != null) bits.push(`<span>${r.packs} × ${qty(e, e.pk)}</span>`); else bits.push(`<span>${qty(e, r.need)}</span>`);
-    if (e.pr) bits.push(`<span><i>${money(e.pr)}</i> each</span>`); else bits.push(`<span>${e.pk ? 'add price' : 'add pack & price'}</span>`);
-    return `<li class="row brow${muted ? ' muted' : ''}" data-id="${e.id}"><div class="rc">
-      <button class="bchk" data-chk="${e.id}" aria-label="${esc(e.name)}: ${B[e.id] ? 'in cart' : 'to buy'}" aria-pressed="${!!B[e.id]}">${CHK_W}</button>
-      <div class="info" data-act="info"><div class="name">${esc(e.name)}</div><div class="mac">${bits.join('')}</div></div>
-      <div class="amt">${muted ? '' : money(r.cost)}</div></div></li>`;
-  };
-  let h = '';
-  if (!b.rows.length) h = `<div class="empty"><b>Nothing to buy</b>${esc(plan().name)} has no portions yet.</div>`;
-  if (todo.length) h += `<div class="bcap">To buy<span class="r">${todo.length}</span></div><ul class="bcard slist" data-list="bud">${todo.map(row).join('')}</ul>`;
-  if (done.length) h += `<div class="bcap">In the cart<button id="budClear">Uncheck all</button></div><ul class="bcard done slist" data-list="bud">${done.map(row).join('')}</ul>`;
-  const miss = b.rows.filter(r => r.cost == null).length;
-  h += `<p class="bfoot">${miss ? `${miss} without a price aren’t counted. ` : ''}${b.unused ? `${b.unused} products are at 0 in ${esc(plan().name)}. ` : ''}Prices in ${cur}.</p>`;
-  $('#bcards').innerHTML = h;
-  const cl = $('#budClear'); if (cl) cl.addEventListener('click', () => budFlip(() => { S.ui.bought = {}; }));
-}
-function budFlip(fn) { const root = $('#bcards'), before = snapRects(root); fn(); save(); renderBudget(); playFlip(before, {}, root); }
-$('#bcards').addEventListener('click', e => { const c = e.target.closest('[data-chk]'); if (!c) return;
-  haptic(); const id = c.dataset.chk; budFlip(() => { const B = bought(); if (B[id]) delete B[id]; else B[id] = 1; }); });
-segBind($('#bseg'), v => { S.ui.bdays = +v; haptic(); budFlip(() => {}); });
-$('#budPlanBtn').addEventListener('click', () => planMenu($('#budPlanBtn')));
-$('#budMore').addEventListener('click', () => menu($('#budMore'), [
-  { label: 'Uncheck all', disabled: !Object.keys(bought()).length, do: () => budFlip(() => { S.ui.bought = {}; }) },
-  { label: 'Currency', right: S.ui.cur, do: () => nameSheet('Currency', S.ui.cur, 'Save', v => { S.ui.cur = v; save(); renderBudget(); }) }]));
 
 /* ================= measure ================= */
 const mlog = $('#mlog'), chart = $('#chart');
@@ -5397,6 +5180,7 @@ function syncTabs() {
   document.querySelectorAll('.tab').forEach(t => { const on = t.dataset.tab.toLowerCase() === S.ui.tab; t.classList.toggle('on', on); t.toggleAttribute('aria-current', on); });
   $('#secMeal').hidden = S.ui.tab !== 'meal'; $('#secMeasure').hidden = S.ui.tab !== 'measure'; $('#secBudget').hidden = S.ui.tab !== 'budget'; $('#secSettings').hidden = S.ui.tab !== 'settings'; $('#secNut').hidden = S.ui.tab !== 'nutrients';
 }
+const tabY = {};   // every tab keeps its own place
 function switchTab(tab) {
   if (M6.pages.length) { msClosePage(S.ui.tab !== tab); if (S.ui.tab === tab) return haptic(); }
   if (M6.full) { const f = M6.full.querySelector('.no'); if (f) f.click(); else { document.body.classList.remove('m6-fs'); M6.full.remove(); M6.full = null; m6All(); } if (S.ui.tab === tab) return; }
@@ -5405,8 +5189,8 @@ function switchTab(tab) {
   if (editing) commitKeypad(); swClose(false); if (precise) { precise.holding = false; precise.close(); }
   const from = secOf(S.ui.tab), dir = TABS.indexOf(tab) > TABS.indexOf(S.ui.tab) ? 1 : -1;
   const go = () => {
-    S.ui.tab = tab; save(); syncTabs();
-    instant = true; renderAll(false); instant = false; collapse(true); fitRoom(); if (tab === 'measure') setTimeout(m6Morning, RM ? 0 : 260);
+    tabY[S.ui.tab] = scrollY; S.ui.tab = tab; save(); syncTabs();
+    instant = true; renderAll(false); instant = false; scrollTo({ top: tabY[tab] || 0, behavior: 'instant' }); collapse(true); fitRoom(); if (tab === 'measure') setTimeout(m6Morning, RM ? 0 : 260);
     if (RM) return;
     const to = secOf(tab);
     to.animate([{ opacity: 0, transform: `translateX(${16 * dir}px)` }, { opacity: 1, transform: 'none' }], { duration: 420, easing: SPRING });
@@ -5634,7 +5418,7 @@ function nOver(html, ready) {
     const close = () => box.remove(); box.querySelectorAll('[data-ox]').forEach(b => b.addEventListener('click', () => { haptic(); close(); }));
     if (!RM) box.animate([{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'none' }], { duration: 320, easing: SPRING });
     ready(box, close); kpBind(box); return; }
-  sheet(html, s => { s.querySelectorAll('[data-ox]').forEach(b => b.addEventListener('click', () => closeSheet())); ready(s, () => closeSheet()); });
+  sheet('', s => { psPaged(s); new MutationObserver(() => { psPaged(s); setTimeout(() => { if (openSheet && openSheet.s === s && !s.querySelector('.nu-pick')) closeSheet(); }, 30); }).observe(s, { childList: true }); requestAnimationFrame(() => nOver(html, ready)); }, 'ps gs pd');
 }
 /* inside the product sheet a page closes with ‹ on the left, like a page in iOS */
 function psBack(box) { if (!openSheet || !openSheet.s.classList.contains('ps')) return; const b = box.querySelector('[data-ox],[data-np-x]'); if (b) { b.innerHTML = PSI.back; b.classList.add('ps-back'); b.setAttribute('aria-label', 'Back'); }
@@ -5969,7 +5753,6 @@ function nMissing(mix) {   // counted products whose vitamins and minerals are u
   mix.forEach(([p]) => nPlanItems(p).forEach(([e]) => { if (seen.has(e.id)) return; seen.add(e.id); if (!nMap(e)) none.push(e); }));
   return { none }; }
 const nRow = (x, attr) => `<li class="row" ${attr}><div class="rc"><span class="pill nst-${x.ig ? 'ig' : x.s}">${nTile(x)}</span><div class="info"><div class="name">${x.n.n}</div><div class="mac">${x.ig ? '<i>ignored ·</i> ' : ''}${nAmt(x)}</div></div></div></li>`;
-function renderNut() { const el = $('#nutBody'); if (el) renderNut2(el); }
 /* ================= Nutrients · product ideas (24 Oct evening) =================
    An idea is a product: the nutrients it closes and roughly how much — as plain text. Add puts it into "To review" on Meal
    (no grams are forced in; portions and KCAL P F C stay on Meal / Balance). Already in the plan but too little → a button to its row.
@@ -6029,22 +5812,6 @@ function nIdeas() {
   });
   nIdeaKey = key; nIdeaVal = { ideas, p, hid: hide.size }; return nIdeaVal;
 }
-function nIdeaCard(x, i) {   // 25 Oct (Z3): what we fix comes first, the product second
-  const e = x.c.e || null, them = x.names.length > 1 ? 'them' : 'it', q = g => nQty(e && e.t !== 'g' ? e : null, g);
-  const sym = nm => { const z = NUT.find(n => n.n === nm); return z ? (z.s && z.s.length <= 3 ? z.s : z.n) : nm; };
-  const tagOf = xs => xs.length > 3 ? xs.slice(0, 3).map(sym).join(' · ') + ` +${xs.length - 3}` : xs.map(sym).join(' · ');
-  let title, tag, tagCls = '', txt, btn;
-  if (x.kind === 'over') { title = x.names.length > 1 ? `${x.names.length} over the limit` : x.names[0]; tag = x.pct ? `${x.pct}% of limit` : 'over the limit'; tagCls = ' over';
-    txt = x.G > 0 ? `about ${q(x.G)} keeps ${them} under` : `without it ${them === 'it' ? 'it fits' : 'they fit'}`; btn = 'Show'; }
-  else { const z = x.names.map(nm => NUT.find(n => n.n === nm)).filter(Boolean), allVit = z.length && z.every(n => n.g === 'vit'), allMin = z.length && z.every(n => n.g === 'min');
-    title = x.names.length > 1 ? `${x.names.length} ${allVit ? 'vitamins' : allMin ? 'minerals' : 'nutrients'} short` : x.names[0];
-    tag = x.names.length > 1 ? tagOf(x.names) : x.part ? `${x.part}% covered` : 'short';
-    const cov = x.part ? `covers ${x.part}%` : `covers ${them}`;
-    txt = x.kind === 'more' ? `${q(x.c.g0)} in the plan · about ${q(x.G)} ${cov}` : `about ${q(x.G)} ${cov}`; btn = x.kind === 'add' ? 'Add' : 'Show'; }
-  return `<div class="nu-cw" data-idea="${i}"><button class="nu-ign" data-hide="${i}" tabindex="-1">${N_EYE}<span>Hide</span></button><div class="nu-card ni-card">
-    <div class="ni-tx"><div class="ni-t"><span>${esc(title)}</span><em class="ni-tag${tagCls}">${esc(tag)}</em></div><div class="ni-a"><b>${esc(x.c.name)}</b> · ${txt}</div></div>
-    <button type="button" class="ni-go" data-go="${i}">${btn}</button></div></div>`;
-}
 const gOf0 = x => x.p === plan() ? x.c.e.g : (x.p.g[x.c.id] || 0);
 function nGoMeal(id, p) {   // open Meal on the plan and flash the product's row
   if (p && p !== plan()) { S.active = p.id; applyGrams(p); save(); }
@@ -6057,126 +5824,16 @@ function nIdeaGo(x) {
   if (x.kind !== 'add') return nGoMeal(x.c.id, x.p);
   const p = x.p; let e = x.c.e, nw = false;
   if (x.c.cat) { const c = x.c.cat; e = { id: uid(), t: 'f', name: x.c.name, g: 0, n: { k: r0(c.n[0]), p: r1(c.n[1]), f: r1(c.n[2]), c: r1(c.n[3]) }, m: { ...c.m }, src: { t: 'db', id: c.id, d: c.d || x.c.name } }; S.items.push(e); nw = true; }
-  revOf(p)[e.id] = { ph: x.G, why: x.names, nw }; save(); nIdeaKey = ''; nSwOpen = null; renderNut();
+  revOf(p)[e.id] = { ph: x.G, why: x.names, nw }; save(); nIdeaKey = ''; renderNut();
   toast(`${e.name} added to ${p.name}`, { label: 'Open', fn: () => nGoMeal(e.id, p) });
 }
 function nIdeaHide(x) {
-  const n = nst(); n.hide = n.hide || []; n.hide.push(x.c.id); save(); nSwOpen = null; nIdeaKey = ''; renderNut();
+  const n = nst(); n.hide = n.hide || []; n.hide.push(x.c.id); save(); nIdeaKey = ''; renderNut();
   toast('Hidden', { label: 'Undo', fn: () => { const k = n.hide.indexOf(x.c.id); if (k >= 0) n.hide.splice(k, 1); save(); nIdeaKey = ''; renderNut(); } });
 }
 const nRow2 = x => `<button class="nr${x.ig ? ' ig' : ''}" data-n="${x.n.id}"><span class="nm">${x.n.n}</span>${x.s === 'nd' || x.p === null ? '<span class="bar"></span>' : `<span class="bar nst-${x.s}"><i style="width:${Math.min(100, x.p)}%"></i></span>`}<span class="pv nst-${x.s}">${x.ig ? 'off' : x.s === 'nd' ? '?' : x.p === null ? nFmt(x.v) : x.p + '%'}</span>${N_CHEV}</button>`;
 /* 25 Oct (Z3): coverage on top — needs as bars by group (more is better), limits as gauges (less is better) */
-function nStats(R) {
-  const NEED = R.filter(x => !x.ig && x.q.t), LIMS = R.filter(x => !x.ig && x.q.lim).sort((a, b) => (b.p || 0) - (a.p || 0));
-  const known = NEED.filter(x => x.s !== 'nd' && x.p != null), avg = known.length ? Math.round(known.reduce((t, x) => t + Math.min(100, x.p), 0) / known.length) : 0;
-  const H = 96, bh = x => x.s === 'nd' || x.p == null ? 4 : Math.max(3, Math.round(Math.min(x.p, 150) / 150 * H));
-  const groups = ['vit', 'min', 'fat', 'carb', 'amino'].map(g => { const xs = NEED.filter(x => x.n.g === g); if (!xs.length) return '';
-    const srt = xs.filter(x => x.s !== 'nd').sort((a, b) => b.p - a.p).concat(xs.filter(x => x.s === 'nd'));
-    return `<div class="nz-g" style="flex:${xs.length} 0 0"><div class="nz-gc">${srt.map(x => `<i class="${x.s}" style="height:${bh(x)}px" title="${x.n.n}"></i>`).join('')}</div><div class="nz-gl">${{ vit: 'Vit', min: 'Min', fat: 'Fats', carb: 'Carbs', amino: 'Amino' }[g]}</div></div>`; }).join('');
-  const kept = LIMS.filter(x => x.s === 'ok').length, ga = LIMS.map(x => { const nm = { 'Saturated fat': 'Sat. fat' }[x.n.n] || x.n.n, w = x.s === 'nd' || x.p == null ? 0 : Math.min(x.p, 150) / 150 * 100;
-    return `<div class="nz-ga"><div class="nz-gt"><i class="${x.s}" style="width:${w.toFixed(0)}%"></i><span></span></div><div class="nz-gn"><span>${nm}</span><b class="${x.s}">${x.s === 'nd' ? '?' : x.p + '%'}</b></div></div>`; }).join('');
-  return `<div class="nz"><div class="nz-h"><span>NEEDS · MORE IS BETTER</span><span>${NEED.filter(x => x.s === 'ok').length} of ${NEED.length} ok</span></div>
-    <div class="nz-big"><b>${avg}%</b><span>of daily needs, on average</span></div>
-    <div class="nz-grp">${groups}<span class="nz-l100"><em>100%</em></span></div>
-    ${LIMS.length ? `<div class="nz-h nz-h2"><span>LIMITS · LESS IS BETTER</span><span>${kept} of ${LIMS.length} kept</span></div><div class="nz-gas" style="grid-template-columns:repeat(${LIMS.length},minmax(0,1fr))">${ga}</div>` : ''}</div>`;
-}
-function renderNut2(el) {
-  const { R, days, mix, grams } = nRows();
-  const bad = nBad(R), ok = R.filter(x => x.s === 'ok').length, nd = R.filter(x => x.s === 'nd').length, ign = R.filter(x => x.ig);
-  $('#nutTitle').textContent = nTitle(); $('#secNut').classList.toggle('nu-allpg', nAll && !!grams);
-  if (!grams) { nAll = false; el.innerHTML = `<div class="bud-hero"><div class="bh-num"><span>0</span><span class="bh-u">counted</span></div><div class="bh-sub">${mix.length ? 'Add portions on Meal.' : 'Pick what you eat above.'}</div></div>`; return; }
-  const I = bad.length ? nIdeas() : { ideas: [], hid: 0 }, ideas = I.ideas;
-  const bind = () => {
-    el.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => { haptic(); nIdeaGo(ideas[+b.dataset.go]); }));
-    el.querySelectorAll('[data-hide]').forEach(b => b.addEventListener('click', () => { haptic(); nIdeaHide(ideas[+b.dataset.hide]); }));
-    el.querySelectorAll('.nu-cw').forEach(nSwBind);
-    el.querySelectorAll('[data-n]').forEach(b => b.addEventListener('click', () => { haptic(); nDetail(b.dataset.n); }));
-    el.querySelectorAll('[data-s]').forEach(b => b.addEventListener('click', () => { haptic(); suppSheet(S.supp.find(s => s.id === b.dataset.s)); }));
-  };
-  if (nAll) {
-    el.innerHTML = `<button class="ni-back" id="niBack">${N_BACK}Nutrients</button><div class="ni-pt">All ideas</div>
-      <div class="ni-cards">${ideas.map(nIdeaCard).join('')}</div>${ideas.length ? '' : '<p class="ni-none">No more ideas with these products.</p>'}
-      ${I.hid ? `<button class="ni-hid" id="niUnhide">${I.hid} hidden · show</button>` : ''}`;
-    $('#niBack').addEventListener('click', () => { haptic(); nAll = false; renderNut(); scrollTo(0, 0); });
-    const uh = $('#niUnhide'); if (uh) uh.addEventListener('click', () => { haptic(); nst().hide = []; save(); nIdeaKey = ''; renderNut(); });
-    bind(); return;
-  }
-  const top = ideas.slice(0, 3);
-  const grp = g => { const xs = R.filter(x => x.n.g === g); return `<div class="bcap ni-gc">${NG[g]}<span class="r"><em>${xs.filter(x => x.s === 'ok').length}</em> of ${xs.length} ok</span></div><div class="nr-l ni-card-l">${xs.map(nRow2).join('')}</div>`; };
-  const sup = S.supp.map(s => `<li class="row" data-s="${s.id}"><div class="rc"><span class="pill">${s.pcs}pc</span><div class="info"><div class="name">${esc(s.name)}</div><div class="mac">${Object.entries(s.n || {}).map(([k, v]) => { const n = NUT.find(z => z.id === k); return n ? `<span><i>${n.s}</i>${nFmt(v * s.pcs)}</span>` : ''; }).join('') || '<i>no nutrients yet</i>'}</div></div></div></li>`).join('');
-  el.innerHTML = `${nStats(R)}
-    ${top.length ? `<div class="bcap ni-cap ni-fix">Fix first<span class="r">${bad.length} to fix</span></div><div class="ni-cards">${top.map(nIdeaCard).join('')}</div>` : `<div class="bcap ni-cap ni-fix">${bad.length ? `${bad.length} to fix` : 'Nothing to fix'}</div>`}
-    ${ideas.length > 3 || I.hid ? `<button class="ni-all" id="nuAll">More ideas <em>${ideas.length}</em></button>` : ''}
-    <div class="bcap ni-cap">All nutrients<span class="r"><em>${ok}</em> ok · <button class="nu-lk" id="nuUnk">${nd} no data</button></span></div>
-    ${['vit', 'min', 'fat', 'carb', 'amino'].map(grp).join('')}
-    <div class="bcap">Supplements<button id="nuAddSup">+ Add</button></div>
-    ${sup ? `<ul class="list nu-l">${sup}</ul>` : ''}
-    ${ign.length ? `<div class="bcap">Ignored<button id="nuIgn">${ign.length}</button></div>` : ''}
-    <button class="ni-how" id="nuHow">How it’s counted</button>`;
-  bind();
-  const a = $('#nuAll'); if (a) a.addEventListener('click', () => { haptic(); nAll = true; renderNut(); scrollTo(0, 0); });
-  $('#nuHow').addEventListener('click', () => { haptic(); nHow(); });
-  $('#nuUnk').addEventListener('click', () => { haptic(); nMissingSheet(); });
-  $('#nuAddSup').addEventListener('click', () => { haptic(); suppSheet(null); });
-  const ig = $('#nuIgn'); if (ig) ig.addEventListener('click', () => { haptic(); nIgnored(); });
-}
 /* swipe a card left → Ignore (same distance and spring as the list swipe on Meal) */
-let nSwOpen = null;
-function nSwClose() { if (!nSwOpen) return; const c = nSwOpen; nSwOpen = null; c.classList.remove('open'); c.querySelector('.nu-card').style.transform = ''; }
-function nSwBind(w) {
-  const card = w.querySelector('.nu-card'); let x0 = 0, y0 = 0, dx = 0, mode = null;
-  w.addEventListener('touchstart', e => { if (nSwOpen && nSwOpen !== w) nSwClose(); x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; dx = 0; mode = null; card.style.transition = 'none'; }, { passive: true });
-  w.addEventListener('touchmove', e => { const mx = e.touches[0].clientX - x0, my = e.touches[0].clientY - y0;
-    if (!mode) { if (Math.abs(mx) < 8 && Math.abs(my) < 8) return; mode = Math.abs(mx) > Math.abs(my) ? 'x' : 'y'; }
-    if (mode !== 'x') return; const base = w.classList.contains('open') ? -92 : 0; dx = Math.min(0, Math.max(-130, base + mx)); card.style.transform = `translateX(${dx}px)`; }, { passive: true });
-  w.addEventListener('touchend', () => { card.style.transition = ''; if (mode !== 'x') return; const open = dx < -46; w.classList.toggle('open', open); card.style.transform = open ? 'translateX(-92px)' : ''; if (open) { nSwOpen = w; haptic(); } else if (nSwOpen === w) nSwOpen = null; });
-}
-function nIgnore(id) { const ig = nst().ign, n = NUT.find(z => z.id === id), i = ig.indexOf(id);
-  if (i >= 0) ig.splice(i, 1); else ig.push(id); save(); nSwOpen = null; renderNut();
-  toast(i >= 0 ? `${n.n} counted again` : `${n.n} ignored`, i >= 0 ? null : { label: 'Undo', fn: () => { const k = ig.indexOf(id); if (k >= 0) ig.splice(k, 1); save(); renderNut(); } }); }
-function nDetail(id) {
-  const { R } = nRows(), x = R.find(r => r.n.id === id), n = x.n, src = Object.entries(x.a.src).sort((a, b) => b[1] - a[1]).slice(0, 4), tot = src.reduce((s, z) => s + z[1], 0) || 1;
-  sheet(`<div class="sh-head"><span class="sh-kick">${NG[n.g]}</span><span class="nu-sht">${n.n}</span>${XBTN}</div>
-    <div class="bh-num nu-dbig"><span>${x.s === 'nd' ? '?' : nFmt(x.v)}</span><span class="bh-u">${x.q.t ? `of ${nFmt(x.q.t)} ${n.u} a day` : x.q.lim ? `limit ${nFmt(x.q.lim)} ${n.u}` : `${n.u} a day`}</span>${x.p !== null && x.s !== 'nd' ? `<em class="nst-${x.s}">${x.p}%</em>` : ''}</div>
-    <div class="nu-txt"><b>What it does</b>${esc(n.d)}</div>${n.lo !== '—' ? `<div class="nu-txt"><b>Too little</b>${esc(n.lo)}</div>` : ''}${n.hi !== '—' ? `<div class="nu-txt"><b>Too much</b>${esc(n.hi)}</div>` : ''}
-    ${src.length ? `<div class="cap">Where it comes from</div><div class="bal-rows">${src.map(([f, v]) => `<div class="bal-r"><b>${esc(f)}</b><em>${Math.round(v / tot * 100)}%</em></div>`).join('')}</div>` : ''}
-    ${x.s === 'short' || x.s === 'over' || x.ig ? `<div class="btnrow wide"><button class="sbtn plain" id="nuIg">${x.ig ? 'Count it again' : 'Ignore'}</button></div>` : ''}`, s => {
-    const b = s.querySelector('#nuIg'); if (b) b.addEventListener('click', () => { closeSheet(); haptic(); nIgnore(id); }); });
-}
-function nIgnored() { const ig = nst().ign;
-  sheet(`<h3>Ignored${XBTN}</h3><p class="note">Not counted as problems, ideas or in Balance.</p><div class="bal-rows">${ig.map(id => { const n = NUT.find(z => z.id === id); return n ? `<div class="bal-r"><b>${n.n}</b><button class="so-chip" data-un="${id}">Count again</button></div>` : ''; }).join('')}</div>`, s => {
-    s.querySelectorAll('[data-un]').forEach(b => b.addEventListener('click', () => { ig.splice(ig.indexOf(b.dataset.un), 1); save(); haptic(); closeSheet(); renderNut(); })); });
-}
-function nHow() {
-  const q = nNeeds(), who = q.set ? `${q.f ? 'Female' : 'Male'}, ${q.a}` : 'not set';
-  sheet(`<h3>How it’s counted${XBTN}</h3><div class="nu-how-l">
-    <div><span class="pill nst-short">62%</span><p><b>To fix · not enough</b>Below 90% of the daily need, on average over the chosen days.</p></div>
-    <div><span class="pill nst-over">232%</span><p><b>To fix · too much</b>Above the safe upper limit — or above the limit for sugar, salt, saturated and trans fat.</p></div>
-    <div><span class="pill nst-ok">104%</span><p><b>OK</b>90% of the need or more, and under the limit.</p></div>
-    <div><span class="pill nst-nd">?</span><p><b>Unknown</b>More than half of the food has no data for it. Not counted as a problem.</p></div></div>
-    <div class="bal-rows nu-needs"><button class="bal-r" id="nuProf"><b>Needs for</b><em class="nu-nf">${who} · ${Math.round(q.w)} kg</em></button></div>
-    <p class="note">NIH daily values. Weight is your last weigh-in; fiber, sugar and saturated fat follow ${esc(goal().name)} calories.</p>
-    <button class="sbtn primary" data-close>Got it</button>`, s => {
-    s.querySelector('#nuProf').addEventListener('click', () => { haptic(); profileSheet(() => renderNut()); }); });
-}
-function nPicker() {
-  const n = nst(); let mode = n.mode; const week = n.week.slice(), order = n.order.slice(); let every = n.every;
-  const opt = (sel, none) => (none ? `<option value="">No plan</option>` : '') + S.plans.map(p => `<option value="${p.id}"${p.id === sel ? ' selected' : ''}>${esc(p.name)}</option>`).join('');
-  const body = () => mode === 'every' ? `<div class="bal-r nu-pr"><span>Every day</span><select data-k="every">${opt(every)}</select></div>`
-    : mode === 'week' ? WD.map((d, i) => `<div class="bal-r nu-pr"><span>${d}</span><select data-k="w${i}">${opt(week[i], true)}</select></div>`).join('')
-    : `<p class="note">Day 1, day 2, day 3… then the list starts over. A different menu every day of the month — just add 30 days.</p>${order.map((id, i) => `<div class="bal-r nu-pr"><span class="nu-num">${i + 1}</span><select data-k="o${i}">${opt(id)}</select><button class="nu-del" data-del="${i}" aria-label="Remove day">${ICON.x}</button></div>`).join('')}<button class="so-chip nu-addday" id="nuAddDay">+ Add a day</button>`;
-  sheet(`<h3>What do you eat?${XBTN}</h3><div class="seg" data-v="${mode}"><i class="thumb"></i><button data-v="every">Every day</button><button data-v="week">By weekday</button><button data-v="order">In order</button></div>
-    <div class="bal-rows" id="nuPB"></div><button class="sbtn primary" id="nuDone">Done</button>`, s => {
-    const draw = () => { s.querySelector('#nuPB').innerHTML = body();
-      s.querySelectorAll('select').forEach(sel => sel.addEventListener('change', () => { const k = sel.dataset.k, v = sel.value || null;
-        if (k === 'every') every = v; else if (k[0] === 'w') week[+k.slice(1)] = v; else order[+k.slice(1)] = v; }));
-      s.querySelectorAll('[data-del]').forEach(b => b.addEventListener('click', () => { if (order.length > 1) { order.splice(+b.dataset.del, 1); haptic(); draw(); } }));
-      const ad = s.querySelector('#nuAddDay'); if (ad) ad.addEventListener('click', () => { order.push(order[order.length - 1] || S.active); haptic(); draw(); const pb = s.querySelector('#nuPB'); pb.scrollTop = pb.scrollHeight; }); };
-    const seg = s.querySelector('.seg'); seg.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { mode = b.dataset.v; segSet(seg, mode); haptic(); draw(); }));
-    draw();
-    s.querySelector('#nuDone').addEventListener('click', () => { Object.assign(n, { mode, every, week, order }); nMore = false; save(); closeSheet(); haptic(); renderNut(); });
-  });
-}
 /* tiles of nutrient values — shared by the supplement sheet and «from the label» */
 const nVt = (f, label, val, unit, attr) => `<div class="vt" data-f="${f}"><span class="l">${label}</span><b><span class="v"></span><i class="cr"></i><span class="u">${unit || ''}</span><input ${attr || ''} inputmode="decimal" enterkeyhint="next" value="${val ?? ''}" placeholder="0" autocomplete="off" aria-label="${label}"></b></div>`;
 function nTiles(host, d, extraFirst) { let first = true;
@@ -6194,43 +5851,6 @@ function nTiles(host, d, extraFirst) { let first = true;
       toast('Nutrients removed', { label: 'Undo', fn: () => { Object.assign(d, keep); draw(); } }); });
     if (host._after) host._after(); };
   draw(); return draw;
-}
-function suppSheet(sp) {
-  const isNew = !sp, d = sp ? JSON.parse(JSON.stringify(sp)) : { id: uid(), name: '', pcs: 1, n: {} };
-  sheet(`<div class="sh-head"><span class="sh-kick">${isNew ? 'New supplement' : 'Supplement'}</span><input class="sh-name" id="spName" placeholder="Name" value="${esc(d.name)}" autocomplete="off">${isNew ? '' : `<button class="sh-ic red" id="spDel" aria-label="Delete">${ICON.trash}</button>`}${XBTN}</div>
-    <div class="cap">Taken every day, whatever the plan</div>
-    <div class="card c3">${nVt('spPcs', 'Pieces a day', d.pcs, '', 'id="spPcs"')}</div>
-    <div class="cap">In one piece · from the label</div><button type="button" class="sp-scan" id="spScan">${SCAN_IC}<span>Scan the label</span></button><div class="card c3" id="spT"></div>
-    <div class="nu-eff" id="spEff"></div>
-    <button class="sbtn primary" id="spSave">${isNew ? 'Add supplement' : 'Save'}</button>`, s => {
-    const host = s.querySelector('#spT');
-    const eff = () => { const { R } = nRows(), out = []; Object.entries(d.n).forEach(([k, v]) => { const x = R.find(r => r.n.id === k); if (!x || v === '') return;
-        const old = sp ? (sp.n[k] || 0) * sp.pcs : 0, add = (+v || 0) * (d.pcs || 1), tv = x.v - old + add, base = x.q.t || x.q.lim, ul = x.n.ul && x.n.uls ? x.n.ul : null, pills = x.a.sv - old + add;
-        out.push(`<div class="bal-r"><b>${x.n.n}${ul ? `<small class="bal-in">pills ${nFmt(pills)}/${nFmt(ul)} ${x.n.u}</small>` : ''}</b><em class="${ul && pills > ul ? '' : 'p'}">${base ? `${Math.round(x.v / base * 100)}% → ${Math.round(tv / base * 100)}%` : nFmt(tv) + ' ' + x.n.u}</em></div>`); });
-      s.querySelector('#spEff').innerHTML = out.length ? `<div class="bal-rows">${out.join('')}</div>` : ''; };
-    host._after = () => host.querySelectorAll('[data-nk]').forEach(i => i.addEventListener('input', eff));
-    const redraw = nTiles(host, d.n); eff();
-    s.querySelector('#spScan').addEventListener('click', () => { haptic(); nCam('supp', r => {
-      const got = Object.entries(r.m || {}).filter(([k, v]) => NUT.some(z => z.id === k) && v != null);
-      if (!got.length) return toast('Nothing read — try again closer, or type the values in');
-      got.forEach(([k, v]) => { d.n[k] = v; }); redraw(); eff(); haptic();
-      toast(`Read ${got.length} ${got.length === 1 ? 'value' : 'vitamins and minerals'} — check them against the label`); }); });
-    s.querySelector('#spPcs').addEventListener('input', e => { d.pcs = Math.max(1, Math.min(20, parseInt(e.target.value) || 1)); eff(); });
-    s.querySelector('#spSave').addEventListener('click', () => { d.name = s.querySelector('#spName').value.trim() || 'Supplement';
-      Object.keys(d.n).forEach(k => { if (!d.n[k]) delete d.n[k]; });
-      if (isNew) S.supp.push(d); else Object.assign(sp, d); save(); closeSheet(); haptic(); renderNut(); toast(isNew ? `${d.name} added` : 'Saved'); });
-    const del = s.querySelector('#spDel'); if (del) del.addEventListener('click', () => { const i = S.supp.indexOf(sp); S.supp.splice(i, 1); save(); closeSheet(); renderNut();
-      toast(`${sp.name} deleted`, { label: 'Undo', fn: () => { S.supp.splice(i, 0, sp); save(); renderNut(); } }); });
-  });
-}
-function nMissingSheet() {
-  nPrep(); const { none } = nMissing(nMix().mix), ask = none.filter(e => e.src && e.src.t === 'ask'), unk = none.filter(e => !(e.src && e.src.t === 'ask'));
-  const row = (e, t) => `<button class="bal-r" data-lb="${e.id}"><b>${esc(e.name)}</b><em class="nu-nf">${t}</em></button>`;
-  sheet(`<h3>Unknown data${XBTN}</h3><p class="note">Vitamins and minerals of these products aren’t counted. Find them in the database or online, scan the label, or type them in.</p>
-    ${ask.length ? `<div class="cap">Not sure · pick a match</div><div class="bal-rows">${ask.map(e => row(e, 'Pick')).join('')}</div>` : ''}
-    ${unk.length ? `<div class="cap">Unknown</div><div class="bal-rows">${unk.map(e => row(e, 'Find')).join('')}</div>` : ''}
-    ${!none.length ? '<p class="note">Every counted product has data. Iodine, chromium and a few others are rarely known.</p>' : ''}`, s => {
-    s.querySelectorAll('[data-lb]').forEach(b => b.addEventListener('click', () => { haptic(); let e = null; walk(S.items, x => { if (x.id === b.dataset.lb) e = x; }); if (!e) return; closeSheet(true); nFindFor(e, () => { renderNut(); if (nMissing(nMix().mix).none.length) nMissingSheet(); }); })); });
 }
 /* Find nutrients for a saved product (from the unknown list, or the product sheet). after() runs once something is saved. */
 function nFindFor(e, after, sh) {   // sh = the open product sheet's hooks { macros(n) } — macros then go into its tiles instead
@@ -6264,7 +5884,6 @@ function fixCtx() {   // nutrients that can count as problems right now, with th
     const q = x.q, lim = q.lim || (q.ul && !q.uls ? q.ul : null); return { id: x.n.id, n: x.n, t90: q.t && !q.lim ? q.t * .9 : null, lim, N0: x.v }; });
   return { C, days, bad: nBad(R).length }; }
 const fixPen = (c, N) => (c.t90 && N < c.t90 ? 1 + (c.t90 - N) / c.t90 : 0) + (c.lim && N > c.lim ? 1 + (N - c.lim) / c.lim : 0);
-$('#nutSearch').addEventListener('click', () => { haptic(); nutPick(k => { closeSheet(true); nDetail(k); }, true); });
 window.__nut = { fixCtx, nRows, nIdeas, renderNut, plan: () => plan(), S: () => S, parseLabel, ndbMatch, ndbSearch, ndbLoad, offItem, NDB, set: (name, gr) => { let e; walk(S.items, x => { if (x.name === name) e = x; }); plan().g[e.id] = gr; applyGrams(plan()); renderAll(false); } };   // debugging handle
 
 /* ================= wiring ================= */
@@ -6411,7 +6030,7 @@ document.body.classList.add('f31');
     document.body.append(svg); gl.style.backdropFilter = 'url(#lgBar)';
   }
   /* the edge hangs 34 px below the header and appears with the first 14 px of the list that go under it */
-  const edge = document.createElement('div'); edge.id = 'topEdge'; edge.setAttribute('aria-hidden', 'true'); edge.innerHTML = '<i></i><i></i><i></i><i></i>'; document.body.append(edge);
+  const edge = document.createElement('div'); edge.id = 'topEdge'; edge.setAttribute('aria-hidden', 'true'); edge.innerHTML = '<i></i><i></i><i></i><i></i>'; document.body.append(edge); { const e7 = document.createElement('div'); e7.id = 'edge7'; e7.setAttribute('aria-hidden', 'true'); document.body.append(e7); }
   let raf = 0, ly = null, lo = null;
   const upd = () => { raf = 0; if (S.ui.tab !== 'meal') return;
     const b = mhead.getBoundingClientRect().bottom, y = Math.max(0, Math.round(b + 34)), o = Math.max(0, Math.min(1, (b + 4 - list.getBoundingClientRect().top) / 14)).toFixed(2);
@@ -6428,7 +6047,7 @@ document.body.classList.add('f31');
   const ctx = () => {
     const tab = S.ui.tab || 'meal', sh = document.querySelector('.sheet.show'), mn = document.querySelector('.menu, .popup');
     const tx = el => el ? (el.value || el.textContent || '').replace(/\s+/g, ' ').trim() : '';
-    const shTitle = sh ? [tx(sh.querySelector(':scope > .ps-bar .ps-kick')), tx(sh.querySelector(':scope > .sh-name, :scope > .ps-head')) || tx(sh.querySelector('h1,h2,h3,.sh-title'))].filter(Boolean).join(' · ') : '';
+    const shTitle = sh ? [tx(sh.querySelector(':scope > .ps-bar .ps-kick, :scope > .gs-h .t')), tx(sh.querySelector(':scope > .sh-name, :scope > .ps-head')) || tx(sh.querySelector('h1,h2,h3,.sh-title'))].filter(Boolean).join(' · ') : '';
     const pgs = sh ? [...sh.querySelectorAll('.nu-pick')] : [], pg = pgs.length ? tx(pgs[pgs.length - 1].querySelector('.ps-kick, .nu-h, h3')) || 'да' : '';
     const ae = document.activeElement, fo = ae && ae !== document.body ? (tx(ae.closest('.vt') && ae.closest('.vt').querySelector('.l')) || ae.getAttribute('aria-label') || ae.placeholder || ae.id || '') : '';
     const mnT = mn ? tx(mn.querySelector('.mh, .head, h4')) : '';
@@ -6677,7 +6296,7 @@ function m6Set(d, k, v) { let i = S.log.findIndex(e => e.d === d); if (i < 0) { 
   const e = S.log[i]; m6Put(e, k, v); if (e.w == null && !e.sf && !e.sf7 && !e.circ) S.log.splice(i, 1); }
 const m6Snap = () => JSON.stringify(S.log);
 const m6Back = j => { S.log = JSON.parse(j); save(); m6All(); };
-function m6All() { renderHeader(); msRender(); M6.pages.forEach(p => p.draw()); }
+function m6All() { renderHeader(); msRender(); if (S.ui.tab === 'settings') renderSettings(); if (S.ui.tab === 'nutrients') { nIdeaKey = ''; return renderNut(); } M6.pages.forEach(p => p.draw()); }
 function m6Pts(met) { return logSorted().map(e => ({ t: dnum(e.d), v: met.get(e), d: e.d })).filter(p => p.v != null && isFinite(p.v) && p.v > 0); }
 const m6Need = () => { const t = msToday(); return t.k && !t.w ? 'w' : t.k === 2 && !t.b && m6BodyKeys().length ? 'b' : ''; };
 
@@ -6948,9 +6567,9 @@ function msSchedule() {
     s.querySelector('#scOk').addEventListener('click', () => { haptic(); m.days = days; m.body = bd; m.when = when; save(); closeSheet(); m6All(); });
   }, 'ps gs');
 }
-function m6Prof() {
+function m6Prof(title) {
   const b = S.body || (S.body = {}); let sex = b.sex || 'm', age = b.age ? String(b.age) : '';
-  sheet(`<div class="gs-h"><span class="t">To count body fat</span></div><p class="gs-tip">The formula needs both. Asked once.</p><div class="gs-l"><span>Sex</span><div class="gs-sg r" id="pfS"><button type="button" data-v="m">Male</button><button type="button" data-v="f">Female</button></div></div><label class="gs-l"><span>Age</span><input id="pfA" inputmode="numeric" maxlength="3" placeholder="0" value="${age}" autocomplete="off"></label><div class="gs-b"><button type="button" class="ok" id="pfOk">Save</button></div>`, s => {
+  sheet(`<div class="gs-h"><span class="t">${title || 'To count body fat'}</span></div>${title ? '' : '<p class="gs-tip">The formula needs both. Asked once.</p>'}<div class="gs-l"><span>Sex</span><div class="gs-sg r" id="pfS"><button type="button" data-v="m">Male</button><button type="button" data-v="f">Female</button></div></div><label class="gs-l"><span>Age</span><input id="pfA" inputmode="numeric" maxlength="3" placeholder="0" value="${age}" autocomplete="off"></label><div class="gs-b"><button type="button" class="ok" id="pfOk">Save</button></div>`, s => {
     const paint = () => s.querySelectorAll('#pfS button').forEach(x => { x.classList.toggle('on', x.dataset.v === sex); x.setAttribute('aria-pressed', x.dataset.v === sex); }); paint();
     s.querySelector('#pfS').addEventListener('click', e => { const x = e.target.closest('button'); if (x) { haptic(); sex = x.dataset.v; paint(); } });
     s.querySelector('#pfOk').addEventListener('click', () => { const i = s.querySelector('#pfA'), n = numIn(i.value); if (!(n >= 10 && n <= 110)) { nudge(i); i.focus(); return; } haptic(); b.sex = sex; b.age = Math.round(n); save(); closeSheet(); m6All(); });
@@ -6976,6 +6595,289 @@ function msImport(txt) {
     });
   }, 'ps gs');
 }
+/* ================= Budget, Nutrients, Settings and the popups (26 Dec, the same language as Measure) =================
+   One question per tab: a number, a line of words, one picture, one thing to do. Everything else is a page one level down.
+   Budget — what is left to buy. Nutrients — do I get enough. Settings — a plain list. */
+const m7Dots = `<svg width="17" height="4" viewBox="0 0 17 4" aria-hidden="true"><circle cx="2" cy="2" r="1.6" fill="currentColor"/><circle cx="8.5" cy="2" r="1.6" fill="currentColor"/><circle cx="15" cy="2" r="1.6" fill="currentColor"/></svg>`;
+const m7Head = (t, right = '') => `<div class="m7-h"><button type="button" class="t" data-top><span>${esc(t)}</span>${m7Dots}</button>${right}</div>`;
+const m7Lnk = (k, l, r = '') => `<button type="button" class="m6-l" data-go="${k}"><span>${l}</span><em>${r}</em>${M6CH}</button>`;
+const M7CK = '<svg viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 7.4l2.700 2.700L11 4.600" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const m7Go = (el, map) => el.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b && el.contains(b) && map[b.dataset.go]) { haptic(); map[b.dataset.go](b); } });
+function m7Root(sec) { let r = sec.querySelector(':scope>.m7'); if (!r) { sec.innerHTML = '<div class="m6 m7"></div>'; r = sec.firstChild; } return r; }
+
+/* ---- Budget ---- */
+const m7Mny = v => `<b class="big">${money(v)}</b><u>${esc(S.ui.cur)}</u>`;
+function renderBudget() {
+  const el = m7Root($('#secBudget')), b = budget(), days = S.ui.bdays, B = bought(), sum = rs => rs.reduce((s, r) => s + (r.cost || 0), 0);
+  const todo = b.rows.filter(r => !B[r.e.id]), done = b.rows.filter(r => B[r.e.id]), left = sum(todo), cart = sum(done);
+  const head = m7Head(plan().name, `<button type="button" class="r" data-days aria-label="For how long">${days} ${days === 1 ? 'day' : 'days'} ${M6DN}</button>`);
+  if (!b.rows.length) el.innerHTML = head + `<h2 class="m6-h">Nothing to buy&nbsp;yet</h2><p class="m6-s q">This plan has no portions</p><button type="button" class="m6-go" data-go="meal">Open Meal</button>`;
+  else {
+    const row = r => { const e = r.e, on = !!B[e.id];
+      return `<div class="bu-r${on ? ' on' : ''}" data-id="${e.id}"><button type="button" class="m" data-chk="${e.id}" aria-pressed="${on}"><i>${M7CK}</i><span>${esc(e.name)}<small>${r.packs != null ? `${r.packs} × ${qty(e, e.pk)}` : qty(e, r.need)}</small></span></button><button type="button" class="p${r.cost == null ? ' add' : ''}" data-pr="${e.id}" aria-label="Pack and price of ${esc(e.name)}">${r.cost == null ? 'add price' : money(r.cost)}</button></div>`; };
+    const all = todo.concat(done).filter(r => r.cost).sort((x, y) => (B[y.e.id] ? 1 : 0) - (B[x.e.id] ? 1 : 0) || y.cost - x.cost);
+    const top = todo.length ? `<div class="m6-n">${m7Mny(left)}</div><p class="m6-s q">${cart ? `left to buy, <span class="mn">${money(cart)}</span> in the cart` : `<span class="mn">${money(b.total / days)}</span> a day`}</p><div class="bu-b" aria-hidden="true">${all.map(r => `<i class="${B[r.e.id] ? 'on' : ''}" style="flex:${r.cost} 0 0"></i>`).join('')}</div>`
+      : `<h2 class="m6-h">Everything is<br>in the cart</h2><p class="m6-s q"><span class="mn">${money(b.total)}</span> ${esc(S.ui.cur)} for ${days} days</p><button type="button" class="m6-go" data-go="again">Start a new list</button>`;
+    el.innerHTML = head + top + `<div class="bu-l">${todo.map(row).join('')}</div>${done.length ? `<div class="m7-c"><span>In the cart</span>${todo.length ? '<button type="button" data-go="again">Clear</button>' : ''}</div><div class="bu-l">${done.map(row).join('')}</div>` : ''}`;
+  }
+  if (todo.length) tween('bh', el.querySelector('.m6-n b'), left, money);
+  const flip = fn => { const before = snapRects(el); fn(); save(); renderBudget(); playFlip(before, {}, el); };
+  el.onclick = e => { const t = e.target.closest('button'); if (!t) return; haptic(); const d = t.dataset;
+    if ('top' in d) return planMenu(t);
+    if (d.go === 'meal') return switchTab('meal');
+    if (d.go === 'again') { const keep = { ...B }; flip(() => { S.ui.bought = {}; }); return toast('List cleared', { label: 'Undo', fn: () => { S.ui.bought = keep; save(); renderBudget(); } }); }
+    if ('days' in d) return menu(t, [...[7, 15, 30].map(n => ({ label: `${n} days`, check: days === n, do: () => flip(() => { S.ui.bdays = n; }) })), { label: 'Other', right: [7, 15, 30].includes(days) ? null : String(days), check: ![7, 15, 30].includes(days), do: () => padSheet([{ id: 'd', lab: 'How many days', u: 'days', v: String(days), cap: 'to shop for', dp: 0, ok: n => n >= 1 && n <= 366 }], o => flip(() => { S.ui.bdays = o.d; })) }]);
+    if (d.chk) return flip(() => { const x = bought(); if (x[d.chk]) delete x[d.chk]; else x[d.chk] = 1; });
+    if (d.pr) { const r = find(d.pr); if (!r) return; const x = r.e, w = isPc(x) ? 'pc' : U(x), nm = esc(x.name);
+      padSheet([{ id: 'pk', lab: 'Pack', u: w, v: x.pk ? String(toU(x, x.pk)) : '', cap: `in one pack of ${nm}`, dp: 1, ok: n => n > 0 }, { id: 'pr', lab: 'Price', u: esc(S.ui.cur), v: x.pr ? String(x.pr) : '', cap: `for one pack of ${nm}`, dp: 1, ok: n => n >= 0 }], o => {
+        x.pk = o.pk ? (isPc(x) ? o.pk * x.uw : o.pk) : x.pk; if (o.pr) x.pr = o.pr; else if (o.pr === 0) delete x.pr; save(); renderAll(true); }, x.pk ? 'pr' : 'pk'); } };
+}
+
+/* ---- one number at a time on our pad: a box inside a glass panel, or a panel of its own ---- */
+const PADH = () => `<div class="pd-t" hidden><div class="gs-h"><div class="st"></div></div><div class="gs-r"><div class="nv"></div><p class="ls"></p></div>${gPad()}</div>`;
+const PADB = '<button type="button" class="ok" data-pn hidden></button><button type="button" data-pd hidden>Done</button>';
+function padBox(s, F) {                      // F = { ids(), lab(id), unit(id), cap(id), dp(id), get(id), set(id, text), view(), end() }
+  const q = x => s.querySelector(x); let on = null, fresh = true, t = '';
+  const draw = () => { const L = F.ids(), last = L.indexOf(on) === L.length - 1, one = L.length === 1;
+    q('.pd-t .st').innerHTML = L.map(id => `<button type="button" data-e="${id}" class="${id === on ? 'on' : ''}" aria-pressed="${id === on}">${F.lab(id)}</button>`).join(''); const b = q('.pd-t .st .on'); b.parentElement.scrollLeft = Math.max(0, b.offsetLeft - 70);
+    q('.pd-t .nv').innerHTML = `<b${t ? '' : ' class="ph"'}>${esc(t || '0')}</b><span class="cr"></span><u>${F.unit(on) || ''}</u>`; q('.pd-t .ls').innerHTML = F.cap(on) || '';
+    q('[data-pn]').textContent = last ? F.end ? 'Save' : 'Done' : 'Next'; q('[data-pd]').hidden = last || one; q('[data-pd]').textContent = F.end ? 'Save' : 'Done'; };
+  const go = id => { if (document.activeElement && s.contains(document.activeElement)) document.activeElement.blur(); on = id; fresh = true; const ty = !!id; if (ty) t = F.get(id) || '';
+    s.classList.toggle('typ', ty); s.querySelectorAll('.pd-v,.pd-h').forEach(x => { x.hidden = ty; }); q('.pd-t').hidden = !ty; const ok = q('[data-save]'); if (ok) ok.hidden = ty; q('[data-pn]').hidden = !ty; q('[data-pd]').hidden = !ty; if (ty) draw(); else if (F.view) F.view(); };
+  const end = () => F.end ? F.end() : go(null);
+  s.addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b || b.closest('.nu-pick')) return;
+    if (b.dataset.key) { haptic(); t = (fresh && b.dataset.key !== 'del' ? gKey('', b.dataset.key, F.dp(on)) : gKey(t, b.dataset.key, F.dp(on))).slice(0, 7); fresh = false; F.set(on, t); return draw(); }
+    if (b.dataset.e) { haptic(); return go(b.dataset.e); }
+    if ('pn' in b.dataset) { haptic(); const L = F.ids(), n = L[L.indexOf(on) + 1]; return n ? go(n) : end(); }
+    if ('pd' in b.dataset) { haptic(); return end(); } });
+  return go;
+}
+function padSheet(fields, save, first) {     // fields = [{ id, lab, u, v, cap, dp, ok(n) }]
+  const by = Object.fromEntries(fields.map(f => [f.id, f]));
+  sheet(PADH() + `<div class="gs-b">${PADB}</div>`, s => { const F = { ids: () => fields.map(f => f.id), lab: id => by[id].lab, unit: id => by[id].u, cap: id => by[id].cap, dp: id => by[id].dp || 0, get: id => by[id].v, set: (id, t) => { by[id].v = t; },
+      end: () => { const o = {}; for (const f of fields) { const n = f.v === '' ? null : numIn(f.v); if (n != null && f.ok && !f.ok(n)) { go(f.id); return nudge(s.querySelector('.nv')); } o[f.id] = n; } if (fields.length === 1 && o[fields[0].id] == null) return nudge(s.querySelector('.nv')); closeSheet(); save(o); } };
+    const go = padBox(s, F); go(first || fields[0].id); }, 'ps gs pd');
+}
+
+/* ---- Nutrients ---- */
+const m7Q = (x, g) => { const e = x.c.e && x.c.e.t !== 'g' ? x.c.e : null; return e && isPc(e) ? `${r0(g / e.uw)} × ${esc(x.c.name)}` : `${nQty(e, g)} of ${esc(x.c.name)}`; };
+const m7Sym = nm => { const z = NUT.find(n => n.n === nm); return z && z.s && z.s.length <= 3 ? z.s : nm; };
+function m7Idea(x, full) {                   // what is wrong comes first, the product that helps second
+  const n = x.names.length, z = x.names.map(nm => NUT.find(q => q.n === nm)).filter(Boolean), kind = z.every(q => q.g === 'vit') ? 'vitamins' : z.every(q => q.g === 'min') ? 'minerals' : 'nutrients', them = n > 1 ? 'them' : 'it';
+  const list = n > 3 ? `${x.names.slice(0, 3).map(m7Sym).join(', ')} and ${n - 3} more` : n > 1 ? x.names.map(m7Sym).join(', ') : x.names[0];
+  if (x.kind === 'over') return { a: n > 1 ? `${full ? list : n} over the limit` : `${x.names[0]}${x.pct ? `, ${x.pct}% of the limit` : ' over the limit'}`, c: 'rd', b: x.G > 0 ? `${m7Q(x, x.G)} keeps ${them} under` : `without ${esc(x.c.name)} ${n > 1 ? 'they fit' : 'it fits'}`, btn: 'Show' };
+  const cov = x.part ? `covers ${x.part}%` : `covers ${them}`;
+  return { a: full ? list : n > 1 ? `${n} ${kind} are short` : `${x.names[0]} is short`, c: '', b: x.kind === 'more' ? `${m7Q(x, x.G)} instead of ${nQty(x.c.e, x.c.g0)} ${cov}` : `${m7Q(x, x.G)} ${cov}`, btn: x.kind === 'add' ? 'Add' : 'Show' };
+}
+const m7Col = x => x.ig || x.s === 'nd' || x.s === 'none' || x.p == null ? 'nd' : x.s === 'over' ? 'over' : x.s === 'short' ? 'short' : 'ok';
+const m7Amt = x => `${nFmt(x.v)} ${x.n.u}`;
+function m7Say(x) {                          // one line about a nutrient
+  const f = v => `<span class="mn">${nFmt(v)}</span> ${x.n.u}`;
+  if (x.s === 'nd') return ['Most of this food has no data for it', 'q'];
+  if (x.s === 'over') { const l = x.q.lim || x.q.ul; return [`${f(x.v - l)} over the limit of ${f(l)}`, 'rd']; }
+  if (x.s === 'short') return [`${f(x.q.t - x.v)} short of ${f(x.q.t)} a day`, 'bl'];
+  if (x.s === 'none') return ['There is no daily norm for it', 'q'];
+  return [x.q.t ? `Enough, the need is ${f(x.q.t)} a day` : `Under the limit of ${f(x.q.lim)} a day`, 'q'];
+}
+const M7G = [['Vitamins', ['vit']], ['Minerals', ['min']], ['Amino', ['amino']], ['Other', ['fat', 'carb']]];
+function renderNut() { if (!$('#secNut')) return; m7Nut(); if (S.ui.tab === 'nutrients') M6.pages.forEach(p => p.draw()); }
+function m7Nut() {
+  const el = m7Root($('#secNut')), { R, mix, grams } = nRows();
+  const head = m7Head(nTitle(), `<button type="button" class="r ic" data-go="find" aria-label="Find a nutrient"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.750" cy="8.750" r="6" stroke="currentColor" stroke-width="1.5"/><path d="M13.250 13.250L17.500 17.500" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>`);
+  const bind = (map = {}) => { el.onclick = e => { const b = e.target.closest('button'); if (!b) return; haptic(); if ('top' in b.dataset) return nPicker(); const f = { find: () => m6Page(m7All, { focus: true }), meal: () => switchTab('meal'), eat: () => nPicker(), ...map }[b.dataset.go]; if (f) f(); }; };
+  if (!grams) { el.innerHTML = head + `<h2 class="m6-h">Nothing to count&nbsp;yet</h2><p class="m6-s q">${mix.length ? 'This plan has no portions' : 'Choose what you eat'}</p><button type="button" class="m6-go" data-go="${mix.length ? 'meal' : 'eat'}">${mix.length ? 'Open Meal' : 'Choose plans'}</button>`; return bind(); }
+  const need = R.filter(x => !x.ig && x.q.t), lims = R.filter(x => !x.ig && x.q.lim), kn = need.filter(x => x.s !== 'nd' && x.p != null), avg = kn.length ? r0(kn.reduce((t, x) => t + Math.min(100, x.p), 0) / kn.length) : 0;
+  const bad = nBad(R), ok = need.filter(x => x.s === 'ok').length, over = lims.filter(x => x.s === 'over').sort((a, b) => b.p - a.p)[0], ideas = bad.length ? nIdeas().ideas : [], I = ideas[0] && m7Idea(ideas[0]);
+  const bars = M7G.map(([t, gs]) => { const xs = need.filter(x => gs.includes(x.n.g)), s = xs.filter(x => x.s !== 'nd').sort((a, b) => b.p - a.p).concat(xs.filter(x => x.s === 'nd')); return s.length ? `<div class="g" style="flex:${s.length} 0 0"><div>${s.map(x => `<i class="${m7Col(x)}" data-n="${x.n.id}" style="height:${x.s === 'nd' ? 3 : Math.max(4, Math.min(150, x.p) / 150 * 156).toFixed(0)}px"></i>`).join('')}</div><span>${t}</span></div>` : ''; }).join('');
+  const say = ['of what you need a day', 'q'], num = `<b>${avg}</b><u>%</u>`;
+  el.innerHTML = head + `<div class="m6-n">${num}</div><p class="m6-s q">${say[0]}</p><div class="nu-b" aria-hidden="true"><em></em>${bars}</div>
+    ${I ? `<div class="m6-a"><div><span class="${I.c}">${I.a}</span><small>${I.b}</small></div><button type="button" class="p w" data-go="do">${I.btn}</button></div>` : `<div class="m6-i"><span>${bad.length ? 'No ideas with these products' : 'Nothing to fix'}</span><em></em></div>`}
+    <div class="m6-ls">${m7Lnk('ideas', 'Ideas', ideas.length ? `<b>${ideas.length}</b>` : 'none')}${m7Lnk('lims', 'Limits', over ? `${over.n.n.toLowerCase()} <b class="rd">${over.p}%</b>` : 'all fine')}${m7Lnk('all', 'All nutrients', `<b>${ok}</b> of ${need.length} covered`)}${m7Lnk('supp', 'Supplements', S.supp.length ? `<b>${S.supp.length}</b>` : 'none')}</div>`;
+  bind({ do: () => nIdeaGo(ideas[0]), ideas: () => m6Page(m7Ideas), lims: () => m6Page(m7Lims), all: () => m6Page(m7All), supp: () => m6Page(m7Supp) });
+  /* a finger on the bars: the number and the line show that nutrient; a tap opens it */
+  const ch = el.querySelector('.nu-b'), N = el.querySelector('.m6-n'), L = el.querySelector('.m6-s'), B = [...ch.querySelectorAll('i')]; let P = null, cur = null;
+  const at = x => B.reduce((a, b) => { const r = b.getBoundingClientRect(), q = a.getBoundingClientRect(); return Math.abs(r.left + r.width / 2 - x) < Math.abs(q.left + q.width / 2 - x) ? b : a; });
+  const show = b => { if (b === cur) return; if (cur) cur.classList.remove('sel'); cur = b; ch.classList.toggle('scr', !!b); if (!b) { N.innerHTML = num; L.innerHTML = say[0]; return; } haptic(); b.classList.add('sel'); const x = R.find(z => z.n.id === b.dataset.n); N.innerHTML = x.s === 'nd' ? '<b>?</b>' : `<b>${x.p}</b><u>%</u>`; L.innerHTML = x.s === 'nd' ? `${x.n.n}, no data` : `${x.n.n}, <span class="mn">${nFmt(x.v)}</span> of <span class="mn">${nFmt(x.q.t)}</span> ${x.n.u}`; };
+  ch.addEventListener('pointerdown', e => { P = { x: e.clientX, y: e.clientY, on: false }; });
+  ch.addEventListener('pointermove', e => { if (!P) return; if (!P.on) { const dx = Math.abs(e.clientX - P.x); if (dx < 6 || Math.abs(e.clientY - P.y) > dx) return; P.on = true; try { ch.setPointerCapture(e.pointerId); } catch (x) {} } show(at(e.clientX)); });
+  ch.addEventListener('pointerup', e => { const p = P; P = null; if (p && !p.on) { haptic(); m6Page(m7One, at(e.clientX).dataset.n); } show(null); }); ch.addEventListener('pointercancel', () => { P = null; show(null); });
+}
+const m7Row = x => { const c = m7Col(x), w = x.p == null || x.s === 'nd' ? 0 : Math.min(100, x.p); return `<button type="button" class="m7-n ${c}" data-n="${x.n.id}"><span>${x.n.n}</span><i><u style="width:${w}%"></u></i><em>${x.ig ? 'off' : x.s === 'nd' ? 'no data' : x.p == null ? m7Amt(x) : x.p + '%'}</em></button>`; };
+const m7RowOn = el => el.querySelectorAll('.m7-n[data-n]').forEach(b => b.addEventListener('click', () => { haptic(); m6Page(m7One, b.dataset.n); }));
+function m7Ideas(el) {
+  const { ideas, hid } = nIdeas();
+  el.innerHTML = m6Bar('Ideas') + (ideas.length ? ideas.map((x, i) => { const t = m7Idea(x, true); return `<div class="m6-r m7-i" data-i="${i}"><button type="button" class="del" aria-label="Hide"><svg width="12" height="12" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.500 1.500l7 7M8.500 1.500l-7 7" stroke="#111115" stroke-width="1.600" stroke-linecap="round"/></svg></button><div class="rc"><span class="${t.c}">${t.a}<small>${t.b}</small></span><em>${t.btn}</em></div></div>`; }).join('') : '<p class="m6-e">No more ideas with these products</p>') + (hid ? `<div class="m6-ls">${m7Lnk('un', 'Hidden', `show <b>${hid}</b>`)}</div>` : '');
+  m6BarOn(el); el.querySelectorAll('.m7-i').forEach(r => m6Row(r, () => nIdeaGo(ideas[+r.dataset.i]), () => { haptic(); nIdeaHide(ideas[+r.dataset.i]); }));
+  const u = el.querySelector('[data-go]'); if (u) u.addEventListener('click', () => { haptic(); nst().hide = []; save(); nIdeaKey = ''; renderNut(); });
+}
+function m7Lims(el) {
+  const R = nRows().R.filter(x => !x.ig && x.q.lim).sort((a, b) => (b.p || 0) - (a.p || 0));
+  el.innerHTML = m6Bar('Limits') + R.map(x => { const o = x.s === 'over', nd = x.s === 'nd'; return `<button type="button" class="m7-g ${o ? 'over' : ''}" data-n="${x.n.id}"><span>${x.n.n}</span><em>${nd ? 'no data' : `<b>${nFmt(x.v)}</b> of ${nFmt(x.q.lim)} ${x.n.u}`}</em><i><u style="width:${nd ? 0 : Math.min(150, x.p) / 1.5}%"></u></i></button>`; }).join('');
+  m6BarOn(el); el.querySelectorAll('.m7-g').forEach(b => b.addEventListener('click', () => { haptic(); m6Page(m7One, b.dataset.n); }));
+}
+function m7All(el, pg, arg) {
+  const { R, mix } = nRows(), nd = nMissing(mix).none.length, ig = nst().ign.length, q0 = pg.q || '';
+  el.innerHTML = m6Bar('All nutrients') + `<label class="m7-q"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.750" cy="8.750" r="6" stroke="currentColor" stroke-width="1.8"/><path d="M13.250 13.250L17.500 17.500" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input placeholder="Find a nutrient" value="${esc(q0)}" autocomplete="off" enterkeyhint="search" aria-label="Find a nutrient"></label><div class="ls"></div>`;
+  m6BarOn(el); const i = el.querySelector('input'), L = el.querySelector('.ls');
+  const draw = () => { const t = (pg.q = i.value).trim().toLowerCase(), hit = x => !t || (x.n.n + ' ' + x.n.s).toLowerCase().includes(t);
+    L.innerHTML = (['vit', 'min', 'fat', 'carb', 'amino'].map(g => { const all = R.filter(x => x.n.g === g), xs = all.filter(hit); return xs.length ? `<div class="m7-c"><span>${NG[g]}</span>${t ? '' : `<em>${all.filter(x => x.s === 'ok' && !x.ig).length} of ${all.length}</em>`}</div>${xs.map(m7Row).join('')}` : ''; }).join('') || '<p class="m6-e">Nothing with this name</p>') + (t ? '' : `<div class="m6-ls">${nd ? m7Lnk('nd', 'Products without data', `<b>${nd}</b>`) : ''}${ig ? m7Lnk('ig', 'Not counted', `<b>${ig}</b>`) : ''}${m7Lnk('how', 'How it’s counted')}</div>`);
+    m7RowOn(L); L.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => { haptic(); m6Page({ nd: m7Miss, ig: m7Ign, how: m7How }[b.dataset.go]); })); };
+  i.addEventListener('input', draw); i.addEventListener('keydown', e => { if (e.key === 'Enter') i.blur(); }); draw(); if (arg && arg.focus && !pg.f) { pg.f = 1; setTimeout(() => i.focus(), 60); }
+}
+function m7One(el, pg, id) {
+  const { R } = nRows(), x = R.find(r => r.n.id === id), n = x.n, [say, c] = m7Say(x), all = Object.entries(x.a.src).sort((a, b) => b[1] - a[1]), src = all.slice(0, 5), tot = all.reduce((s, z) => s + z[1], 0) || 1;
+  const I = x.ig || x.s === 'nd' ? null : nIdeas().ideas.find(i => i.names.includes(n.n)), t = I && m7Idea(I), v = nFmt(x.v), [a, b] = v.split('.'), lim = !x.q.t && x.q.lim;
+  el.innerHTML = m6Bar(n.n) + `<div class="m6-n${v.length > 5 ? ' s' : ''}">${x.s === 'nd' ? '<b>?</b>' : `<b class="big">${a}${b != null ? `<i>.${b}</i>` : ''}</b><u>${n.u}</u>`}</div><p class="m6-s ${x.ig ? 'q' : c}">${x.ig ? 'Not counted' : say}</p>
+    ${x.p != null && x.s !== 'nd' ? `<div class="m7-w ${m7Col(x)}"><u style="width:${Math.min(150, x.p) / 1.5}%"></u></div>` : ''}
+    ${t ? `<div class="m6-a"><div><span>${I.kind === 'over' ? (I.G > 0 ? `Eat less ${esc(I.c.name)}` : `Leave out ${esc(I.c.name)}`) : I.kind === 'more' ? `Eat more ${esc(I.c.name)}` : `Try ${esc(I.c.name)}`}</span><small>${t.b}</small></div><button type="button" class="p w" data-go="do">${t.btn}</button></div>` : ''}
+    ${src.length ? `<div class="m7-c"><span>Where it comes from</span></div>${src.map(([f, g]) => `<div class="m7-f"><span>${esc(f)}</span><em>${r0(g / tot * 100) || '<1'}%</em></div>`).join('')}` : ''}
+    <div class="m7-t"><p>${esc(n.d)}</p>${n.lo !== '—' ? `<p><b>Too little</b> ${esc(n.lo)}</p>` : ''}${n.hi !== '—' ? `<p><b>Too much</b> ${esc(n.hi)}</p>` : ''}</div>
+    <div class="m6-ls"><button type="button" class="m6-l" data-go="ig"><span>${x.ig ? 'Count it again' : 'Don’t count it'}</span></button></div>`;
+  m6BarOn(el); el.querySelectorAll('[data-go]').forEach(z => z.addEventListener('click', () => { haptic(); if (z.dataset.go === 'ig') nIgnore(id); else nIdeaGo(I); }));
+}
+function nIgnore(id) { const ig = nst().ign, n = NUT.find(z => z.id === id), i = ig.indexOf(id); if (i >= 0) ig.splice(i, 1); else ig.push(id); save(); nIdeaKey = ''; renderNut();
+  toast(i >= 0 ? `${n.n} is counted again` : `${n.n} is not counted`, { label: 'Undo', fn: () => { const k = ig.indexOf(id); if (k >= 0) ig.splice(k, 1); else ig.push(id); save(); nIdeaKey = ''; renderNut(); } }); }
+function m7Ign(el) { const R = nRows().R.filter(x => x.ig); el.innerHTML = m6Bar('Not counted') + (R.length ? R.map(x => `<div class="m7-f"><span>${x.n.n}</span><button type="button" data-u="${x.n.id}">Count it</button></div>`).join('') : '<p class="m6-e">Everything is counted</p>'); m6BarOn(el); el.querySelectorAll('[data-u]').forEach(b => b.addEventListener('click', () => { haptic(); nIgnore(b.dataset.u); })); }
+function m7Miss(el) {
+  nPrep(); const { none } = nMissing(nMix().mix), ask = none.filter(e => e.src && e.src.t === 'ask'), unk = none.filter(e => !ask.includes(e)), row = (e, t) => `<button type="button" class="m7-f" data-lb="${e.id}"><span>${esc(e.name)}</span><em class="bl">${t}</em></button>`;
+  el.innerHTML = m6Bar('Products without data') + (none.length ? `${ask.length ? `<div class="m7-c"><span>Which one is it?</span></div>${ask.map(e => row(e, 'Choose')).join('')}` : ''}${unk.length ? `<div class="m7-c"><span>Unknown</span></div>${unk.map(e => row(e, 'Find')).join('')}` : ''}` : '<p class="m6-e">Every product has data</p>');
+  m6BarOn(el); el.querySelectorAll('[data-lb]').forEach(b => b.addEventListener('click', () => { haptic(); let e = null; walk(S.items, x => { if (x.id === b.dataset.lb) e = x; }); if (e) nFindFor(e, () => { nIdeaKey = ''; renderNut(); }); }));
+}
+function m7How(el) {
+  const q = nNeeds();
+  el.innerHTML = m6Bar('How it’s counted') + `<div class="m7-t"><p>Your plans are averaged over the days you chose, supplements included.</p><p><b class="bl">Short</b> Below 90% of the daily need.</p><p><b class="rd">Over</b> Above the safe limit, or above the limit for sugar, salt, saturated and trans fat.</p><p><b>No data</b> Unknown for more than half of the food by weight. It is not a problem, just not counted.</p><p>Needs are the NIH daily values for your sex and age. Amino acids follow your last weigh-in, fiber, sugar and saturated fat follow the calories of ${esc(goal().name)}.</p></div><div class="m6-ls">${m7Lnk('pf', 'Needs for', q.set ? `${q.f ? 'female' : 'male'}, <b>${q.a}</b>, <b>${r0(q.w)}</b> kg` : 'add sex and age')}</div>`;
+  m6BarOn(el); el.querySelector('[data-go]').addEventListener('click', () => { haptic(); m6Prof('Your sex and age'); });
+}
+/* ---- supplements ---- */
+function m7Supp(el) {
+  const L = S.supp;
+  if (!L.length) { el.innerHTML = m6Bar('Supplements') + '<h2 class="m6-h">Taking any vitamins?</h2><p class="m6-s q">They count every day, whatever the plan</p><button type="button" class="m6-go">Add</button>'; m6BarOn(el); el.querySelector('.m6-go').addEventListener('click', () => { haptic(); suppSheet(null); }); return; }
+  el.innerHTML = m6Bar('Supplements', 'Add a supplement') + L.map((s, i) => { const k = Object.keys(s.n || {}); return `<div class="m6-r m7-i" data-i="${i}"><button type="button" class="del" aria-label="Delete"><svg width="12" height="12" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.500 1.500l7 7M8.500 1.500l-7 7" stroke="#d02c2a" stroke-width="1.600" stroke-linecap="round"/></svg></button><div class="rc"><span>${esc(s.name)}<small>${k.length ? (k.length > 3 ? `${k.length} nutrients` : k.map(z => (NUT.find(n => n.id === z) || {}).n).filter(Boolean).join(', ')) : 'no nutrients yet'}</small></span><em class="q"><span class="mn">${s.pcs}</span> a day</em></div></div>`; }).join('');
+  m6BarOn(el, () => suppSheet(null)); el.querySelectorAll('.m7-i').forEach(r => m6Row(r, () => suppSheet(L[+r.dataset.i]), () => { haptic(); suppDel(L[+r.dataset.i]); }));
+}
+function suppDel(sp) { const i = S.supp.indexOf(sp); if (i < 0) return; S.supp.splice(i, 1); save(); nIdeaKey = ''; renderNut(); toast(`${sp.name} deleted`, { label: 'Undo', fn: () => { S.supp.splice(i, 0, sp); save(); nIdeaKey = ''; renderNut(); } }); }
+function suppSheet(sp) {
+  const isNew = !sp, d = sp ? JSON.parse(JSON.stringify(sp)) : { id: uid(), name: '', pcs: 1, n: {} }, R = nRows().R, nn = id => NUT.find(z => z.id === id);
+  sheet(`<div class="gs-h pd-h"><input class="sh-name ps-title" id="spName" value="${esc(d.name)}" placeholder="Name" autocomplete="off" aria-label="Supplement name">${isNew ? '<button type="button" class="pd-sc" data-sc>Scan label</button>' : `<button type="button" class="pd-m" aria-label="Scan or delete">${PD_DOTS}</button>`}</div>
+    <div class="pd-v"><button type="button" class="pd-k" data-e="pcs"></button><p class="pd-s"></p><div class="pd-r"></div></div>${PADH()}<div class="gs-b"><button type="button" class="ok" data-save>${isNew ? 'Add' : 'Save'}</button>${PADB}</div>`, s => {
+    const q = z => s.querySelector(z), nm = () => s.querySelector('#spName'), eff = k => { const x = R.find(r => r.n.id === k), v = +d.n[k] || 0; if (!x) return ['', '']; const old = sp ? (sp.n[k] || 0) * sp.pcs : 0, add = v * d.pcs, b = x.q.t || x.q.lim, ul = x.n.ul && x.n.uls ? x.n.ul : null, pills = x.a.sv - old + add;
+      if (ul && pills > ul) return [`over the safe ${nFmt(ul)} ${x.n.u}`, 'rd']; return b && v ? [`${r0((x.v - old) / b * 100)}% → ${r0((x.v - old + add) / b * 100)}% of the need`, ''] : ['', '']; };
+    const view = () => { q('.pd-k').innerHTML = `<b>${d.pcs}</b><u>a day</u>`; q('.pd-s').textContent = 'whatever the plan';
+      q('.pd-r').innerHTML = Object.keys(d.n).map(k => { const n = nn(k), [t, c] = eff(k); return n ? `<button type="button" class="two" data-e="${k}"><span>${n.n}${t ? `<small class="${c}">${t}</small>` : ''}</span><em>${d.n[k] ? `<b>${nFmt(+d.n[k])}</b> ${n.u}` : 'add'}</em></button>` : ''; }).join('') + '<button type="button" class="bl" data-add><span>Add a nutrient</span></button>'; };
+    const set = (k, t) => { if (k === 'pcs') d.pcs = Math.max(1, Math.min(20, parseInt(t) || 1)); else { const v = numIn(t); if (v > 0) d.n[k] = v; else d.n[k] = ''; } };
+    const go = padBox(s, { ids: () => ['pcs', ...Object.keys(d.n).filter(nn)], lab: k => k === 'pcs' ? 'Pieces' : nn(k).n, unit: k => k === 'pcs' ? 'a day' : nn(k).u, cap: k => k === 'pcs' ? '' : `in one piece`, dp: k => k === 'pcs' ? 0 : 2, get: k => k === 'pcs' ? String(d.pcs) : d.n[k] ? String(d.n[k]) : '', set, view });
+    const scan = () => nCam('supp', r => { const got = Object.entries(r.m || {}).filter(([k, v]) => nn(k) && v != null); if (!got.length) return toast('Nothing read, try closer or type it in'); got.forEach(([k, v]) => { d.n[k] = v; }); go(null); haptic(); toast(`${got.length} ${got.length === 1 ? 'value' : 'values'} read, check them with the label`); });
+    const snap = () => JSON.stringify([nm().value, d.pcs, d.n]);
+    s.addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b || b.closest('.nu-pick')) return;
+      if ('sc' in b.dataset) { haptic(); return scan(); }
+      if ('add' in b.dataset) { haptic(); return nutPick(k => { if (!(k in d.n)) d.n[k] = ''; go(k); }); }
+      if (b.classList.contains('pd-m')) { haptic(); return menu(b, [{ label: 'Scan label', do: scan }, { label: 'Delete', danger: true, do: () => { s._guard = null; closeSheet(); suppDel(sp); } }]); }
+      if ('save' in b.dataset) { haptic(); if (!nm().value.trim()) { nudge(nm()); return nm().focus(); } d.name = nm().value.trim(); Object.keys(d.n).forEach(k => { if (!d.n[k]) delete d.n[k]; }); if (isNew) S.supp.push(d); else Object.assign(sp, d); s._guard = null; save(); closeSheet(); nIdeaKey = ''; renderNut(); toast(isNew ? `${d.name} added` : 'Saved'); } });
+    go(null); const s0 = snap(); m7Guard(s, () => snap() !== s0, '.pd-h'); new MutationObserver(() => psPaged(s)).observe(s, { childList: true }); if (isNew) setTimeout(() => nm().focus(), 380);
+  }, 'ps gs pd');
+}
+function m7Guard(s, changed, at, leave) { s._guard = () => { if (!changed()) return false; haptic(); menu(s.querySelector(at) && !s.querySelector(at).hidden ? s.querySelector(at) : s, [{ head: 'Discard changes?' }, { label: 'Discard', danger: true, now: true, do: () => { s._guard = null; closeSheet(); if (leave) leave(); } }, { label: 'Keep editing', do: () => {} }]); return true; }; }
+/* ---- what is counted: one plan, a plan for each weekday, or days in a row ---- */
+function nPicker() {
+  const n = nst(); let mode = n.mode, every = n.every; const week = n.week.slice(), order = n.order.slice(), nm = id => { const p = S.plans.find(z => z.id === id); return p ? esc(p.name) : '<span class="q">no plan</span>'; };
+  sheet(`<div class="gs-h"><span class="t">What do you eat?</span></div><div class="gs-sg" id="nuM">${[['every', 'Every day'], ['week', 'By weekday'], ['order', 'In turn']].map(([k, l]) => `<button type="button" data-m="${k}">${l}</button>`).join('')}</div><div class="gs-rs"></div><div class="gs-b"><button type="button" class="ok" id="nuDone">Save</button></div>`, s => {
+    const L = s.querySelector('.gs-rs'), row = (k, l, id, del) => `<div class="gs-rw"><button type="button" data-k="${k}"><span>${l}</span><em>${nm(id)}</em>${M6DN}</button>${del ? `<button type="button" class="x" data-del="${k}" aria-label="Remove ${l}"><svg width="12" height="12" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.500 1.500l7 7M8.500 1.500l-7 7" stroke="rgba(60,60,67,.6)" stroke-width="1.500" stroke-linecap="round"/></svg></button>` : ''}</div>`;
+    const draw = () => { s.querySelectorAll('[data-m]').forEach(b => { const on = b.dataset.m === mode; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+      L.innerHTML = mode === 'every' ? row('e', 'Plan', every) : mode === 'week' ? WD.map((d, i) => row(i, d, week[i])).join('') : order.map((id, i) => row(i, `Day ${i + 1}`, id, order.length > 1)).join('') + '<div class="gs-rw"><button type="button" class="bl" data-ad><span>Add a day</span></button></div>'; };
+    s.addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b) return; const d = b.dataset; if (b.id !== 'nuDone') haptic();
+      if (d.m) { mode = d.m; return draw(); } if ('ad' in d) { order.push(order[order.length - 1] || S.active); draw(); L.scrollTop = L.scrollHeight; return; } if (d.del) { order.splice(+d.del, 1); return draw(); }
+      if (d.k) { const cur = d.k === 'e' ? every : mode === 'week' ? week[+d.k] : order[+d.k], put = v => { if (d.k === 'e') every = v; else if (mode === 'week') week[+d.k] = v; else order[+d.k] = v; draw(); };
+        return menu(b.querySelector('em'), [...S.plans.map(p => ({ label: p.name, check: p.id === cur, do: () => put(p.id) })), ...(mode === 'week' ? [{ label: 'No plan', check: !cur, do: () => put(null) }] : [])]); }
+      if (b.id === 'nuDone') { haptic(); Object.assign(n, { mode, every, week, order }); save(); closeSheet(); nIdeaKey = ''; renderNut(); } });
+    draw(); }, 'ps gs');
+}
+
+/* ---- short panels: a name, a question ---- */
+function psName(title, value, cb, o = {}) {
+  sheet(`<div class="gs-h"><span class="t">${esc(title)}</span></div><input class="gs-in" id="nmIn" value="${esc(value || '')}" placeholder="${esc(o.ph || 'Name')}" autocomplete="off" enterkeyhint="done" aria-label="${esc(o.ph || title)}"><div class="gs-b"><button type="button" class="ok" id="nmOk">${o.isNew ? 'Create' : 'Save'}</button>${o.back ? '<button type="button" id="nmX">Cancel</button>' : ''}</div>`, s => {
+    const i = s.querySelector('#nmIn'), ok = s.querySelector('#nmOk'), v0 = value || '', valid = () => !!i.value.trim(), changed = () => o.isNew || i.value.trim() !== v0, sync = () => ok.classList.toggle('off', !valid());
+    const done = () => { haptic(); if (!valid()) { nudge(i); return i.focus(); } s._guard = null; const v = i.value.trim(), ch = changed(); closeSheet(ch && !!o.back); if (ch) cb(v); else if (o.back) setTimeout(o.back, 300); };
+    i.addEventListener('input', sync); i.addEventListener('keydown', ev => { if (ev.key === 'Enter') { ev.preventDefault(); done(); } }); ok.addEventListener('click', done);
+    const x = s.querySelector('#nmX'); if (x) x.addEventListener('click', () => { haptic(); s._guard = null; closeSheet(); setTimeout(o.back, 300); });
+    if (!o.isNew) m7Guard(s, () => changed() && valid(), '.gs-h'); sync(); setTimeout(() => { i.focus(); if (o.select !== false) i.select(); }, 380); }, 'ps gs');
+}
+const nameSheet = (title, value, cta, cb) => psName(title, value, cb);
+const groupSheet = g => psName('Group name', g.name, v => { g.name = v; save(); renderMeal(true); });
+function confirmSheet(title, text, cta, fn) { sheet(`<div class="gs-h"><span class="t">${title}</span></div><p class="gs-tx">${text}</p><div class="gs-b"><button type="button" class="ok red" id="cYes">${cta}</button><button type="button" data-close>Cancel</button></div>`, s => { s.querySelector('#cYes').addEventListener('click', () => { haptic(); closeSheet(); fn(); }); }, 'ps gs'); }
+
+/* ---- the goal: the weight on the ruler, how fast, and what that means a day ---- */
+function goalSheet(g0, isNew, back) {
+  const src = g0 || goal(), b0 = S.body || {}, ask = !bodyReady(), KS = ['k', 'p', 'f', 'c'], now0 = latest('w');
+  let now = now0 ?? src.sw ?? 70, type = isNew ? 'cut' : src.type, rate = isNew ? TYPE_RATE.cut : src.rate, tw = isNew ? Math.round(now - 3) : (src.tw ?? now), bf = src.tbf ?? null, cur = {}, rng = {}, c0 = null;
+  const pin = isNew ? {} : { ...(src.pin || {}) }; if (!isNew && !src.pin) KS.forEach(k => pin[k] = src[k]);   // goals typed by hand long ago keep their numbers
+  const bd = { sex: b0.sex || 'm', age: b0.age || null, h: b0.h || null, act: b0.act || 'm' }, ACT = { l: 'at a desk', m: 'desk and gym', h: 'on my feet' };
+  const ru = () => type === 'cut' || type === 'bulk', dir = () => type === 'cut' ? -1 : type === 'bulk' ? 1 : 0, g$ = v => `${r0(Math.abs(v) * 1000)} g`;
+  sheet(`<div class="gs-h pd-h"><input class="sh-name ps-title" id="gN" value="${esc(isNew ? '' : src.name)}" placeholder="Goal name" autocomplete="off" aria-label="Goal name"></div>
+    <div class="pd-v"><div class="gs-sg gt" id="gT">${[['bulk', 'Gain'], ['cut', 'Lose'], ['maintain', 'Keep'], ['recomp', 'Recomp']].map(([k, l]) => `<button type="button" data-t="${k}">${l}</button>`).join('')}</div>
+      <div class="gs-r" id="gR"><div class="tk"></div><button type="button" class="nv" aria-label="Type the target weight"></button><p class="ls"></p></div>
+      <div id="gB"><button type="button" class="pd-k"></button><p class="pd-s"></p></div>
+      <div class="pd-r"></div><div class="pd-mc four"></div><p class="gt-l"></p></div>${PADH()}<div class="gs-b"><button type="button" class="ok" data-save>${isNew ? 'Create' : 'Save'}</button>${PADB}</div>`, s => {
+    const q = z => s.querySelector(z), nmI = () => q('#gN');
+    const auto = () => ru() ? `${typeName(type)} → ${fmtKg(tw)} kg` : type === 'maintain' ? `Maintain ${fmtKg(now)} kg` : bf > 0 ? `Recomp → ${r0(bf)}%` : 'Recomp'; let named = !isNew && src.name !== auto();
+    const calc = () => { c0 = goalCalc(type, ru() ? rate : 0, now, ask ? bd : S.body); cur = c0 ? goalMacros(type, c0, pin) : { ...pin }; rng = {}; KS.forEach(k => { if (cur[k] != null) rng[k] = [r0(cur[k] - RNG_W[k]), r0(cur[k] + RNG_W[k])]; }); };
+    const fit = () => { if (ru()) { if ((tw - now) * dir() <= 0) tw = Math.round(now + (type === 'cut' ? -3 : 4)); if (rate * dir() <= 0) rate = TYPE_RATE[type]; } };
+    const eta = () => { const d = tw - now; return Math.abs(d) < .05 ? 'You are there already' : Math.sign(d) !== Math.sign(rate) ? `${fmtKg(Math.abs(d))} kg the other way` : `<span class="mn">${fmtKg(Math.abs(d))}</span> kg to ${d > 0 ? 'gain' : 'lose'}, by ${shortDate(Date.now() + d / rate * 7 * DAY)}`; };
+    const ruler = m6Ruler(q('#gR'), () => tw, v => { tw = v; live(); }, () => ({ dp: 0, lo: 30, hi: 250 }));
+    const live = () => { q('#gR .nv').innerHTML = `<b>${fmtKg(tw)}</b><u>kg</u>`; q('#gR .ls').innerHTML = eta(); if (!named) nmI().value = auto(); };
+    const row = (attr, a, b, c = '') => `<button type="button" ${attr}><span>${a}</span><em>${b}</em>${c}</button>`, num = (v, u) => v ? `<b>${v}</b> ${u}` : 'add';
+    const view = () => { calc(); s.querySelectorAll('[data-t]').forEach(b => { const on = b.dataset.t === type; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+      q('#gR').hidden = !ru(); q('#gB').hidden = ru();
+      if (ru()) { live(); ruler(); } else { q('#gB .pd-k').dataset.e = type === 'maintain' ? 'now' : 'bf'; q('#gB .pd-k').innerHTML = type === 'maintain' ? `<b>${fmtKg(now)}</b><u>kg</u>` : `<b${bf ? '' : ' class="ph"'}>${bf ? fmtKg(bf) : '15'}</b><u>% fat</u>`; const l = latest('bf'); q('#gB .pd-s').innerHTML = type === 'maintain' ? 'give or take 300 g' : l != null ? `<span>now <span class="mn">${l.toFixed(1)}</span>%</span>` : 'at the same weight'; if (!named) nmI().value = auto(); }
+      q('.pd-r').innerHTML = (type !== 'maintain' ? row('data-e="now"', 'Weight now', num(fmtKg(now), 'kg')) : '') + (ru() ? row('data-pace', 'Speed', `<b>${r0(Math.abs(rate) * 1000)}</b> g a week`, M6DN) : '') + (ask ? row('data-sex', 'Sex', bd.sex === 'f' ? 'female' : 'male', M6DN) + row('data-e="age"', 'Age', num(bd.age, '')) + row('data-e="h"', 'Height', num(bd.h, 'cm')) + row('data-act', 'Your day', ACT[bd.act], M6DN) : '');
+      q('.pd-mc').innerHTML = KS.map(k => `<button type="button" data-e="${k}"><span>${{ k: 'Kcal a day', p: 'Protein', f: 'Fat', c: 'Carbs' }[k]}</span><b${cur[k] != null ? '' : ' class="ph"'}>${cur[k] != null ? r0(cur[k]) : '0'}${k === 'k' ? '' : '<u>g</u>'}</b></button>`).join('');
+      const bmr = bmrOf(now, ask ? bd : S.body), L = q('.gt-l'), low = bmr && cur.k && cur.k < bmr, fast = ru() && Math.abs(rate) > now * .01, own = c0 && KS.some(k => pin[k] != null);
+      L.innerHTML = low ? `<span class="rd">Less than your body burns at rest, ${r0(bmr)}</span>` : fast ? '<span class="rd">Faster than 1% of your weight a week</span>' : own ? '<span>Your own numbers</span><button type="button" data-auto>Count for me</button>' : c0 && c0.src === 'data' ? '<span>From your weigh-ins and plan</span>' : c0 ? '<span>By formula, until there are weigh-ins</span>' : '<span>Add age and height to count it</span>';
+      q('[data-save]').classList.toggle('off', !(cur.k > 0)); };
+    const go = padBox(s, { ids: () => [...(ru() ? ['tw'] : []), 'now', ...(type === 'recomp' ? ['bf'] : []), ...(ask ? ['age', 'h'] : []), ...KS], lab: k => ({ tw: 'Target', now: 'Now', bf: 'Fat', age: 'Age', h: 'Height', k: 'Kcal', p: 'Protein', f: 'Fat', c: 'Carbs' })[k], unit: k => ({ tw: 'kg', now: 'kg', bf: '%', age: '', h: 'cm', k: 'kcal' })[k] ?? 'g', cap: k => ({ tw: 'target weight', now: 'today', bf: 'body fat to get to', age: 'years', h: '' })[k] ?? 'a day', dp: k => k === 'now' || k === 'bf' ? 1 : 0,
+      get: k => { const v = { tw, now, bf, age: bd.age, h: bd.h }[k] ?? (KS.includes(k) ? cur[k] : null); return v ? String(k === 'now' || k === 'bf' ? fmtKg(v) : r0(v)) : ''; },
+      set: (k, t) => { const v = t === '' ? null : numIn(t); if (KS.includes(k)) { if (v == null) delete pin[k]; else pin[k] = v; calc(); } else if (k === 'tw') { if (v >= 30 && v <= 250) tw = v; } else if (k === 'now') { if (v > 20 && v < 300) now = v; } else if (k === 'bf') bf = v; else bd[k] = v; if (['now', 'age', 'h'].includes(k)) calc(); }, view });
+    q('#gR').addEventListener('type', () => { haptic(); go('tw'); });
+    nmI().addEventListener('input', () => { named = !!nmI().value.trim(); });
+    const snap = () => JSON.stringify([type, rate, tw, now, pin, nmI().value, bf, ask ? bd : 0]), leave = () => { if (back) setTimeout(back, 300); };
+    s.addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b) return; const d = b.dataset;
+      if (d.t) { if (d.t === type) return; haptic(); type = d.t; fit(); return view(); }
+      if (b.classList.contains('nv') && b.closest('#gR')) { haptic(); return go('tw'); }
+      if ('auto' in d) { haptic(); KS.forEach(k => delete pin[k]); return view(); }
+      if ('sex' in d) { haptic(); return menu(b.querySelector('em'), [['m', 'Male'], ['f', 'Female']].map(([k, l]) => ({ label: l, check: bd.sex === k, do: () => { bd.sex = k; view(); } }))); }
+      if ('act' in d) { haptic(); return menu(b.querySelector('em'), [['l', 'At a desk'], ['m', 'Desk and gym'], ['h', 'On my feet']].map(([k, l]) => ({ label: l, check: bd.act === k, do: () => { bd.act = k; view(); } }))); }
+      if ('pace' in d) { haptic(); const P = type === 'cut' ? [.25, .5, .75, 1, 1.25, 1.5] : [.1, .25, .5, .75, 1]; if (!P.some(x => Math.abs(x - Math.abs(rate)) < 1e-6)) { P.push(Math.abs(rate)); P.sort((x, y) => x - y); }
+        const want = now * (type === 'cut' ? .007 : .0035), best = P.reduce((m, x) => Math.abs(x - want) < Math.abs(m - want) ? x : m, P[0]);
+        return menu(b.querySelector('em'), P.map(x => ({ label: `${g$(x)} a week`, right: x === best ? 'best for you' : null, check: Math.abs(x - Math.abs(rate)) < 1e-6, do: () => { rate = x * dir(); view(); } }))); }
+      if ('save' in d) { haptic(); if (!(cur.k > 0)) return go(ask && !bd.age ? 'age' : 'k'); if (!isNew && snap() === s0) { s._guard = null; closeSheet(); return leave(); }
+        if (ask) S.body = { ...(S.body || {}), ...bd, age: bd.age ? r0(bd.age) : (S.body || {}).age }; if (Math.abs(now - (now0 ?? now)) > .001 || now0 == null) setTodayWeight(r1(now));
+        const out = { type, k: r0(cur.k), p: r0(cur.p || 0), f: r0(cur.f || 0), c: r0(cur.c || 0), rng, tw: ru() ? tw : r1(now), rate: ru() ? rate : 0, tbf: bf ?? src.tbf, sw: r1(now), pin: { ...pin } }; s._guard = null;
+        if (isNew) { const base = nmI().value.trim() || auto(), used = new Set(S.goals.map(x => x.name)); let name = base, n = 2; while (used.has(name)) name = `${base} ${n++}`; const ng = { id: uid(), name, ...out }; closeSheet(true); S.goals.push(ng); S.goalActive = ng.id; save(); renderAll(true); setTimeout(() => goalMenu(ng.id), 120); }
+        else { const nm = nmI().value.trim() || auto(); closeSheet(true); Object.assign(g0, out, { name: nm }); save(); renderAll(true); if (back) setTimeout(back, 120); } } });
+    if (isNew) fit(); go(null); const s0 = snap(); m7Guard(s, () => snap() !== s0, '.pd-h', leave); requestAnimationFrame(() => { if (ru()) ruler(); });
+  }, `ps gs pd gl${ask ? ' ask' : ''}`);
+}
+
+/* ---- Settings: a plain list ---- */
+const m7Tg = (k, l, on) => `<button type="button" class="m6-l m7-tg" role="switch" aria-checked="${on}" data-set="${k}"><span>${l}</span><i class="swt${on ? ' on' : ''}"><i></i></i></button>`;
+function renderSettings() {
+  const el = m7Root($('#secSettings')), u = S.ui, b = S.body || {};
+  el.innerHTML = `<div class="m7-h"><span class="t">Settings</span></div><div class="m6-ls">${m7Lnk('pf', 'Sex and age', b.sex && b.age ? `${b.sex === 'f' ? 'female' : 'male'}, <b>${b.age}</b>` : 'add')}${m7Lnk('cur', 'Currency', esc(u.cur))}</div>
+    <div class="m6-ls">${m7Lnk('step', 'Ruler step', `<b>${u.step || 5}</b> g`)}${m7Tg('collapse', 'Shrink the chips on scroll', u.collapse !== false)}${m7Tg('haptics', 'Haptics', u.haptics !== false)}</div>
+    <div class="m6-ls">${m7Lnk('out', 'Save a backup')}${m7Lnk('in', 'Restore from a backup')}<button type="button" class="m6-l" data-go="reset"><span class="rd">Start over with the demo</span></button></div>
+    <div class="m6-ls">${m7Lnk('fb', 'Send feedback')}${m7Lnk('lab', 'Motion lab')}</div><p class="m7-ft">Everything is kept only on this phone, so save a backup now and then</p><input type="file" accept="application/json,.json" id="stImport" hidden>`;
+  el.onclick = e => { const t = e.target.closest('button'); if (!t) return; const d = t.dataset;
+    if (d.set) { u[d.set] = u[d.set] === false; save(); syncTabs(); renderSettings(); return haptic(); }
+    haptic(); ({ pf: () => m6Prof('Your sex and age'), cur: () => psName('Currency', u.cur, v => { u.cur = v; save(); renderSettings(); }), fb: () => window.kcalFeedback(), lab: () => m6Page(m7Lab), in: () => $('#stImport').click(),
+      step: () => menu(t.querySelector('em'), [1, 5, 10].map(v => ({ label: `${v} g`, check: (u.step || 5) === v, do: () => { u.step = v; save(); renderSettings(); } }))),
+      out: () => { save(); const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 1)], { type: 'application/json' })); a.download = `rovno-backup-${todayISO()}.json`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); toast('Backup saved'); },
+      reset: () => confirmSheet('Start over?', 'All your products, plans and measurements on this phone will be replaced with the demo.', 'Start over', () => { ghostOff(); S = seed(); S.ui.tab = 'settings'; applyGrams(plan()); save(); syncTabs(); renderAll(false); toast('Demo is back'); }) })[d.go]?.(); };
+}
+$('#secSettings').addEventListener('change', e => { if (e.target.id !== 'stImport' || !e.target.files[0]) return; const bad = () => toast('This is not a Rovno backup');
+  e.target.files[0].text().then(txt => { let o; try { o = JSON.parse(txt); } catch (err) { return bad(); } if (!o || o.v !== 2 || !o.items || !o.goals) return bad();
+    confirmSheet('Restore this backup?', 'Everything on this phone will be replaced with what is in the file.', 'Restore', () => { ghostOff(); o.ui = Object.assign({ ...UI0 }, o.ui || {}, { tab: 'settings' }); S = o; applyGrams(plan()); save(); syncTabs(); renderAll(false); toast('Backup restored'); }); }); e.target.value = ''; });
+function m7Lab(el) { const u = S.ui, sl = (k, l, v, a, b, st, f) => `<label class="ml-r"><span>${l}</span><em>${f(v)}</em><input type="range" min="${a}" max="${b}" step="${st}" value="${v}" data-ms="${k}"></label>`, F = { msSm: v => +v ? `${v} d` : 'off', msLane: v => (+v).toFixed(2) };
+  el.innerHTML = m6Bar('Motion lab') + `<div class="m7-lab"><div class="ml" id="mlab">${mlabHTML()}</div><div class="ml-t">Weight chart</div><div class="ml">${sl('msSm', 'Smoothing', u.msSm ?? 4, 0, 8, .5, F.msSm)}${sl('msLane', 'Plan lane, ± kg', u.msLane ?? .4, .1, 1, .05, F.msLane)}</div></div>`;
+  m6BarOn(el); el.querySelectorAll('[data-ms]').forEach(i => i.addEventListener('input', () => { u[i.dataset.ms] = +i.value; save(); i.previousElementSibling.textContent = F[i.dataset.ms](i.value); })); }
 /* a link with the table packed into the hash (#import=…) opens the import with it; the hash never leaves the phone */
 async function msHashImport() {
   const h = location.hash; if (!h.startsWith('#import=')) return;
