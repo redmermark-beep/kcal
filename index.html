@@ -2734,6 +2734,92 @@ html body.f31.tab-meal #app header.plan,html body.f31.pal-fresh.tab-meal #app #s
 html body.f31.pal-fresh #app #secMeal #mhead.stuck::after{opacity:0}
 @media (prefers-reduced-motion:reduce){.tgc.mv{transition:none}}
 @media (prefers-reduced-transparency:reduce){.tgr{background:#fff}#topEdge i:nth-child(4){background:linear-gradient(to top,rgba(246,246,250,0) 0,#f6f6fa 40px)}}
+/* 26 Dec: quieter small text gets darker (contrast), Balance in the rows */
+html body.f31.pal-fresh #app .hv53 .hc.over .of{color:rgba(208,44,42,.8)!important}html body.f31.pal-fresh #app .hv53 .hc.under .of{color:rgba(38,105,237,.85)!important}html body.f31.pal-fresh #app .hv53 .hc.ok .of{color:rgba(17,17,21,.7)!important}
+html body.f31.pal-fresh #app #secMeal li:not(.zero)>.rc .mac i,html body.f31.pal-fresh #app #secMeal .group:not(.zero)>.ghead>.rc .mac i{color:rgba(60,60,67,.78)!important}
+.tip4{position:absolute;right:0;top:0;height:44px;min-width:76px;padding:0 10px;border:0;border-radius:12px;background:#dfe6f7;color:#2669ed;font:600 14px/14px var(--mono);white-space:nowrap;display:flex;align-items:center;justify-content:center;z-index:2}
+.tip4:active{background:#cfdbf6}
+#secMeal .rc.has4{position:relative}
+#secMeal .rc.has4 .info{padding-right:80px;box-sizing:border-box}#secMeal .rc.has4 .name{overflow:hidden;text-overflow:ellipsis}
+body.bal-open .tip4,li.editing .tip4{display:none}
+/* ================= Measure and the glass panels (26 Dec, canvas «Measure · финал» + 13 / 15) ================= */
+.mn{font-family:var(--mono);font-size:.94em;letter-spacing:-.02em}
+#secMeasure .m6,.m6-pg,.m6-full,.sheet.gs{font:510 15px/20px var(--sans);letter-spacing:-.15px;color:#111115;-webkit-tap-highlight-color:transparent}
+.m6 button,.m6-pg button,.m6-full button,.sheet.gs button{font:inherit;letter-spacing:inherit;color:inherit;border:0;background:none;padding:0;margin:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.m6{margin:0 -16px;padding:24px 0 110px}
+.m6-n{display:flex;align-items:baseline;padding-left:24px;height:72px;white-space:nowrap}
+.m6-n b,.gs-r .nv b{font:600 72px/72px var(--mono);letter-spacing:-3.6px}.m6-n b i,.gs-r .nv b i{font-style:normal;font-size:43px;letter-spacing:-2.2px}
+.m6-n u,.gs-r .nv u{font:510 22px/1 var(--sans);letter-spacing:0;text-decoration:none;color:rgba(60,60,67,.78);margin-left:8px}
+.m6-s{margin:10px 26px 0;min-height:20px;white-space:nowrap}.m6 .q,.m6-pg .q,.m6-pg em.q{color:rgba(60,60,67,.78)}.m6 .bl,.m6-pg .bl{color:#2669ed}.m6 .rd,.m6-pg .rd,.gs .rd{color:#d02c2a}
+.m6-ch{position:relative;height:260px;touch-action:pan-y;-webkit-user-select:none;user-select:none}.m6-ch.no{height:0}.m6-ch svg{position:absolute;left:0;top:0;overflow:visible}
+.m6-lb{position:absolute;font:400 12px/14px var(--sans);letter-spacing:0;white-space:nowrap;pointer-events:none}.m6-lb b{display:block;font:590 13px/17px var(--mono)}.m6-lb b.q{font-weight:400}.m6-lb.bl{color:#2669ed}
+.m6-no{position:absolute;left:26px;top:146px;margin:0;font-weight:400;color:rgba(60,60,67,.78)}
+.m6-x{position:relative;height:16px;margin-top:8px;font:400 12px/16px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78)}.m6-x span{position:absolute;transform:translateX(-2px)}
+.m6-x button{position:absolute;right:26px;top:0;display:flex;align-items:center;gap:5px}.m6-x button::after{content:"";position:absolute;inset:-14px -16px}
+.m6-a,.m6-i{display:flex;align-items:center;height:44px;margin:24px 16px 0 26px;white-space:nowrap}.m6-a>div{flex:1;min-width:0}.m6-a>div span{display:block}.m6-a>div .mn{display:inline}.m6-a small{display:block;font:400 12px/16px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78);margin-top:2px}
+.m6-a button{height:44px;border-radius:22px;padding:0 20px;flex:none}.m6-a .p{background:#2669ed;color:#fff}.m6-a .n{background:rgba(118,118,128,.12);margin-right:6px}.m6-a .t{padding:0 12px;margin-right:4px}
+.m6-i{margin-right:26px;justify-content:space-between}.m6-i em{font:400 13px/20px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78)}
+.m6-ls{margin:14px 16px 0}.m6 .m6-l,.m6-pg .m6-l{display:flex;align-items:center;gap:10px;width:100%;height:44px;padding:0 10px;white-space:nowrap;text-align:left;border-radius:14px}
+.m6-l em{margin-left:auto;font:400 13px/20px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78);overflow:hidden;text-overflow:ellipsis}.m6-l em b{font:590 13px/20px var(--mono);color:#111115}.m6-l svg{flex:none}
+.m6-l:active,.m6-m:active,.m6-wk:active,.m6-k:active{opacity:.5}
+.m6-h{margin:8px 26px 0;font:510 30px/36px var(--sans);letter-spacing:-.6px;max-width:300px}.m6-h+.m6-s{margin-top:12px;font-weight:400}
+.m6 .m6-go,.m6-pg .m6-go{display:block;width:calc(100% - 32px);height:56px;margin:36px 16px 0;border-radius:28px;background:#2669ed;color:#fff}
+.m6-ls.b{margin-top:min(300px,calc(100dvh - 560px))}
+html body.tab-measure #app header.plan .title-row #msHistTop.m6-top{display:flex;align-items:center;justify-content:center;width:20px;height:20px;padding:0!important;border:0;background:none;color:#111115;position:relative}#msHistTop.m6-top::after{content:"";position:absolute;inset:-12px}
+html body.tab-measure #app header.plan .title-row #msHistTop.m6-top.on{width:auto;height:36px;padding:0 14px!important;margin:-8px -10px -8px auto!important;border-radius:18px;background:#1f1f22;color:#fff;font:510 15px/20px var(--sans);letter-spacing:-.15px}
+html body.tab-measure #msHistTop[hidden]{display:none!important}
+.tab.due::after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-17px 0 0 9px;border-radius:4px;background:#2669ed;box-shadow:0 0 0 2px rgba(255,255,255,.9)}
+/* pages */
+.m6-pg{position:fixed;inset:0;z-index:28;background:#f6f6fa;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;transform:translateX(100%);transition:transform .42s var(--spring)}.m6-pg.show{transform:none}
+.m6-pg .in{max-width:430px;margin:0 auto;padding:calc(var(--sat,env(safe-area-inset-top,0px)) + 4px) 0 120px;min-height:100%;box-sizing:border-box}
+.m6-bar{display:flex;align-items:center;justify-content:space-between;height:44px;padding:0 16px;margin-bottom:12px}.m6-bar h1{margin:0;font:inherit;letter-spacing:inherit}.m6-bar i{width:44px}
+.m6-pg .m6-bar .b{width:44px;height:44px;border-radius:22px;background:rgba(118,118,128,.12);display:flex;align-items:center;justify-content:center}.m6-bar .b svg{transform:rotate(180deg)}.m6-bar .b path{stroke:#111115}
+.m6-pg .m6-bar .a{width:44px;height:44px;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;box-sizing:border-box}
+.m6-e{margin:16px 26px;font-weight:400;color:rgba(60,60,67,.78)}
+.m6-c{margin:22px 26px 4px;font:400 12px/14px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78);text-transform:uppercase}.m6-c.r{text-align:right;text-transform:none;margin:12px 26px 2px}
+.m6-pg .m6-m{display:grid;grid-template-columns:1fr 76px 1fr;align-items:center;gap:8px;width:100%;height:60px;padding:0 26px;text-align:left}.m6-m em{font-style:normal;text-align:right;white-space:nowrap}.m6-m em b{display:block;font:600 14px/20px var(--mono);letter-spacing:0}.m6-m small,.m6-wk small,.m6-r small{font:400 13px/20px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78)}.m6-m em i{display:block;font:400 11px/16px var(--mono);font-style:normal;letter-spacing:0;color:rgba(60,60,67,.78);min-height:16px}
+.m6-m em.q{grid-column:2/4;font:400 13px/20px var(--sans);letter-spacing:0}
+.m6-t{margin:28px 26px 10px;font:inherit}
+.m6-pg .m6-wk{display:grid;grid-template-columns:1fr auto 76px;align-items:center;width:100%;height:44px;padding:0 26px;text-align:left;white-space:nowrap}.m6-wk i,.m6-r i{font:400 12px/20px var(--sans);font-style:normal;letter-spacing:0;color:rgba(60,60,67,.78)}.m6-wk i.bl{color:#2669ed}.m6-wk i.rd{color:#d02c2a}.m6-wk b{text-align:right;font:600 14px/20px var(--mono);letter-spacing:0}
+.m6-dd{margin-bottom:8px}
+.m6-r{position:relative;overflow:hidden}.m6-r .rc{display:grid;grid-template-columns:1fr auto 86px;align-items:center;height:44px;padding:0 26px;background:none;position:relative;touch-action:pan-y;transition:transform .35s var(--spring);cursor:pointer;-webkit-user-select:none;user-select:none}.m6-r b{text-align:right;font:600 14px/20px var(--mono);letter-spacing:0;white-space:nowrap}.m6-r i{font-family:var(--mono)}
+.m6-r.dy .rc{grid-template-columns:1fr auto;height:32px;padding-left:50px}.m6-r.dy .rc span{font:400 13px/20px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78)}.m6-r.dy b{font:400 13px/20px var(--mono)}
+.m6-pg .m6-r .del{position:absolute;right:10px;top:0;width:44px;height:100%;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .2s;pointer-events:none}.m6-r.sw .del{opacity:1;pointer-events:auto;z-index:2}
+.m6-f{display:flex;align-items:center;justify-content:space-between;padding:6px 16px 0 26px}.m6-sg,.gs-sg{display:flex;gap:4px}.m6-pg .m6-sg button,.sheet.gs .gs-sg button{height:40px;padding:0 16px;border-radius:20px;color:rgba(60,60,67,.78)}.m6-pg .m6-sg .on,.sheet.gs .gs-sg .on{background:rgba(118,118,128,.15);color:#111115}
+.m6-pg .m6-k{display:flex;align-items:center;justify-content:space-between;width:100%;height:48px;padding:0 26px;color:rgba(60,60,67,.78)}.m6-pg .m6-k.on{color:#111115}
+/* the ruler, the pad, the buttons */
+.gs-h{display:flex;align-items:center;justify-content:space-between;gap:12px;height:20px;white-space:nowrap}.gs-h em{font:400 13px/20px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78)}.gs-h em b{font:590 13px/20px var(--mono);color:#111115}
+.gs-h .st{flex:1;min-width:0;display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;position:relative;margin:-12px 0;padding:12px 40px 12px 0;-webkit-mask-image:linear-gradient(to left,transparent 0,#000 48px);mask-image:linear-gradient(to left,transparent 0,#000 48px)}.gs-h .st::-webkit-scrollbar{display:none}.gs-h .st button{flex:none;color:rgba(60,60,67,.6)!important}.gs-h .st .on{color:#111115!important}
+.gs-h .dt{display:flex;align-items:center;gap:6px;color:rgba(60,60,67,.78)!important;flex:none;position:relative}.gs-h .dt::after{content:"";position:absolute;inset:-14px}
+.gs-r{position:relative;height:272px;touch-action:none;-webkit-user-select:none;user-select:none;cursor:ns-resize}.gs-r .tk i{position:absolute;left:0;height:2px;border-radius:1px;background:#111115}
+.gs-r .nv{position:absolute!important;left:80px;top:50%;margin-top:-36px!important;height:72px;display:flex;align-items:baseline;white-space:nowrap}.gs-r .ls{position:absolute;left:82px;top:50%;margin:46px 0 0;font:400 13px/20px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78);white-space:nowrap}
+.gs-r .pl{position:absolute;left:0;height:0;display:flex;align-items:center;gap:12px;color:#2669ed;white-space:nowrap;pointer-events:none}.gs-r .pl i{width:66px;height:2px;border-radius:1px;background:#2669ed}.gs-r .pl .mn{margin-left:-8px}
+.gs-pad{display:none;grid-template-columns:repeat(3,1fr)}.gs-pad button{height:66px;font:510 26px/1 var(--mono)!important;border-radius:20px;display:flex;align-items:center;justify-content:center;transition:background-color .25s}.gs-pad button:active{background:rgba(118,118,128,.14)!important;transition:none}
+.typ .gs-pad{display:grid}.typ .gs-r{height:132px}.typ .gs-r .tk{display:none}.typ .gs-r .nv{left:-2px;top:20px;margin:0!important}.typ .gs-r .ls{left:0;top:100px;margin:0}
+.gs-r .nv .cr{width:3px;height:56px;border-radius:2px;background:#2669ed;align-self:center;margin-left:8px;animation:gsc 1.1s steps(1) infinite}@keyframes gsc{50%{opacity:0}}.gs-r .nv s{text-decoration:none;color:rgba(60,60,67,.3)}
+.gs-b{display:flex;gap:4px;margin-top:14px}.gs-b button{height:56px;border-radius:28px;flex:0 0 32%}.gs-b .ok{flex:1!important;background:#2669ed!important;color:#fff!important}.gs-b .ok:disabled,.gs-b .ok.off{background:rgba(118,118,128,.12)!important;color:rgba(60,60,67,.78)!important}.gs-b .del{color:#d02c2a!important}
+.gs-tip{margin:10px 0 0;font:400 13px/18px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78)}
+.gs-days{display:flex;justify-content:space-between;margin:12px -8px 0}.sheet.gs .gs-days button{width:44px;height:44px;border-radius:22px;color:rgba(60,60,67,.78)}.sheet.gs .gs-days .on{background:rgba(118,118,128,.16);color:#111115}
+.gs-sg{margin:14px -8px 0}.gs-sg.r{margin:0 -8px 0 0}.gs-h.h2{margin-top:26px}
+.gs-l{display:flex;align-items:center;justify-content:space-between;height:44px;white-space:nowrap}.gs-l b{font:600 14px/20px var(--mono);letter-spacing:0}.gs-l em{font:400 13px/20px var(--sans);letter-spacing:0;color:rgba(60,60,67,.78)}.gs-l input{width:90px;text-align:right;border:0;background:none;outline:0;font:600 16px/20px var(--mono);color:#111115;padding:0;caret-color:#2669ed}
+.gs-ta{display:block;width:calc(100% + 20px);height:170px;box-sizing:border-box;margin:16px -10px 0;padding:12px;border:0;border-radius:20px;background:#fff;box-shadow:inset 0 0 0 1px rgba(60,60,67,.12);font:400 16px/20px var(--sans);color:#111115;resize:none;outline:0}
+.gs-date{position:absolute;right:24px;top:20px;width:1px;height:20px;opacity:0;border:0}
+/* the glass panel: it grows out of the tab bar and shrinks back into it */
+html body .sheet.ps.gs{left:12px;right:12px;bottom:var(--f31-tb);max-width:406px;border-radius:40px;padding:26px 24px 12px;background:none!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;transform:none;opacity:1;overflow:visible;isolation:isolate;transition:transform .45s var(--spring),bottom .25s var(--ease)!important}
+html body .sheet.ps.gs>*{opacity:0;transition:opacity .16s}html body .sheet.ps.gs.show>*{opacity:1;transition:opacity .28s .14s}
+.sheet.gs>.grab{display:none}
+.sheet.gs::before,.sheet.gs::after{content:"";position:absolute;inset:0;border-radius:40px;z-index:-1;pointer-events:none;clip-path:inset(calc(100% - 62px) calc(50% - 143px) 0 calc(50% - 143px) round 31px);transition:clip-path .5s cubic-bezier(.22,1,.36,1)}
+.sheet.gs.show::before{clip-path:inset(0 round 40px)}.sheet.gs.show::after{clip-path:inset(-60px -40px -60px -40px round 90px)}
+.sheet.gs::before{z-index:-2;-webkit-backdrop-filter:blur(18px) saturate(1.7);backdrop-filter:blur(18px) saturate(1.7)}
+.sheet.gs::after{background:rgba(255,255,255,.72);box-shadow:0 18px 50px rgba(17,17,21,.16),0 1px 3px rgba(17,17,21,.06),inset 0 0 0 .5px rgba(255,255,255,.8),inset 1.5px 1.5px 1px -1px #fff,inset -1.5px -1.5px 1px -1px #fff,inset 0 -6px 12px -6px rgba(17,17,21,.1)}
+.sheet.gs .gs-b{margin:14px -12px 0}
+html:has(.sheet.gs.show) .tabbar{opacity:0!important;pointer-events:none;transition:opacity .2s}html:has(.sheet.gs) .scrim.show{background:transparent}
+@media (prefers-reduced-transparency:reduce){.sheet.gs::after{background:#fff}}
+@media (prefers-reduced-motion:reduce){html body .sheet.ps.gs::before,html body .sheet.ps.gs::after{transition:none}.m6-pg{transition:none}}
+/* the whole tab turns into the ruler */
+.m6-full{position:fixed;inset:0;z-index:29;background:#f6f6fa;opacity:0;transition:opacity .28s;display:flex;flex-direction:column;box-sizing:border-box;padding:calc(var(--sat,env(safe-area-inset-top,0px)) + 16px) 16px calc(var(--f31-tb) + 91px)}.m6-full.show{opacity:1}
+.m6-full>*{width:100%;max-width:430px;margin-left:auto;margin-right:auto}.m6-full .gs-h{padding:0 10px;box-sizing:border-box}.m6-full .gs-r{flex:1;min-height:0;height:auto}.m6-full.typ .gs-r{flex:none;height:170px;margin-top:20px}.m6-full.typ .gs-pad{margin-top:auto}.m6-full.typ .gs-r .nv{left:8px}.m6-full.typ .gs-r .ls{left:10px}
+body.m6-fs{overflow:hidden}
 </style>
 
 <div class="app" id="app">
@@ -3194,10 +3280,10 @@ function renderHV(g, t) {
   const rngOf = k => g.rng && g.rng[k] ? g.rng[k] : [g[k] - (k === 'k' ? g.k * .02 : g[k] * .05), g[k] + (k === 'k' ? g.k * .02 : g[k] * .05)];
   let allOk = true;
   box.querySelectorAll('[data-m]').forEach(el => {
-    const k = el.dataset.m, v = t[k], [lo, hi] = rngOf(k), goalV = g[k], half = Math.max(.5, (hi - lo) / 2), dev = r0(v - goalV);
-    const state = v < lo ? 'under' : v > hi ? 'over' : 'ok'; if (state !== 'ok') allOk = false;
+    const k = el.dataset.m, v = t[k], [lo, hi] = rngOf(k), goalV = g[k], half = Math.max(.5, (hi - lo) / 2), rv = r0(v), ref = rv < r0(lo) ? r0(lo) : rv > r0(hi) ? r0(hi) : r0(goalV), dev = rv - ref;   // 26 Dec: how far to the range, not to its middle
+    const state = rv < r0(lo) ? 'under' : rv > r0(hi) ? 'over' : 'ok'; if (state !== 'ok') allOk = false;
     el.classList.remove('ok', 'under', 'over'); el.classList.add(state);
-    { const ve = el.querySelector(':scope .v'); if (ve.tagName === 'B' && el.classList.contains('hc')) rollNum(ve, String(r0(v))); else ve.textContent = r0(v); } el.querySelector(':scope .g').textContent = r0(goalV);
+    { const ve = el.querySelector(':scope .v'); if (ve.tagName === 'B' && el.classList.contains('hc')) rollNum(ve, String(r0(v))); else ve.textContent = r0(v); } el.querySelector(':scope .g').textContent = ref;
     const sg = dev > 0 ? '+' : dev < 0 ? '−' : '±';
     { const de = el.querySelector(':scope .d'); if (state === 'ok' && el.classList.contains('hc')) { if (de.dataset.n !== 'ok') { de._sl = null; de.innerHTML = CHK_T2; de.dataset.n = 'ok'; } } else if (el.classList.contains('hc')) { if (de.dataset.n === 'ok') { delete de.dataset.n; de._sl = null; de.textContent = ''; } rollNum(de, sg + Math.abs(dev)); } else de.textContent = (state === 'ok' ? '✓ ' : '') + sg + Math.abs(dev); }
     const tr = el.querySelector(':scope > .ht') || [...el.children].find(c => c.classList && c.classList.contains('ht'));
@@ -3281,7 +3367,7 @@ function vbar(box, g, t, rngOf) {   // Balance sits above the chips, at the righ
   let b = document.getElementById('vfl');
   if (!b) { b = document.createElement('button'); b.type = 'button'; b.id = 'vfl'; b.className = 'vb-bal'; b.innerHTML = STAR12 + 'Balance'; document.querySelector('header.plan .title-row').append(b);
     b.addEventListener('click', () => { haptic(); balanceSheet(); }); }
-  b.hidden = ['k', 'p', 'f', 'c'].every(k => { const [lo, hi] = rngOf(k); return t[k] >= lo && t[k] <= hi; });
+  b.hidden = ['k', 'p', 'f', 'c'].every(k => { const [lo, hi] = rngOf(k), v = r0(t[k]); return v >= r0(lo) && v <= r0(hi); });
 }
 
 /* ================= meal list ================= */
@@ -3394,6 +3480,7 @@ function renderMeal(flip = true, opts) {
   syncGhost(); renderList(); renderHeader(); renderPTabs();
   $('#planName').textContent = plan().name;
   if (before) playFlip(before, opts, root);
+  tipsAsk();
 }
 function patchRow(id) {
   const r = find(id); if (!r) return;
@@ -3403,7 +3490,44 @@ function patchRow(id) {
     host.querySelector(':scope>.rc .mac').innerHTML = macRow(e);
     el.classList.toggle('zero', e.g === 0); };
   upd(r.e); if (r.parent) upd(r.parent); patchKr();
-  renderHeader();
+  renderHeader(); tipsAsk();
+}
+/* 26 Dec (canvas 4.1): Balance right in the rows. When the plan is off, the simplest fix shows as a blue «→ 105» at the right of the rows it touches;
+   a tap takes that one change, the rest of the same fix stays. The sheet stays for other ways. */
+let tipT = 0, tipFix = null, tipSig = '', tipPart = false;
+const tipKey = () => plan().id + '|' + JSON.stringify(goalRangeAll()) + '|' + S.items.map(function f(e) { return e.id + ':' + e.g + (e.ch ? '(' + e.ch.map(f).join(',') + ')' : ''); }).join(';');
+function goalRangeAll() { return ['k', 'p', 'f', 'c'].map(k => goalRange(k)); }
+function tipsAsk() { clearTimeout(tipT); if (tipFix && tipKey() !== tipSig) tipsPaint(); tipT = setTimeout(tipsCalc, 260); }
+function tipsCalc() {
+  if (S.ui.tab !== 'meal') return;
+  if (editing || precise || document.body.classList.contains('bal-open') || document.querySelector('#secMeal .lifted, .drag-clone')) { tipT = setTimeout(tipsCalc, 500); return; }
+  const b = $('#vfl'), key = tipKey();
+  if (!b || b.hidden) { tipFix = null; return tipsPaint(); }
+  if (key !== tipSig) { tipSig = key; let r = { opts: [] }; try { r = balanceOptions(); } catch (e) {}
+    const top = r.build ? [] : r.opts.slice(0, 8);   // a fix whose rows are all in sight first
+    const seen = o => o.changes.every(c => !!find(c.e.id) && (!c.parent || c.parent.open));
+    const o = top.find(seen) || top.find(o => o.changes.every(c => !!find(c.e.id)));
+    tipPart = false; tipFix = o ? o.changes.map(c => ({ id: c.e.id, pid: c.parent ? c.parent.id : null, to: c.to })) : null; }
+  tipsPaint();
+}
+function tipsPaint() {
+  const sec = $('#secMeal'), want = new Map(), fresh = tipFix && tipKey() === tipSig;
+  if (fresh) tipFix.forEach(c => { const p = c.pid && find(c.pid); if (p && !p.e.open) want.set(c.pid, { ...c, closed: true }); else want.set(c.id, c); });
+  sec.querySelectorAll('.tip4').forEach(b => { const c = want.get(b.dataset.for); if (c && b.dataset.to === String(c.closed ? 'in' : c.to)) want.delete(b.dataset.for); else { b.closest('.rc').classList.remove('has4'); b.remove(); } });
+  want.forEach((c, id) => { const el = sec.querySelector(`[data-id="${id}"]`), r = find(c.id); if (!el || !r) return;
+    const rc = (el.classList.contains('group') ? el.querySelector(':scope>.ghead') : el).querySelector(':scope>.rc'), b = document.createElement('button'), e = r.e;
+    const v = e.t === 'g' ? c.to : Math.round(toU(e, c.to) * 10) / 10;
+    b.type = 'button'; b.className = 'tip4'; b.dataset.for = id; b.dataset.to = c.closed ? 'in' : c.to;
+    b.setAttribute('aria-label', c.closed ? `Show the change inside ${find(id).e.name}` : `${e.name}: ${v} ${e.t === 'g' ? 'g' : uLab(e)}`);
+    b.innerHTML = c.closed ? '<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0L7.219 3.091C7.524 3.864 8.136 4.476 8.909 4.781L12 6L8.909 7.219C8.136 7.524 7.524 8.136 7.219 8.909L6 12L4.781 8.909C4.476 8.136 3.864 7.524 3.091 7.219L0 6L3.091 4.781C3.864 4.476 4.476 3.864 4.781 3.091L6 0Z" fill="currentColor"/></svg>' : `→ ${v}`;
+    ['pointerdown', 'touchstart'].forEach(t => b.addEventListener(t, ev => ev.stopPropagation(), { passive: true }));
+    b.addEventListener('click', ev => { ev.stopPropagation(); haptic();
+      if (c.closed) { return toggleGroup(find(id).e); }
+      const pr = c.pid && find(c.pid), from = e.g, pf = pr ? pr.e.g : null;
+      setGrams(e, c.to, pr ? pr.e : undefined); tipFix = tipFix.filter(x => x.id !== c.id); tipPart = tipFix.length > 0; if (!tipPart) tipFix = null; save(); tipSig = tipKey(); renderMeal(true);
+      toast(tipFix ? `${e.name} → ${v} ${e.t === 'g' ? 'g' : uLab(e)}` : 'Plan balanced', { label: 'Undo', fn: () => { setGrams(e, from, pr ? pr.e : undefined); if (pr) pr.e.g = pf; save(); renderMeal(true); } }); });
+    rc.append(b); rc.classList.add('has4');
+    if (!RM) b.animate([{ opacity: 0, transform: 'translateX(8px)' }, { opacity: 1, transform: 'none' }], { duration: 320, easing: SPRING }); });
 }
 const TABS = ['budget', 'nutrients', 'meal', 'measure', 'settings'];
 const secOf = t => $({ meal: '#secMeal', measure: '#secMeasure', budget: '#secBudget', nutrients: '#secNut', settings: '#secSettings' }[t]);
@@ -3676,6 +3800,7 @@ function removeWithUndo(kind, id, host) {
   rc.animate([{ transform: rc.style.transform || 'none', opacity: 1 }, { transform: 'translateX(-110%)', opacity: 0 }], { duration: 220, easing: EASE, fill: 'forwards' }).onfinish = go;
 }
 function toggleGroup(gr) {
+  if (!tipPart) tipSig = ''; setTimeout(tipsAsk, 420);   // another fix may be in sight now
   // 5 Nov (issue #18): open / close in place — the group's own height animates (rows below simply follow, no FLIP fly-in),
   // the ingredients fade in / out, the chevron turns between ⌄ (closed) and ⌃ (open)
   const el = list.querySelector(`[data-id="${gr.id}"]`);
@@ -4343,7 +4468,7 @@ function sheet(html, onReady, cls) {
   /* touch: content scrolls inside the sheet only; the page behind never moves; pulling down from the very top drags the sheet away */
   const scroller = el => { for (let n = el; n && n !== document.body; n = n.parentElement) { if (n.scrollHeight > n.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(n).overflowY)) return n; if (n === s) break; } return null; };
   let T = null;
-  s.addEventListener('touchstart', e => { const sc = scroller(e.target), t = e.touches[0]; T = { x: t.clientX, y: t.clientY, sc, drag: false, top: !sc || sc.scrollTop <= 0, field: !!e.target.closest('input,textarea,select,.seg'), free: !!e.target.closest('.gr,.gp') }; }, { passive: true });
+  s.addEventListener('touchstart', e => { const sc = scroller(e.target), t = e.touches[0]; T = { x: t.clientX, y: t.clientY, sc, drag: false, top: !sc || sc.scrollTop <= 0, field: !!e.target.closest('input,textarea,select,.seg'), free: !!e.target.closest('.gr,.gp,.gs-r') }; }, { passive: true });
   s.addEventListener('touchmove', e => { if (!T || T.free) return; const t = e.touches[0], dy = t.clientY - T.y, dx = t.clientX - T.x;
     if (!T.drag && !T.field && T.top && dy > 8 && dy > Math.abs(dx)) T.drag = true;
     if (T.drag) { e.preventDefault(); s.style.transition = 'none'; s.style.transform = `translateY(${Math.max(0, dy - 8)}px)`; return; }
@@ -4603,7 +4728,7 @@ const MI = {
 // status of a set of totals against the active goal: o = over, u = under, k = in range
 function statusOf(t, g = goal()) {
   const rng = k => g.rng && g.rng[k] ? g.rng[k] : [g[k] - (k === 'k' ? g.k * .02 : g[k] * .05), g[k] + (k === 'k' ? g.k * .02 : g[k] * .05)];
-  return ['k', 'p', 'f', 'c'].map(k => { const [lo, hi] = rng(k); return t[k] < lo ? 'u' : t[k] > hi ? 'o' : 'k'; });
+  return ['k', 'p', 'f', 'c'].map(k => { const [lo, hi] = rng(k), v = r0(t[k]); return v < r0(lo) ? 'u' : v > r0(hi) ? 'o' : 'k'; });
 }
 function planTotals(p) {
   if (p === plan()) return totals();
@@ -5218,13 +5343,15 @@ function syncTabs() {
   $('#secMeal').hidden = S.ui.tab !== 'meal'; $('#secMeasure').hidden = S.ui.tab !== 'measure'; $('#secBudget').hidden = S.ui.tab !== 'budget'; $('#secSettings').hidden = S.ui.tab !== 'settings'; $('#secNut').hidden = S.ui.tab !== 'nutrients';
 }
 function switchTab(tab) {
+  if (M6.pages.length) { msClosePage(S.ui.tab !== tab); if (S.ui.tab === tab) return haptic(); }
+  if (M6.full) { const f = M6.full.querySelector('.no'); if (f) f.click(); else { document.body.classList.remove('m6-fs'); M6.full.remove(); M6.full = null; m6All(); } if (S.ui.tab === tab) return; }
   if (S.ui.tab !== tab) haptic();
   if (S.ui.tab === tab) return scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' });
   if (editing) commitKeypad(); swClose(false); if (precise) { precise.holding = false; precise.close(); }
   const from = secOf(S.ui.tab), dir = TABS.indexOf(tab) > TABS.indexOf(S.ui.tab) ? 1 : -1;
   const go = () => {
     S.ui.tab = tab; save(); syncTabs();
-    instant = true; renderAll(false); instant = false; collapse(true); fitRoom();
+    instant = true; renderAll(false); instant = false; collapse(true); fitRoom(); if (tab === 'measure') setTimeout(m6Morning, RM ? 0 : 260);
     if (RM) return;
     const to = secOf(tab);
     to.animate([{ opacity: 0, transform: `translateX(${16 * dir}px)` }, { opacity: 1, transform: 'none' }], { duration: 420, easing: SPRING });
@@ -6192,9 +6319,9 @@ document.body.classList.add('f31');
     pulled = Math.min(64, d); ps.style.height = pulled + 'px'; const go = pulled >= 48; if (go !== ps.classList.contains('go')) { ps.classList.toggle('go', go); if (go) haptic(); } }, { passive: true });
   $('#secMeal').addEventListener('touchend', () => { const go = ps.classList.contains('go'); y0 = null; reset(); if (go) openSearch(); }, { passive: true });
 })();
-/* ---- BASIC (4 Nov, Figma 510:25479): filled tab icons (Phosphor fill), one 24 px set ---- */
-(() => { const T = {"Budget": "M21.6735 8.21023C21.6356 8.11539 21.5958 8.02055 21.555 7.92571C20.9431 6.51454 19.9528 5.30011 18.6937 4.41668H20.7252C21.3092 4.41665 21.6742 3.78438 21.3822 3.27859C21.2467 3.04386 20.9962 2.89926 20.7252 2.89926H10.8619C6.51229 2.90479 2.89412 6.24578 2.54268 10.5812C1.19437 10.9164 0.24585 12.1243 0.23999 13.5136C0.23999 14.0977 0.87225 14.4627 1.37806 14.1707C1.6128 14.0351 1.75741 13.7847 1.75741 13.5136C1.75777 12.9497 2.07078 12.4325 2.57017 12.1707C2.75902 13.8729 3.46882 15.4753 4.60257 16.759L5.79375 20.0935C6.00953 20.6979 6.58218 21.1012 7.22392 21.1007H8.43026C9.07165 21.1008 9.64381 20.6976 9.85948 20.0935L10.0416 19.5833H15.4758L15.6579 20.0935C15.8736 20.6976 16.4457 21.1008 17.0871 21.1007H18.2935C18.9349 21.1008 19.507 20.6976 19.7227 20.0935L21.26 15.7897H21.4839C22.7409 15.7897 23.76 14.7706 23.76 13.5136V10.4788C23.7602 9.29511 22.8531 8.30886 21.6735 8.21023ZM14.6555 6.68522H10.8619C10.2779 6.68522 9.91283 6.05296 10.2049 5.54716C10.3404 5.31241 10.5909 5.16781 10.8619 5.16781H14.6555C15.2395 5.16781 15.6046 5.80007 15.3125 6.30587C15.177 6.54062 14.9265 6.68522 14.6555 6.68522ZM17.311 11.9962C16.4349 11.9962 15.8873 11.0478 16.3254 10.2891C16.7634 9.53039 17.8585 9.53039 18.2966 10.2891C18.3964 10.4621 18.449 10.6584 18.449 10.8581C18.449 11.4867 17.9395 11.9962 17.311 11.9962Z", "Nutrients": "M20.8515 3.32056C20.8275 2.90869 20.4988 2.58008 20.087 2.55603C12.3472 2.10159 6.14766 4.43176 3.50436 8.80337C2.58811 10.2988 2.13661 12.0326 2.20711 13.785C2.25312 14.9056 2.48112 16.0112 2.88216 17.0586C2.98475 17.3392 3.34478 17.4171 3.55418 17.204L12.1957 8.43026C12.6387 7.98729 13.3951 8.18996 13.5572 8.79506C13.6324 9.07588 13.5522 9.37552 13.3466 9.5811L3.90289 19.1671L2.46025 20.6098C2.14915 20.9126 2.12261 21.4036 2.39925 21.7382C2.70806 22.0958 3.25556 22.1159 3.58976 21.782L5.29671 20.075C6.73426 20.7704 8.18503 21.1496 9.62359 21.2004C9.73678 21.2045 9.84963 21.2065 9.96214 21.2065C11.6004 21.2107 13.2075 20.7595 14.6042 19.9032C18.9758 17.2599 21.307 11.0614 20.8515 3.32056Z", "Meal": "M20.9648 2.33472V21.1995C20.9642 21.8308 20.2803 22.2248 19.7338 21.9085C19.4807 21.7621 19.3247 21.4919 19.3244 21.1995V16.2782H14.4032C13.9502 16.2782 13.583 15.911 13.583 15.458C13.6211 13.4933 13.8692 11.5383 14.3232 9.62634C15.3259 5.47509 17.2267 2.69253 19.8217 1.58116C20.3627 1.34939 20.9646 1.74611 20.9648 2.33472ZM11.1111 2.20041C11.018 1.57592 10.2837 1.28643 9.78947 1.67933C9.55221 1.86792 9.43829 2.17199 9.49323 2.47006L10.2909 7.25596H7.84154V2.33472C7.84091 1.70333 7.15701 1.30938 6.61052 1.62563C6.3574 1.7721 6.20142 2.04228 6.20112 2.33472V7.25596H3.75179L4.54944 2.47006C4.66388 1.84912 4.06323 1.33714 3.46826 1.5485C3.18266 1.64996 2.97629 1.90064 2.93158 2.20041L2.11138 7.12165C2.10402 7.16604 2.10024 7.21095 2.1001 7.25596C2.10348 9.65595 3.83519 11.7046 6.20112 12.1075V21.1995C6.20175 21.8308 6.88566 22.2248 7.43214 21.9085C7.68526 21.7621 7.84124 21.4919 7.84154 21.1995V12.1075C10.2075 11.7046 11.9392 9.65595 11.9426 7.25596C11.9424 7.21095 11.9387 7.16604 11.9313 7.12165L11.1111 2.20041Z", "Measure": "M21.8714 9.18562L8.48641 22.5696C7.88608 23.1701 6.9126 23.1701 6.31227 22.5696L1.25015 17.5085C0.649688 16.9081 0.649688 15.9347 1.25015 15.3343L4.05262 12.5319C4.20274 12.3816 4.44629 12.3816 4.5964 12.5319L7.94264 15.8781C8.25845 16.1937 8.77584 16.1747 9.06766 15.8368C9.32943 15.521 9.30433 15.057 9.01001 14.7713L5.68299 11.4443C5.53335 11.2943 5.53335 11.0515 5.68299 10.9015L7.12409 9.46039C7.2742 9.31011 7.51776 9.31011 7.66787 9.46039L11.0141 12.8066C11.3299 13.1223 11.8473 13.1033 12.1391 12.7653C12.4009 12.4495 12.3758 11.9855 12.0815 11.6999L8.7583 8.36996C8.60866 8.21995 8.60866 7.97713 8.7583 7.82714L10.1994 6.38603C10.3494 6.2364 10.5922 6.2364 10.7422 6.38603L14.0885 9.73228C14.4044 10.0486 14.9226 10.0296 15.2144 9.69096C15.476 9.37494 15.4504 8.91094 15.1558 8.62551L11.8327 5.2956C11.683 5.1456 11.683 4.90279 11.8327 4.75278L14.6351 1.95032C15.2354 1.34985 16.2089 1.34985 16.8093 1.95032L21.8714 7.01147C22.4718 7.61181 22.4718 8.58529 21.8714 9.18562Z", "Settings": "M22.7658 10.4369C22.7228 10.2195 22.5874 10.0316 22.3948 9.92196L19.5502 8.30083L19.5388 5.09482C19.5381 4.87135 19.4395 4.65943 19.2689 4.51502C18.2371 3.64219 17.0488 2.9733 15.7673 2.54393C15.5632 2.47485 15.3395 2.49529 15.1513 2.60019L12.2819 4.20415L9.40963 2.59733C9.22133 2.49183 8.99715 2.47105 8.79265 2.54011C7.51193 2.97224 6.32495 3.64372 5.29483 4.51884C5.12456 4.66304 5.02594 4.87455 5.02496 5.09768L5.01065 8.30655L2.16606 9.92768C1.97349 10.0373 1.8381 10.2253 1.79511 10.4426C1.53477 11.7509 1.53477 13.0976 1.79511 14.4058C1.8381 14.6232 1.97349 14.8111 2.16606 14.9207L5.01065 16.5419L5.0221 19.7488C5.0228 19.9723 5.12144 20.1842 5.29197 20.3286C6.32383 21.2015 7.51211 21.8703 8.7936 22.2997C8.99767 22.3688 9.22145 22.3484 9.40963 22.2435L12.2819 20.6347L15.1541 22.2416C15.2678 22.3049 15.3959 22.3377 15.526 22.3369C15.6094 22.3369 15.6921 22.3234 15.7711 22.2969C17.0515 21.8649 18.2384 21.1941 19.2689 20.32C19.4392 20.1759 19.5378 19.9643 19.5388 19.7412L19.5531 16.5323L22.3977 14.9112C22.5903 14.8016 22.7257 14.6136 22.7687 14.3963C23.0275 13.0891 23.0266 11.7437 22.7658 10.4369ZM12.2819 16.2339C9.34554 16.234 7.51036 13.0554 8.97842 10.5124C10.4465 7.96937 14.1169 7.96921 15.5852 10.5121C15.92 11.092 16.0963 11.7498 16.0963 12.4194C16.0963 14.5261 14.3885 16.2339 12.2819 16.2339Z"};
-  document.querySelectorAll('.tabbar .tab').forEach(b => { const d = T[b.dataset.tab]; if (d) b.innerHTML = `<svg viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><path d="${d}"/></svg>`; });
+/* ---- 26 Dec (canvas 20.3): soft filled tab icons, one optical size: bag, leaf, fork and knife, scale, gear (Ionicons, Tabler, Fluent — MIT) ---- */
+(() => { const T = {"Budget": ["0.33 -0.17 23.33 23.33", "<path fill-rule=\"evenodd\" d=\"M7 6.500V6a5 5 0 0110 0v.500h.400a3.600 3.600 0 013.600 3.600v8.300a3.600 3.600 0 01-3.600 3.600H6.600A3.600 3.600 0 013 18.400v-8.300a3.600 3.600 0 013.600-3.600zM9 6.500h6V6a3 3 0 00-6 0zM8 9.700a1 1 0 00-1 1 5 5 0 0010 0 1 1 0 00-2 0 3 3 0 01-6 0 1 1 0 00-1-1z\"/>"], "Nutrients": ["0.89 1.40 22.20 22.20", "<path d=\"M3.055 14.328l-.018 -.168l-.004 -.043a11 11 0 0 1 -.047 -1.12c.018 -6.29 4.29 -9.997 13 -9.997h4.014a1 1 0 0 1 1 1l-.002 2.057c-.498 8.701 -4.74 12.943 -11.998 12.943h-2.631a16 16 0 0 0 -.375 2.11a1 1 0 1 1 -1.988 -.22q .174 -1.568 .58 -2.947l-.118 -.146l-.208 -.28l-.157 -.229l-.182 -.293l-.098 -.171l-.065 -.122a6 6 0 0 1 -.397 -.941l-.072 -.237l-.085 -.327l-.057 -.268l-.043 -.242zm8.539 -4.242c-2.845 1.265 -4.854 3.13 -6.108 5.583q .098 .2 .218 .4l.185 .281l.07 .097q .12 .164 .258 .329l.197 .224h.649c1.037 -2.271 2.777 -3.946 5.343 -5.086a1 1 0 0 0 -.812 -1.828\"/>"], "Meal": ["0.82 1.06 21.85 21.85", "<path d=\"M3.74 2.82a.88.88 0 0 1 1.76.06v4.5a.62.62 0 1 0 1.25 0V2.74a.75.75 0 0 1 1.5 0v4.62a.62.62 0 1 0 1.25 0V2.88a.88.88 0 0 1 1.76-.06c.04.6.24 3.55.24 5.18a4 4 0 0 1-1.7 3.27c-.2.15-.26.31-.25.4.12 1.87.45 7.01.45 7.83a2.5 2.5 0 0 1-5 0c0-.82.33-5.96.45-7.84.01-.08-.04-.24-.26-.4A4 4 0 0 1 3.5 8c0-1.63.2-4.57.24-5.18M13 7.75A5.75 5.75 0 0 1 18.75 2c.41 0 .75.34.75.75v8.5c0 .32.1 1.9.22 3.64l.01.08c.13 1.91.27 3.99.27 4.53a2.5 2.5 0 0 1-5 0c0-.52.13-2.61.25-4.54l.17-2.6.03-.36h-.7c-.97 0-1.75-.78-1.75-1.75z\"/>"], "Measure": ["-12.80 -12.80 537.60 537.60", "<path d=\"M368 32H144A112.12 112.12 0 0 0 32 144v224a112.12 112.12 0 0 0 112 112h224a112.12 112.12 0 0 0 112-112V144A112.12 112.12 0 0 0 368 32m36.21 178-33.32 39.21A41.76 41.76 0 0 1 339 264.05a42.3 42.3 0 0 1-22.29-6.38c-14.22-8.78-36.3-19.25-60.69-19.25s-46.47 10.47-60.69 19.25a41.86 41.86 0 0 1-54.2-8.46L107.79 210a50.48 50.48 0 0 1 4.49-70.27c27.84-25.35 75.37-55.57 143.72-55.57s115.88 30.22 143.72 55.57a50.48 50.48 0 0 1 4.49 70.27\"/>"], "Settings": ["-0.00 -0.00 24.00 24.00", "<path d=\"M14.647 4.081a.724 .724 0 0 0 1.08 .448c2.439 -1.485 5.23 1.305 3.745 3.744a.724 .724 0 0 0 .447 1.08c2.775 .673 2.775 4.62 0 5.294a.724 .724 0 0 0 -.448 1.08c1.485 2.439 -1.305 5.23 -3.744 3.745a.724 .724 0 0 0 -1.08 .447c-.673 2.775 -4.62 2.775 -5.294 0a.724 .724 0 0 0 -1.08 -.448c-2.439 1.485 -5.23 -1.305 -3.745 -3.744a.724 .724 0 0 0 -.447 -1.08c-2.775 -.673 -2.775 -4.62 0 -5.294a.724 .724 0 0 0 .448 -1.08c-1.485 -2.439 1.305 -5.23 3.744 -3.745a.722 .722 0 0 0 1.08 -.447c.673 -2.775 4.62 -2.775 5.294 0zm-2.647 4.919a3 3 0 1 0 0 6a3 3 0 0 0 0 -6\"/>"]};
+  document.querySelectorAll('.tabbar .tab').forEach(b => { const d = T[b.dataset.tab]; if (d) b.innerHTML = `<svg viewBox="${d[0]}" fill="currentColor" stroke="none" aria-hidden="true">${d[1]}</svg>`; });
 })();
 /* 26 Dec: Liquid Glass tab bar + scroll edge under the Meal header */
 (() => {
@@ -6328,38 +6455,7 @@ function msToday() {
 const msFmtD = t => `${new Date(t).toLocaleDateString('en-GB', { weekday: 'short' })} ${new Date(t).getDate()} ${new Date(t).toLocaleDateString('en-GB', { month: 'short' })}`;
 
 /* ---- the chart: weight (dots + black trend) never rises above the line under the header; only the blue plan may */
-function msChart(el) {
-  const m = msS(), W = el.clientWidth || 376, H = 216, safe = 116, bot = 208;   // safe = header text bottom inside the chart box
-  const now = dnum(todayISO()), pts = series('w'), first = pts.length ? pts[0].t : now;
-  const span = MS_PER[m.per][1] || Math.max(7, (now - first) / DAY);
-  const t0 = Math.max(now - span * DAY, Math.min(first, now - 6 * DAY)), vp = pts.filter(p => p.t >= t0), tr = trendOf(pts).filter(p => p.t >= t0);
-  if (!vp.length) { el.innerHTML = ''; return null; }
-  const g = goal(), sd = g.sd ? dnum(g.sd) : first, sw = g.sw ?? (pts[0] ? pts[0].v : null);
-  const tw = g.tw ?? sw, exp = t => { if (sw == null) return null; const v = sw + (g.rate || 0) * (t - sd) / (7 * DAY); return g.rate > 0 ? Math.min(v, Math.max(tw, sw)) : g.rate < 0 ? Math.max(v, Math.min(tw, sw)) : (g.type === 'maintain' ? tw : v); };
-  const ps = Math.max(t0, sd), pv = sw != null ? [exp(ps), exp(now)] : [];
-  const wv = vp.map(p => p.v).concat(tr.map(p => p.v)), wmin = Math.min(...wv), wmax = Math.max(...wv);
-  const lo = Math.min(wmin, ...pv), pmax = pv.length ? Math.max(...pv) : wmax;
-  const k = Math.min((bot - safe) / Math.max(.6, wmax - lo), (bot - 6) / Math.max(.6, pmax - lo));
-  const X = t => (t - t0) / (now - t0) * W, Y = v => bot - (v - lo) * k;
-  let s = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">`;
-  if (pv.length) s += `<line x1="${X(ps).toFixed(1)}" y1="${Y(pv[0]).toFixed(1)}" x2="${W}" y2="${Y(pv[1]).toFixed(1)}" stroke="#2669ed" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="3 4" stroke-linecap="round"/>`;
-  s += vp.map(p => `<circle cx="${X(p.t).toFixed(1)}" cy="${Y(p.v).toFixed(1)}" r="2.5" fill="rgba(17,17,21,.18)"/>`).join('');
-  if (tr.length > 1) { const P = tr.map(p => [X(p.t), Y(p.v)]); let d = `M${P[0][0].toFixed(1)},${P[0][1].toFixed(1)}`;
-    for (let i = 1; i < P.length; i++) { const [x0, y0] = P[i - 1], [x1, y1] = P[i], mx = (x0 + x1) / 2; d += ` C${mx.toFixed(1)},${y0.toFixed(1)} ${mx.toFixed(1)},${y1.toFixed(1)} ${x1.toFixed(1)},${y1.toFixed(1)}`; }
-    s += `<path d="${d}" fill="none" stroke="#111115" stroke-width="2" stroke-linecap="round"/>`; }
-  const L = tr.length ? tr[tr.length - 1] : vp[vp.length - 1];
-  s += `<circle cx="${Math.min(X(L.t), W - 6).toFixed(1)}" cy="${Y(L.v).toFixed(1)}" r="4.5" fill="#111115" stroke="#f6f6fa" stroke-width="2"/></svg>`;
-  el.innerHTML = s;
-  return { t0, plan: pv.length ? pv[1] : null };
-}
 
-function msSpark(vals) {
-  if (vals.length < 2) return '';
-  let lo = Math.min(...vals), hi = Math.max(...vals); if (hi - lo < 1e-6) hi = lo + 1;
-  const W = 138, H = 40, X = i => i / (vals.length - 1) * (W - 4), Y = v => 3 + (hi - v) / (hi - lo) * (H - 6);
-  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><polyline points="${vals.map((v, i) => `${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join(' ')}" fill="none" stroke="#111115" stroke-opacity=".7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>`
-    + `<circle cx="${X(vals.length - 1).toFixed(1)}" cy="${Y(vals[vals.length - 1]).toFixed(1)}" r="3" fill="#111115"/></svg>`;
-}
 const MS_M = {
   fat: ['Body fat', '%', e => bfOf(e)], waist: ['Waist', 'cm', e => e.circ && e.circ.waist], lean: ['Lean mass', 'kg', e => { const b = bfOf(e); return b != null && e.w != null ? e.w * (1 - b / 100) : null; }],
   arm: ['Arm', 'cm', e => e.circ && e.circ.arm], chest: ['Chest', 'cm', e => e.circ && e.circ.chest], folds: ['Skinfolds', 'mm', e => sfSum(e)],
@@ -6379,11 +6475,11 @@ const MS_MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', '
 const msNw = t => `<span class="nw">${t}</span>`;
 const msGs = v => (v >= 0 ? '+' : '−') + Math.round(Math.abs(v) * 100) * 10;            // kg → "+280" (grams, step 10)
 const msKg2 = v => { const r = Math.round(v * 100) / 100; return Math.abs(r * 10 - Math.round(r * 10)) < 1e-6 ? r.toFixed(1) : r.toFixed(2); };
-function msFold(e, k) { if (e.sf7 && e.sf7[k] != null) return e.sf7[k]; const m3 = MS_3[S.body.sex === 'f' ? 'f' : 'm']; const a = Object.keys(m3).find(x => m3[x] === k); return a && e.sf && e.sf[a] > 0 ? e.sf[a] : null; }
+function msFold(e, k) { if (e.sf7 && e.sf7[k] != null) return e.sf7[k]; const m3 = MS_3[S.body && S.body.sex === 'f' ? 'f' : 'm']; const a = Object.keys(m3).find(x => m3[x] === k); return a && e.sf && e.sf[a] > 0 ? e.sf[a] : null; }
 function msMetrics() {                       // every metric measured at least once, in a fixed order
   const L = logSorted(), out = [{ k: 'w', lab: 'Weight', u: 'kg', get: e => e.w, dp: 1 }];
   const has = f => L.some(e => { const v = f(e); return v != null && isFinite(v) && v > 0; });
-  const fat = e => bfOf(e); if (has(fat)) out.push({ k: 'fat', lab: 'Body fat', u: '%', get: fat, dp: 1 });
+  const fat = e => S.body && S.body.sex && S.body.age ? msBf(e) : null; if (has(fat)) out.push({ k: 'fat', lab: 'Body fat', u: '%', get: fat, dp: 1 });
   MS_CIRC.forEach(([k, lab]) => { const f = e => e.circ && e.circ[k]; if (has(f)) out.push({ k, lab, u: 'cm', get: f, dp: 1 }); });
   Object.keys(MS_FOLD).forEach(k => { const f = e => msFold(e, k); if (has(f)) out.push({ k: 'f_' + k, lab: MS_FOLD[k], u: 'mm', get: f, dp: 0 }); });
   return out;
@@ -6418,26 +6514,6 @@ function msCheck2() {
   const adj = Math.max(-500, Math.min(500, Math.round((g.rate - rate) * 1100 / 10) * 10));
   return { ...ck, kind: Math.abs(adj) < 50 ? 'ok' : 'adj', rate, adj };
 }
-function msHead(ck) {
-  const m = msS(), g = goal(), st = m.chk && m.chk.d === ck.d ? m.chk : {}, kcal = r0(g.k), nx = msNw(`Next check ${msFmtD(ck.next)}.`);
-  const gw = (r, cap) => `${cap ? (r >= 0 ? 'Gaining ' : 'Losing ') : ''}<b>${msG(r)}g</b> a week`;
-  if (ck.kind === 'empty') return { h: 'Start weighing in', s: 'A few mornings a week. The first advice comes in two weeks.' };
-  if (ck.kind === 'learn') return { h: 'Learning your trend', s: `Weigh in for <b>${ck.left}</b> more ${ck.left === 1 ? 'day' : 'days'}, then the first advice.` };
-  if (ck.kind === 'big') return { h: `Big ${ck.last < 0 ? 'drop' : 'jump'} this week`, s: `<b>${msGs(ck.last)}g</b> in a week — often it’s water. Let’s see next Monday. Food stays the same.` };
-  if (st.act === 'apply') return { h: `Plan updated: ${msNw(kcal + ' kcal')} a day`, s: `Was ${st.was}. ${nx}` };
-  if (ck.fresh && !st.ans) return { h: `Did you mostly eat ${msNw(r0(st.k ?? g.k) + ' kcal')} a day?`, s: 'Last week. It decides the advice.', q: true };
-  if (st.ans === 'n') return { h: `Stick to ${msNw(kcal + ' kcal')} this week`, s: `Food stays the same. ${nx}` };
-  const planTxt = `plan <b>${msG(g.rate)}g</b>`;
-  if (ck.kind === 'ok') return { h: 'You’re on track', s: `${gw(ck.rate, 1)}, ${planTxt}. ${nx}` };
-  const more = ck.adj > 0, c = more ? 'bl' : 'rd';
-  let h;
-  if (g.rate > 0) h = ck.rate < 0 ? `You’re <span class="${c}">losing</span> instead of gaining` : `You’re gaining <span class="${c}">${more ? 'slower' : 'faster'}</span> than the plan`;
-  else if (g.rate < 0) h = ck.rate > 0 ? `You’re <span class="${c}">gaining</span> instead of losing` : `You’re losing <span class="${c}">${more ? 'faster' : 'slower'}</span> than the plan`;
-  else h = `You’re <span class="${c}">${more ? 'losing' : 'gaining'}</span> weight`;
-  const opp = g.rate && Math.sign(ck.rate) !== Math.sign(g.rate);
-  const s = `${gw(ck.rate, opp || !g.rate)} instead of ${g.rate ? `${opp ? (g.rate > 0 ? 'gaining ' : 'losing ') : ''}<b>${msG(g.rate)}g</b>` : 'holding'}${st.act === 'later' ? '. ' + nx : ''}`;
-  return { h, s, adj: st.act === 'later' ? null : ck.adj };
-}
 const msDay = t => { const d = new Date(t); return `${d.toLocaleDateString('en-GB', { weekday: 'short' })}, ${d.getDate()} ${MS_MON[d.getMonth()]}`; };
 const msLaneW = () => S.ui.msLane ?? .4;   // the plan lane: ± kg around the planned weight (Settings → Measure chart)
 function msSmooth(L, t0, t1, sg = 4) {    // gaussian smoothing of weigh-ins (σ in days, Settings → Measure chart), one point a day
@@ -6445,243 +6521,14 @@ function msSmooth(L, t0, t1, sg = 4) {    // gaussian smoothing of weigh-ins (σ
     for (const e of L) { const dd = (e.t - t) / DAY; if (dd < -R || dd > R) continue; const w = Math.exp(-dd * dd / (2 * sg * sg)); a += w * e.v; b += w; }
     if (b) out.push({ t, v: a / b }); } return out;
 }
-function msBodyHead(met) {                // the card's words on a body tab
-  const L = logSorted().map(e => ({ t: dnum(e.d), v: met.get(e) })).filter(p => p.v != null && isFinite(p.v) && p.v > 0);
-  if (L.length < 2) return { h: L.length ? `${met.lab}: ${msNw(L[0].v.toFixed(met.dp) + ' ' + met.u)}` : `No ${met.lab.toLowerCase()} yet`, s: 'Measure it again next week to see where it goes.' };
-  const g = goal(), sd = g.sd ? dnum(g.sd) : L[0].t, from = L.filter(p => p.t >= sd)[0] || L[0], last = L[L.length - 1], d = last.v - from.v, eps = met.dp ? .2 : 1;
-  const word = Math.abs(d) < eps ? 'is steady' : d < 0 ? 'is going down' : 'is going up';
-  return { h: `${met.lab} ${word}`, s: `<b>${(d >= 0 ? '+' : '−') + Math.abs(d).toFixed(met.dp)}${met.u === '%' ? '%' : ' ' + met.u}</b> since ${msDay(from.t).split(', ')[1]}` };
-}
-function msRender() {
-  const sec = $('#secMeasure'); if (!sec) return;
-  let root = $('#msr'); if (!root) { root = document.createElement('div'); root.id = 'msr'; sec.appendChild(root); }
-  const m = msS(), g = goal(), ck = msCheck2();
-  const mets = msMetrics(); if (!mets.find(x => x.k === m.tab)) m.tab = 'w';
-  const met = mets.find(x => x.k === m.tab), H = met.k === 'w' ? msHead(ck) : msBodyHead(met);
-  let btns = '';
-  if (met.k === 'w' && H.q) btns = `<div class="ms3-b"><button type="button" class="p" data-a="y">Yes</button><button type="button" data-a="n">No</button></div>`;
-  else if (met.k === 'w' && H.adj) btns = `<div class="ms3-b"><button type="button" class="p${H.adj < 0 ? ' red' : ''}" data-a="apply">Eat ${Math.abs(H.adj)} kcal ${H.adj > 0 ? 'more' : 'less'}</button><button type="button" data-a="later">Later</button></div>`;
-  root.innerHTML = `<div class="ms3">
-    <div class="ms3-tabs" id="msTabs"><div>${mets.map(x => `<button type="button" data-k="${x.k}"${x.k === m.tab ? ' class="on"' : ''}>${x.lab}</button>`).join('')}</div></div>
-    <div class="ms3-card${btns ? '' : ' nb'}" id="msCard">
-      <div class="ms3-per" id="msPer">${Object.entries(MS_PER).map(([k, [l]]) => `<button type="button" data-v="${k}"${k === m.per ? ' class="on"' : ''}>${l}</button>`).join('')}</div>
-      <div class="ms3-ch" id="msChart"></div>
-      <h2 class="ms3-h">${H.h}</h2><p class="ms3-s">${H.s}</p>${btns}
-    </div>
-    <div class="ms3-hh"><span>History</span><button type="button" id="msAdd" aria-label="Add a past entry"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9.25" stroke="#111115" stroke-width="1.5"/><path d="M10 6v8M6 10h8" stroke="#111115" stroke-width="1.5" stroke-linecap="round"/></svg></button></div>
-    <div class="ms3-list" id="msList"></div></div>`;
-  msDrawChart(); msDrawList(met);
-  // the pill above the tab bar: what today still needs; gone when nothing is left
-  const td = msToday();
-  let ban = $('#msBan'); if (!ban) { ban = document.createElement('button'); ban.type = 'button'; ban.id = 'msBan'; document.body.appendChild(ban); ban.addEventListener('click', () => { haptic(); msTodaySheet(); }); }
-  const need = td.k && !td.w ? 'Weigh in' : td.k === 2 && !td.b ? 'Measure body' : '';
-  ban.className = 'ms3-pill' + (need ? '' : ' off');
-  ban.innerHTML = `<span>${need || 'Done'}</span><i><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5v11M2.5 8h11" stroke="#111115" stroke-width="2" stroke-linecap="round"/></svg></i>`;
-  // events
-  const top = $('#msHistTop'); if (top && !top._b) { top._b = 1; top.addEventListener('click', () => { haptic(); msSchedule(); }); }
-  root.querySelectorAll('.ms3-b button').forEach(b => b.addEventListener('click', () => {
-    haptic(); const a = b.dataset.a, d = ck.d;
-    if (a === 'y' || a === 'n') { m.chk = { d, ans: a, k: r0(g.k) }; save(); msRender(); return; }
-    if (a === 'later') { m.chk = { ...(m.chk || { d }), d, act: 'later' }; save(); msRender(); return; }
-    if (a === 'apply') { const was = r0(g.k), wk = msWeeks().filter(w => w.t < wkStart(ck.t)).pop(); applyKcal(H.adj); if (wk) { g.sd = ck.d; g.sw = Math.round(wk.avg * 10) / 10; } m.chk = { ...(m.chk || { d }), d, act: 'apply', was }; save(); renderHeader(); msRender();
-      toast(`${g.name} is now ${r0(goal().k)} kcal`, { label: 'Balance', fn: () => { switchTab('meal'); setTimeout(() => balanceSheet(), 520); } }); }
-  }));
-  $('#msTabs').addEventListener('click', e => { const b = e.target.closest('button'); if (!b || b.dataset.k === m.tab) return; haptic(); m.tab = b.dataset.k; save(); const x = $('#msTabs').scrollLeft; msRender(); $('#msTabs').scrollLeft = x; });
-  $('#msPer').addEventListener('click', e => { const b = e.target.closest('button'); if (!b || b.dataset.v === m.per) return; haptic(); m.per = b.dataset.v; save(); const x = $('#msTabs').scrollLeft; msRender(); $('#msTabs').scrollLeft = x; });
-  $('#msAdd').addEventListener('click', () => { haptic(); msTodaySheet(iso(dnum(todayISO()) - DAY), true); });
-  { const card = $('#msCard'); let P0 = null;
-    card.addEventListener('pointerdown', e => { P0 = { x: e.clientX, y: e.clientY, t: Date.now() }; }, true);
-    card.addEventListener('pointerup', e => { if (!P0) return; const dx = e.clientX - P0.x, dy = e.clientY - P0.y, dt = Date.now() - P0.t; P0 = null;
-      if (Math.abs(dx) < 50 || Math.abs(dy) > Math.abs(dx) * .6 || dt > 350) return;
-      const i = mets.findIndex(x => x.k === m.tab), j = i + (dx < 0 ? 1 : -1); if (j < 0 || j >= mets.length) return;
-      haptic(); m.tab = mets[j].k; save(); msRender(); const tb = $('#msTabs .on'); if (tb) $('#msTabs').scrollLeft = Math.max(0, tb.offsetLeft - 16); }, true); }
-  const on = $('#msTabs .on'); if (on && on.offsetLeft + on.offsetWidth > $('#msTabs').clientWidth) $('#msTabs').scrollLeft = on.offsetLeft - 16;
-}
-let msPts = [];
-function msDrawChart(markT) {
-  const el = $('#msChart'); if (!el) return;
-  const m = msS(), g = goal(), met = msMetrics().find(x => x.k === m.tab) || msMetrics()[0], ck = msCheck2();
-  const W = el.clientWidth || 344, H = 129, PW = W - 32, X0 = 0, Y0 = 9;    // three steps, gridlines 40 px apart (Figma 575:1129)
-  const now = dnum(todayISO()), L = logSorted();
-  let pts = L.map(e => ({ t: dnum(e.d), v: met.get(e), e })).filter(p => p.v != null && isFinite(p.v) && p.v > 0);
-  if (!pts.length) { el.innerHTML = '<div class="ms2-none">No data yet</div>'; msPts = []; return; }
-  const span = MS_PER[m.per][1], t0 = span ? now - span * DAY : Math.min(pts[0].t, now - 7 * DAY);
-  const all = pts; pts = pts.filter(p => p.t >= t0);
-  if (!pts.length) { el.innerHTML = '<div class="ms2-none">Nothing in this period</div>'; msPts = []; return; }
-  const isW = met.k === 'w';
-  const sg = S.ui.msSm ?? 4, line = !isW ? pts : sg > 0 ? msSmooth(all.filter(p => p.t >= t0 - 30 * DAY), Math.max(t0, all[0].t), pts[pts.length - 1].t, sg) : trendOf(series('w')).filter(p => p.t >= t0);
-  const pf = isW && ck.kind !== 'learn' && ck.kind !== 'empty' ? msPlanFn(g) : null, goalV = met.k === 'fat' && g.tbf ? g.tbf : null;
-  const lane = pf ? [] : null; if (pf) for (let t = Math.max(t0, g.sd ? dnum(g.sd) : t0); t <= now; t += DAY) { const v = pf(t); if (v != null) lane.push({ t, v }); }
-  // the scale follows the line (#49); the lane only pulls in its nearer edge, so it shows but doesn't flatten the line
-  const lineMid = line.reduce((a, p) => a + p.v, 0) / line.length;
-  const vals = line.map(p => p.v).concat(lane ? lane.map(p => p.v > lineMid ? p.v - msLaneW() + .1 : p.v + msLaneW() - .1) : [], goalV != null ? [goalV] : []);
-  let mn = Math.min(...vals), mx = Math.max(...vals);
-  const pad = Math.max((mx - mn) * .08, met.u === 'kg' ? .15 : met.u === '%' ? .2 : .5); let lo = mn - pad, hi = mx + pad;
-  const step = [.1, .2, .25, .5, 1, 2, 5, 10, 20].find(st => (hi - lo) / st <= 4) || 50;   // 2–4 gridlines inside the range
-  const X = t => X0 + (t - t0) / (now - t0) * PW, Y = v => Y0 + (hi - v) / (hi - lo) * (H - Y0);
-  const fmt = v => met.dp ? (Math.round(v * 10) / 10).toFixed(1) : String(Math.round(v));
-  let s = `<svg width="${W}" height="${H + 21}" viewBox="0 0 ${W} ${H + 21}" aria-hidden="true">`;
-  for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-6; v += step) { const y = Y(v);
-    s += `<line x1="${X0}" x2="${X0 + PW}" y1="${y.toFixed(1)}" y2="${y.toFixed(1)}" stroke="rgba(60,60,67,.1)" stroke-width=".5"/>`;
-    s += `<text x="${X0 + PW + 16}" y="${(y + 4).toFixed(1)}" text-anchor="middle" class="ax">${step < 1 ? (step < .25 && Math.abs(v * 10 - Math.round(v * 10)) > 1e-6 ? v.toFixed(2) : v.toFixed(1)) : Math.round(v)}</text>`; }
-  if (lane && lane.length > 1) {
-    // rounded corners: shrink the shape by r, then stroke it with 2r and round joins; the group's opacity keeps the overlap flat
-    const r = Math.min(4, (Y(0) - Y(msLaneW())) * .9), x1 = X(lane[0].t) + r, x2 = X(lane[lane.length - 1].t) - r, inL = lane.filter(p => X(p.t) >= x1 && X(p.t) <= x2);
-    const pv = x => { const t = t0 + (x - X0) / PW * (now - t0); return pf(t) ?? lane[0].v; };
-    const up = [[x1, pv(x1)], ...inL.map(p => [X(p.t), p.v]), [x2, pv(x2)]].map(([x, v]) => `${x.toFixed(1)},${(Y(v + msLaneW()) + r).toFixed(1)}`);
-    const dn = [[x2, pv(x2)], ...inL.slice().reverse().map(p => [X(p.t), p.v]), [x1, pv(x1)]].map(([x, v]) => `${x.toFixed(1)},${(Y(v - msLaneW()) - r).toFixed(1)}`);
-    s += `<defs><clipPath id="msClip"><rect x="${X0}" y="${Y0 - 4}" width="${PW}" height="${H - Y0 + 8}"/></clipPath></defs><g opacity=".16" clip-path="url(#msClip)"><polygon points="${up.concat(dn).join(' ')}" fill="#2669ed" stroke="#2669ed" stroke-width="${(2 * r).toFixed(1)}" stroke-linejoin="round"/></g>`;
-  }
-  if (goalV != null) s += `<line x1="${X0}" x2="${X0 + PW}" y1="${Y(goalV).toFixed(1)}" y2="${Y(goalV).toFixed(1)}" stroke="${MS_BLUE}" stroke-opacity=".45" stroke-dasharray="2 4" stroke-linecap="round"/>`;
-  // the line: black inside the lane (or with no plan), blue under it, red over it
-  if (isW && S.ui.msDots) s += pts.map(p => `<circle cx="${X(p.t).toFixed(1)}" cy="${Y(p.v).toFixed(1)}" r="2.5" fill="rgba(17,17,21,.2)"/>`).join('');
-  const side = p => { if (!pf) return 0; const v = pf(p.t); if (v == null) return 0; return p.v < v - msLaneW() ? -1 : p.v > v + msLaneW() ? 1 : 0; };
-  const P = line.map(p => [X(p.t), Y(p.v), side(p)]);
-  const path = arr => { if (arr.length < 2) return ''; let d = `M${arr[0][0].toFixed(1)},${arr[0][1].toFixed(1)}`;
-    for (let i = 1; i < arr.length; i++) { const [a, b] = arr[i - 1], [c, e] = arr[i], m2 = (a + c) / 2; d += ` C${m2.toFixed(1)},${b.toFixed(1)} ${m2.toFixed(1)},${e.toFixed(1)} ${c.toFixed(1)},${e.toFixed(1)}`; } return d; };
-  if (isW) { let run = [P[0]];
-    const col = k => k < 0 ? MS_BLUE : k > 0 ? MS_RED : '#111115';
-    for (let i = 1; i <= P.length; i++) { if (i === P.length || P[i][2] !== run[0][2]) { s += `<path d="${path(i < P.length ? run.concat([P[i]]) : run)}" fill="none" stroke="${col(run[0][2])}" stroke-width="2" stroke-linecap="round"/>`; if (i < P.length) run = [P[i]]; } else run.push(P[i]); } }
-  else { s += `<polyline points="${P.map(([a, b]) => `${a.toFixed(1)},${b.toFixed(1)}`).join(' ')}" fill="none" stroke="#111115" stroke-width="2" stroke-linejoin="round"/>`;
-    s += P.slice(0, -1).map(([a, b]) => `<circle cx="${a.toFixed(1)}" cy="${b.toFixed(1)}" r="3" fill="#111115"/>`).join(''); }
-  const [lx, ly, ls] = P[P.length - 1], lc = ls < 0 ? MS_BLUE : ls > 0 ? MS_RED : '#111115', last = line[line.length - 1];
-  s += `<circle cx="${lx.toFixed(1)}" cy="${ly.toFixed(1)}" r="4" fill="${lc}"/>`;
-  const lt = fmt(last.v), lw = 7.6 * lt.length + 12;
-  s += `<rect x="${(X0 + PW + 15 - lw / 2).toFixed(1)}" y="${(ly - 10).toFixed(1)}" width="${lw}" height="20" rx="10" fill="${lc}"/><text x="${X0 + PW + 15}" y="${(ly + 4).toFixed(1)}" text-anchor="middle" class="pl">${lt}</text>`;
-  const days = (now - t0) / DAY; let dd = new Date(t0); dd = new Date(dd.getFullYear(), dd.getMonth() + 1, 1);
-  if (days > 400) { for (let y = new Date(t0).getFullYear() + 1; y <= new Date(now).getFullYear(); y++) { const x = X(new Date(y, 0, 1).getTime()); if (x > X0 + 14 && x < X0 + PW - 14) s += `<text x="${x.toFixed(1)}" y="${H + 20}" text-anchor="middle" class="ax">${y}</text>`; } }
-  else { let i = 0; while (dd.getTime() <= now) { const x = X(dd.getTime()); if (i++ % (days > 100 ? 2 : 1) === 0 && x > X0 + 12 && x < X0 + PW - 4) s += `<text x="${x.toFixed(1)}" y="${H + 19}" text-anchor="middle" class="ax">${MS_MON[dd.getMonth()]}</text>`; dd = new Date(dd.getFullYear(), dd.getMonth() + 1, 1); } }
-  if (markT != null) { const p = pts.reduce((a, b) => Math.abs(b.t - markT) < Math.abs(a.t - markT) ? b : a), x = X(p.t), y = Y(p.v);
-    const lab = `${msDay(p.t)} · ${fmt(p.v)} ${met.u}`, w = 7 * lab.length + 22, px = Math.min(Math.max(X0 + w / 2, x), X0 + PW - w / 2);
-    s += `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${Y0}" y2="${H}" stroke="#111115" stroke-opacity=".3"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5" fill="#111115" stroke="#e9e9ed" stroke-width="2"/>`;
-    el.dataset.mark = p.e.d; el.innerHTML = s + '</svg>' + `<span class="ms2-tip" style="left:${px.toFixed(0)}px">${lab}</span>`;
-  } else { delete el.dataset.mark; el.innerHTML = s + '</svg>'; }
-  msPts = pts.map(p => ({ x: X(p.t), t: p.t, d: p.e.d }));
-  if (!el._b) { el._b = 1;
-    const at = ev => { const r = el.getBoundingClientRect(), x = ev.clientX - r.left; if (!msPts.length) return null; return msPts.reduce((a, b) => Math.abs(b.x - x) < Math.abs(a.x - x) ? b : a); };
-    const lite = d => { document.querySelectorAll('#msList .ms2-r').forEach(r => r.classList.toggle('hl', r.dataset.d === d)); };
-    let on = false, last_ = null;
-    el.addEventListener('pointerdown', ev => { on = true; el.setPointerCapture(ev.pointerId); const p = at(ev); if (p) { last_ = p.d; msDrawChart(p.t); lite(p.d); haptic(); } });
-    el.addEventListener('pointermove', ev => { if (!on) return; const p = at(ev); if (p && p.d !== last_) { last_ = p.d; msDrawChart(p.t); lite(p.d); haptic(); } });
-    const up = () => { if (!on) return; on = false; last_ = null; msDrawChart(); lite(null); };
-    el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
-  }
-}
 function msWkCol(dkg) {                      // a week's change against the plan: grey on it, blue short of it, red past it
   const r = goal().rate || 0, gap = dkg - r; return Math.abs(gap) <= .15 ? '' : gap < 0 ? ' bl' : ' rd';
-}
-function msDrawList(met) {
-  const el = $('#msList'); if (!el) return;
-  const m = msS(), now = dnum(todayISO()), span = MS_PER[m.per][1], t0 = span ? now - span * DAY : -Infinity;
-  const row = (d, val, unit) => `<div class="ms2-r" data-d="${d}"><button type="button" class="del" aria-label="Delete"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 1.5l7 7M8.5 1.5l-7 7" stroke="#d02c2a" stroke-width="1.6" stroke-linecap="round"/></svg></button>
-    <div class="rc"><span class="dt">${msDay(dnum(d))}</span><span class="ld"></span><span class="vv">${msNw(`<b>${val}</b> ${unit}`)}</span></div></div>`;
-  let h = '';
-  if (met.k === 'w') {
-    const L = msWLog(), tw = wkStart(now), wks = msWeeks(); let wk = null, buf = [];
-    const flush = () => { if (!buf.length) return; const avg = buf.reduce((a, e) => a + e.w, 0) / buf.length, i = wks.findIndex(w => w.t === wk), prev = i > 0 ? wks[i - 1] : null;
-      const lab = wk === tw ? 'This week' : wk === tw - 7 * DAY ? 'Last week' : `${new Date(wk).getDate()} ${MS_MON[new Date(wk).getMonth()]} — ${new Date(wk + 6 * DAY).getDate()} ${MS_MON[new Date(wk + 6 * DAY).getMonth()]}`;
-      const dl = prev ? avg - prev.avg : null;
-      h += `<div class="ms3-wk"><span>${lab}</span><span>${dl != null ? `<i class="${msWkCol(dl)}">${msGs(dl)}g</i>` : ''}${msNw(`${msKg(avg)} kg`)}</span></div>` + buf.map(e => row(e.d, msKg2(e.w), 'kg')).join(''); buf = []; };
-    [...L].reverse().filter(e => dnum(e.d) >= t0).forEach(e => { const k = wkStart(dnum(e.d)); if (k !== wk) { flush(); wk = k; } buf.push(e); }); flush();
-    if (!h) h = '<div class="ms3-wk"><span>No weigh-ins in this period</span></div>';
-    h += '<button type="button" class="ms-imb" id="hImp">Import from a table</button>';
-  } else {
-    const L = logSorted().filter(e => { const v = met.get(e); return v != null && isFinite(v) && v > 0; });
-    const fmt = v => met.dp ? (Math.round(v * 10) / 10).toFixed(1) : String(Math.round(v));
-    h = '<div style="height:8px"></div>' + [...L].reverse().filter(e => dnum(e.d) >= t0).map(e => row(e.d, fmt(met.get(e)), met.u)).join('') || '<div class="ms3-wk"><span>Nothing in this period</span></div>';
-  }
-  el.innerHTML = h;
-  const im = $('#hImp'); if (im) im.addEventListener('click', () => { haptic(); msImport(); });
-  el.querySelectorAll('.ms2-r').forEach(r => msBindRow2(r, met));
-}
-function msBindRow2(r, met) {
-  const rc = r.querySelector('.rc'), del = r.querySelector('.del'); let P = null;
-  const mark = on => { msDrawChart(on ? dnum(r.dataset.d) : undefined); };
-  rc.addEventListener('click', () => { if (r._moved) { r._moved = false; return; } if (r.classList.contains('sw')) { r.classList.remove('sw'); rc.style.transform = ''; return; } haptic(); msTodaySheet(r.dataset.d); });
-  rc.addEventListener('pointerdown', e => { P = { x: e.clientX, y: e.clientY, open: r.classList.contains('sw'), go: false }; r.classList.add('hl'); mark(true); });
-  rc.addEventListener('pointermove', e => { if (!P) return; const dx = e.clientX - P.x; if (!P.go && Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(e.clientY - P.y)) { P.go = true; rc.setPointerCapture(e.pointerId); rc.style.transition = 'none'; }
-    if (P.go) { const ow = -(del.offsetWidth + 2), x = Math.min(0, (P.open ? ow : 0) + dx); rc.style.transform = `translateX(${x}px)`; r.classList.toggle('sw', x < -8); } });
-  const end = () => { r.classList.remove('hl'); mark(false); if (!P) return; const go = P.go; P = null; if (!go) return; r._moved = true; rc.style.transition = ''; const x = parseFloat((rc.style.transform.match(/-?[\d.]+/) || [0])[0]);
-    if (x < -r.offsetWidth * .6) return msDel2(r, met); if (x < -24) { r.classList.add('sw'); rc.style.transform = `translateX(${-(del.offsetWidth + 2)}px)`; haptic(); } else { r.classList.remove('sw'); rc.style.transform = ''; } };
-  rc.addEventListener('pointerup', end); rc.addEventListener('pointercancel', end); rc.addEventListener('pointerleave', () => { if (!P) { r.classList.remove('hl'); } });
-  del.addEventListener('click', () => msDel2(r, met));
-}
-function msDel2(r, met) {           // weight tab: drops the weigh-in; a body tab: drops that day's body measurements, the weight stays
-  haptic(); const i = S.log.findIndex(e => e.d === r.dataset.d); if (i < 0) return;
-  const before = JSON.parse(JSON.stringify(S.log[i])), e = S.log[i];
-  if (met.k === 'w') { delete e.w; } else { delete e.sf; delete e.sf7; delete e.circ; }
-  if (e.w == null && !e.sf && !e.circ && !e.sf7) S.log.splice(i, 1);
-  save(); renderHeader(); msRender();
-  toast(`${msFmtD(dnum(before.d))} deleted`, { label: 'Undo', fn: () => { const j = S.log.findIndex(x => x.d === before.d); if (j >= 0) S.log[j] = before; else S.log.push(before); save(); renderHeader(); msRender(); } });
 }
 
 /* ---- Today / entry sheet: weight on a ruler (0.1 kg a tick), tap the number to type; body on the body day ---- */
 const MS_SITES7 = { m: [['ch', 'Chest'], ['ab', 'Abdomen'], ['th', 'Thigh'], ['tr', 'Triceps'], ['ss', 'Subscap.'], ['si', 'Suprail.'], ['ma', 'Midaxillary']],
   f: [['tr', 'Triceps'], ['si', 'Suprail.'], ['th', 'Thigh'], ['ch', 'Chest'], ['ab', 'Abdomen'], ['ss', 'Subscap.'], ['ma', 'Midaxillary']] };
 const MS_3 = { m: { a: 'ch', b: 'ab', c: 'th' }, f: { a: 'tr', b: 'si', c: 'th' } };
-function msTodaySheet(d0, isNew) {
-  const m = msS(), td = msToday(), sex = (S.body && S.body.sex) || 'm';
-  let d = d0 || todayISO();
-  const ex = () => S.log.find(e => e.d === d);
-  const prevW = dd => { const p = msWLog().filter(e => e.d < dd); return p.length ? p[p.length - 1] : null; };
-  const body = !!d0 || msDayKind(dnum(d)) === 2 || !!(ex() && (ex().sf || ex().circ));
-  let w = (ex() && ex().w != null ? ex().w : (prevW(d) || {}).w) ?? 70, sites = m.sites;
-  const title = isNew ? 'New entry' : d === todayISO() ? `Today · ${msFmtD(dnum(d))}` : fmtDate(d);
-  const e0 = ex() || {}, sf7 = e0.sf7 || {}, sf = e0.sf || {}, circ = e0.circ || {};
-  const last = [...S.log].filter(e => e.d < d && (e.sf || e.circ)).sort((a, b) => a.d < b.d ? 1 : -1)[0] || {};
-  const v7 = k => { if (sf7[k] != null) return sf7[k]; const m3 = MS_3[sex]; const a = Object.keys(m3).find(x => m3[x] === k); return a && sf[a] != null ? sf[a] : ''; };
-  const ph7 = k => { const s7 = last.sf7 || {}; if (s7[k] != null) return s7[k]; const m3 = MS_3[sex]; const a = Object.keys(m3).find(x => m3[x] === k); return a && last.sf && last.sf[a] != null ? last.sf[a] : '0'; };
-  const cph = k => last.circ && last.circ[k] != null ? last.circ[k] : '0';
-  const bodyHTML = () => `<div class="ps-cap"><span>Skinfolds · mm</span><span class="ms-st" id="msSt"><button type="button" data-v="3"${sites === 3 ? ' class="on"' : ''}>3 sites</button><button type="button" data-v="7"${sites === 7 ? ' class="on"' : ''}>7 sites</button></span></div>
-    <div class="ps-three">${MS_SITES7[sex].slice(0, sites).map(([k, l]) => fnum('msF' + k, l, v7(k), 'mm', ph7(k))).join('')}</div>
-    <div class="ps-cap"><span>Circumferences · cm</span><span style="text-transform:none;letter-spacing:0">optional</span></div>
-    <div class="ps-three">${[['waist', 'Waist'], ['neck', 'Neck'], ['hips', 'Hips'], ['chest', 'Chest'], ['shoulders', 'Shoulders'], ['arm', 'Arm'], ['forearm', 'Forearm'], ['thigh', 'Thigh'], ['calf', 'Calf']].map(([k, l]) => fnum('msC' + k, l, circ[k] ?? '', 'cm', cph(k))).join('')}</div>`;
-  sheet(`<div class="ps-bar"><button type="button" class="ps-c" id="msX" aria-label="Close">${PSI.x}</button><span class="ps-kick ps-ttl">${esc(title)}</span><button type="button" class="ps-c ps-ok" id="msOk" aria-label="Save" style="margin-left:auto">${PSI.ok}</button></div>
-    ${isNew ? `<label class="ms-date"><span>Date</span><b id="msDv">${esc(fmtDate(d))}</b><input type="date" id="msD" value="${d}" max="${todayISO()}"></label>` : ''}
-    <div class="ms-r" id="msR"><div class="gr-t"></div><div class="ms-rv" id="msRv"><span class="l">Weight</span><b id="msWv"></b><input id="msWi" inputmode="decimal" autocomplete="off" aria-label="Weight, kg"><span class="s" id="msWs"></span></div></div>
-    <div id="msBody">${body ? bodyHTML() : ''}</div>`, s => {
-    const q = id => s.querySelector('#' + id), T = q('msR').querySelector('.gr-t');
-    let typing = null;
-    const show = () => { const str = typing != null ? typing : msKg(w), [a, b] = str.split('.');
-      q('msWv').innerHTML = `${a || ''}${b != null ? `<i>.${b}</i>` : ''}<u>kg</u><span class="cr"></span>`; };
-    const draw = () => { let h = ''; const c = Math.round(w * 10);
-      for (let k = -8; k <= 8; k++) { const y = 124 + k * 16, tn = c - k, whole = tn % 10 === 0, op = Math.max(.12, 1 - Math.abs(k) / 9);
-        if (k === 0) { h += `<span style="top:${y}px;width:66px;background:#111115"></span>`; continue; }
-        h += `<span style="top:${y}px;width:${whole ? 42 : 26}px;opacity:${op.toFixed(2)};background:rgba(17,17,21,${whole ? .2 : .1})"></span>`;
-        if (whole) h += `<em style="top:${y}px;opacity:${op.toFixed(2)}">${tn / 10}</em>`; }
-      T.innerHTML = h; show();
-      const p = prevW(d), tr = msTrend(), av = tr.length ? tr[tr.length - 1].v : null;
-      q('msWs').innerHTML = p ? `${esc(new Date(dnum(p.d)).toLocaleDateString('en-GB', { weekday: 'long' }))} <b>${msKg(p.w)}</b>${av != null && d === todayISO() ? ` · average <b>${msKg(av)}</b>` : ''}` : ''; };
-    draw();
-    let D = null;
-    q('msR').addEventListener('pointerdown', e => { if (e.target.closest('#msRv')) return; D = { y: e.clientY, v: w, t: Math.round(w * 10) }; q('msR').setPointerCapture(e.pointerId); });
-    q('msR').addEventListener('pointermove', e => { if (!D) return; w = Math.min(300, Math.max(20, Math.round(D.v * 10 + (e.clientY - D.y) / 16) / 10)); if (Math.round(w * 10) !== D.t) { D.t = Math.round(w * 10); haptic(); } draw(); });
-    const up = () => { D = null; }; q('msR').addEventListener('pointerup', up); q('msR').addEventListener('pointercancel', up);
-    const wi = q('msWi');
-    wi.addEventListener('focus', () => { typing = ''; q('msRv').classList.add('typing'); show(); });
-    wi.addEventListener('input', () => { typing = wi.value.replace(',', '.').replace(/[^0-9.]/g, '').replace(/(\..*)\./g, '$1').slice(0, 6); const v = numIn(typing); if (v > 20 && v < 300) w = v; show(); });
-    wi.addEventListener('blur', () => { const v = numIn(typing); if (v > 20 && v < 300) w = Math.round(v * 100) / 100; typing = null; wi.value = ''; q('msRv').classList.remove('typing'); draw(); });
-    const bindSites = () => { const st = q('msSt'); if (!st) return; st.addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b) return; haptic(); sites = +b.dataset.v; m.sites = sites; q('msBody').innerHTML = bodyHTML(); kpBind(s); bindSites(); }); };
-    bindSites();
-    if (isNew) q('msD').addEventListener('change', () => { d = q('msD').value || todayISO(); q('msDv').textContent = fmtDate(d); const x = ex(); if (x && x.w != null) w = x.w; draw(); });
-    q('msX').addEventListener('click', () => { haptic(); closeSheet(); });
-    q('msOk').addEventListener('click', () => {
-      haptic(); if (document.activeElement) document.activeElement.blur();
-      let e = ex(); if (!e) { e = { id: uid(), d }; S.log.push(e); }
-      e.w = Math.round(w * 100) / 100;
-      if (q('msBody').innerHTML) {
-        const s7 = {}; MS_SITES7[sex].slice(0, sites).forEach(([k]) => { const v = val(s, 'msF' + k); if (v > 0) s7[k] = v; });
-        const m3 = MS_3[sex], s3 = {}; ['a', 'b', 'c'].forEach(a => { if (s7[m3[a]] > 0) s3[a] = s7[m3[a]]; });
-        if (Object.keys(s3).length) e.sf = s3; else delete e.sf;
-        if (sites === 7 && Object.keys(s7).length) e.sf7 = s7; else delete e.sf7;
-        const c = {}; ['waist', 'neck', 'hips', 'chest', 'shoulders', 'arm', 'forearm', 'thigh', 'calf'].forEach(k => { const v = val(s, 'msC' + k); if (v > 0) c[k] = v; });
-        if (Object.keys(c).length) e.circ = c; else delete e.circ;
-      }
-      save(); closeSheet(); renderHeader(); msRender(); msRefreshPage();
-      toast(d === todayISO() ? `Saved · ${msKg(e.w)} kg` : `Saved for ${fmtDate(d)}`);
-    });
-  }, 'ps');
-}
 /* 7 sites: Jackson–Pollock 7 */
 const _bfOf0 = bfOf;
 function msBf(e) {
@@ -6695,132 +6542,16 @@ METRICS.bf.get = msBf;
 MS_M.fat[2] = msBf;
 
 /* ---- schedule ---- */
-function msSchedule() {
-  const m = msS(); let days = [...m.days], bd = m.body, when = m.when;
-  const ORD = [1, 2, 3, 4, 5, 6, 0], L = { 0: 'S', 1: 'M', 2: 'T', 3: 'W', 4: 'T', 5: 'F', 6: 'S' };
-  const dayBtns = (sel, multi) => ORD.map(i => `<button type="button" data-v="${i}"${(multi ? sel.includes(i) : sel === i) ? ' class="on"' : ''}>${L[i]}</button>`).join('');
-  sheet(`<div class="ps-bar"><button type="button" class="ps-c" id="scX" aria-label="Close">${PSI.x}</button><span class="ps-kick ps-ttl">Schedule</span><button type="button" class="ps-c ps-ok" id="scOk" aria-label="Save" style="margin-left:auto">${PSI.ok}</button></div>
-    <div class="ps-cap" style="margin-top:14px"><span>Weigh-ins</span><span id="scN" style="text-transform:none;letter-spacing:0"></span></div>
-    <div class="ms-days" id="scD">${dayBtns(days, true)}</div>
-    <div class="ms-tip"><b>Best: 5 days, one at the weekend</b>Weight swings by up to a kilo a day. Five weigh-ins a week show the real trend; fewer than four and it lags.</div>
-    <div class="ps-cap"><span>When</span></div>
-    <div class="ms-opt" id="scW">${[['m', 'Morning', 'after waking, before food'], ['e', 'Evening', 'before bed']].map(([k, a, b]) => `<button type="button" data-v="${k}"${k === when ? ' class="on"' : ''}><span class="a">${a}<span>${b}</span></span><span class="b"><i>${k === when ? MS_CHK : ''}</i></span></button>`).join('')}</div>
-    <div class="ps-cap"><span>Body measurements</span><span style="text-transform:none;letter-spacing:0">once a week</span></div>
-    <div class="ms-days" id="scB">${dayBtns(bd, false)}</div>`, s => {
-    const q = id => s.querySelector('#' + id), cnt = () => q('scN').textContent = `${days.length} a week`; cnt();
-    q('scD').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; haptic(); const v = +b.dataset.v; days = days.includes(v) ? days.filter(x => x !== v) : [...days, v]; b.classList.toggle('on'); cnt(); });
-    q('scB').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; haptic(); bd = +b.dataset.v; q('scB').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); });
-    q('scW').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; haptic(); when = b.dataset.v; q('scW').querySelectorAll('button').forEach(x => { const on = x === b; x.classList.toggle('on', on); x.querySelector('i').innerHTML = on ? MS_CHK : ''; }); });
-    q('scX').addEventListener('click', () => { haptic(); closeSheet(); });
-    q('scOk').addEventListener('click', () => { haptic(); m.days = days.includes(bd) ? days : [...days, bd]; m.body = bd; m.when = when; save(); closeSheet(); msRender(); });
-  }, 'ps');
-}
 
 /* ---- which charts sit on Measure ---- */
-function msCharts() {
-  const m = msS(); let on = [...m.tiles]; const last = logSorted().filter(e => e.sf || e.circ).pop() || {};
-  sheet(`<div class="ps-bar"><button type="button" class="ps-c" id="chX" aria-label="Close">${PSI.x}</button><span class="ps-kick ps-ttl">Charts on Measure</span><button type="button" class="ps-c ps-ok" id="chOk" aria-label="Save" style="margin-left:auto">${PSI.ok}</button></div>
-    <div class="ps-cap" style="margin-top:14px"><span>Body</span><span style="text-transform:none;letter-spacing:0">up to 6</span></div>
-    <div class="ms-opt" id="chL">${Object.entries(MS_M).map(([k, [l, u, f]]) => { const has = msSeries(k, 'a').length, v = has ? f(msSeries(k, 'a').pop().e) : null;
-      return `<button type="button" data-v="${k}" class="${on.includes(k) ? 'on' : ''}${has ? '' : ' dim'}"><span class="a">${l}</span><span class="b">${v != null ? `${msFmtV(k, v)} ${u}` : '<span style="font-family:-apple-system,system-ui,sans-serif">no data yet</span>'}<i>${on.includes(k) ? MS_CHK : ''}</i></span></button>`; }).join('')}</div>`, s => {
-    const q = id => s.querySelector('#' + id);
-    q('chL').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const k = b.dataset.v;
-      if (on.includes(k)) on = on.filter(x => x !== k); else { if (on.length >= 6) { nudge(b); return; } on.push(k); }
-      haptic(); const o = on.includes(k); b.classList.toggle('on', o); b.querySelector('i').innerHTML = o ? MS_CHK : ''; });
-    q('chX').addEventListener('click', () => { haptic(); closeSheet(); });
-    q('chOk').addEventListener('click', () => { haptic(); m.tiles = Object.keys(MS_M).filter(k => on.includes(k)); save(); closeSheet(); msRender(); });
-  }, 'ps');
-}
 
 /* ---- pages ---- */
 let msPg = null;
-function msOpenPage(render) {
-  msClosePage(true);
-  const p = document.createElement('div'); p.className = 'ms-pg'; p.innerHTML = '<div class="in"></div>';
-  document.body.appendChild(p); document.body.classList.add('ms-page');
-  msPg = { p, render }; render(p.querySelector('.in'));
-  requestAnimationFrame(() => requestAnimationFrame(() => p.classList.add('show')));
-}
-function msClosePage(fast) { if (!msPg) return; const { p } = msPg; msPg = null; document.body.classList.remove('ms-page'); if (fast) return p.remove(); p.classList.remove('show'); setTimeout(() => p.remove(), 450); }
-function msRefreshPage() { if (msPg) msPg.render(msPg.p.querySelector('.in')); }
 const MS_TRASH = (() => { try { return ACTS.match(/<button class="sa del"[^>]*>(.*?)<\/button>/)[1]; } catch (e) { return PSI.bin; } })();
-function msHRow(e, cap, unit, name, mac, swipe) {
-  return `<div class="ms-hr" data-d="${e.d}">${swipe ? `<button type="button" class="del" aria-label="Delete">${MS_TRASH}</button>` : ''}<div class="rc"><button type="button" class="cap">${cap}<small>${unit}</small></button><div class="nm">${esc(name)}<span class="mc">${mac}</span></div></div></div>`;
-}
 let msHTab = 'w';
-function msHistory() {
-  msOpenPage(el => {
-    const head = `<div class="ms-pgh"><button type="button" class="ms-rb" id="hB" aria-label="Back">${MS_BACK}</button><span class="t">History</span><button type="button" class="ms-rb" id="hAdd" aria-label="Add a past entry">${MS_PLUS('#111115', 2, 18)}</button></div>
-      <div class="ms-seg2" id="hT"><button type="button" data-v="w"${msHTab === 'w' ? ' class="on"' : ''}>Weight</button><button type="button" data-v="b"${msHTab === 'b' ? ' class="on"' : ''}>Body</button></div>`;
-    let body = '';
-    if (msHTab === 'w') {
-      const L = msWLog(), rows = [...L].reverse(); let wk = null, buf = [];
-      const flush = () => { if (!buf.length) return; const avg = buf.reduce((a, e) => a + e.w, 0) / buf.length, tw = wkStart(dnum(todayISO()));
-        const lab = wk === tw ? 'This week' : wk === tw - 7 * DAY ? 'Last week' : weekLabel(wk);
-        body += `<div class="ms-wk"><span>${lab}</span><span>average <b>${msKg(avg)}</b> kg</span></div>` + buf.map(e => { const i = L.indexOf(e), p = i ? L[i - 1] : null, dl = p ? e.w - p.w : null;
-          const mac = (dl != null ? `<em><b>${Math.abs(dl) < .05 ? '±0' : (dl > 0 ? '+' : '−') + Math.round(Math.abs(dl) * 1000 / 10) * 10}</b> g</em>` : '') + (e.sf || e.circ ? '<em>+ body</em>' : '');
-          return msHRow(e, msKg(e.w), 'kg', fmtDate(e.d), mac, true); }).join(''); buf = []; };
-      rows.forEach(e => { const k = wkStart(dnum(e.d)); if (k !== wk) { flush(); wk = k; } buf.push(e); }); flush();
-      if (!rows.length) body = '<div class="ms-wk"><span>No weigh-ins yet</span></div>';
-      body += '<button type="button" class="ms-imb" id="hImp">Import from a table</button>';
-    } else {
-      const rows = logSorted().filter(e => e.sf || e.circ).reverse();
-      body = '<div style="height:16px"></div>' + rows.map(e => { const b = bfOf(e), fs = sfSum(e), c = e.circ || {};
-        const mac = [fs != null ? `<em><b>${Math.round(fs)}</b> mm folds</em>` : '', c.waist ? `<em><b>${msKg(c.waist)}</b> waist</em>` : '', c.arm ? `<em><b>${msKg(c.arm)}</b> arm</em>` : ''].join('');
-        return msHRow(e, b != null ? msKg(b) : fs != null ? Math.round(fs) : msKg(c.waist || 0), b != null ? '%' : fs != null ? 'mm' : 'cm', fmtDate(e.d), mac, false); }).join('') || '<div class="ms-wk"><span>No body measurements yet</span></div>';
-    }
-    el.innerHTML = head + body;
-    el.querySelector('#hB').addEventListener('click', () => { haptic(); msClosePage(); });
-    el.querySelector('#hAdd').addEventListener('click', () => { haptic(); msTodaySheet(iso(dnum(todayISO()) - DAY), true); });
-    el.querySelector('#hT').addEventListener('click', e => { const b = e.target.closest('button'); if (!b || b.dataset.v === msHTab) return; haptic(); msHTab = b.dataset.v; msRefreshPage(); });
-    const im = el.querySelector('#hImp'); if (im) im.addEventListener('click', () => { haptic(); msImport(); });
-    el.querySelectorAll('.ms-hr').forEach(r => msBindRow(r));
-  });
-}
-function msBindRow(r) {
-  const rc = r.querySelector('.rc'), del = r.querySelector('.del'); let P = null;
-  rc.addEventListener('click', e => { if (r._moved) { r._moved = false; return; } if (r.classList.contains('sw')) { r.classList.remove('sw'); rc.style.transform = ''; return; } haptic(); msTodaySheet(r.dataset.d); });
-  if (!del) return;
-  rc.addEventListener('pointerdown', e => { P = { x: e.clientX, y: e.clientY, open: r.classList.contains('sw'), go: false }; });
-  rc.addEventListener('pointermove', e => { if (!P) return; const dx = e.clientX - P.x; if (!P.go && Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(e.clientY - P.y)) { P.go = true; rc.setPointerCapture(e.pointerId); rc.style.transition = 'none'; }
-    if (P.go) { const ow = -(del.offsetWidth + 2), x = Math.min(0, (P.open ? ow : 0) + dx); rc.style.transform = `translateX(${x}px)`; r.classList.toggle('sw', x < -8); } });
-  const end = e => { if (!P) return; const go = P.go; P = null; if (!go) return; r._moved = true; rc.style.transition = ''; const x = parseFloat((rc.style.transform.match(/-?[\d.]+/) || [0])[0]);
-    if (x < -r.offsetWidth * .6) return msDel(r); if (x < -24) { r.classList.add('sw'); rc.style.transform = `translateX(${-(del.offsetWidth + 2)}px)`; haptic(); } else { r.classList.remove('sw'); rc.style.transform = ''; } };
-  rc.addEventListener('pointerup', end); rc.addEventListener('pointercancel', end);
-  del.addEventListener('click', () => msDel(r));
-}
-function msDel(r) {
-  haptic(); const i = S.log.findIndex(e => e.d === r.dataset.d); if (i < 0) return;
-  const [en] = S.log.splice(i, 1); save(); renderHeader(); msRender(); msRefreshPage();
-  toast(`${fmtDate(en.d)} deleted`, { label: 'Undo', fn: () => { S.log.push(en); save(); renderHeader(); msRender(); msRefreshPage(); } });
-}
-function msMetric(k) {
-  msOpenPage(el => {
-    const m = msS(), [lab, u] = MS_M[k], s = msSeries(k), all = msSeries(k, 'a');
-    let ch = '', sub = '';
-    if (s.length) {
-      const v = s[s.length - 1].v, d = v - s[0].v;
-      sub = `<b>${d >= 0 ? '+' : '−'}${msFmtV(k, Math.abs(d))}</b> ${u} since ${shortDate(s[0].t)}`;
-      if (s.length > 1) { let lo = Math.min(...s.map(p => p.v)), hi = Math.max(...s.map(p => p.v)); if (hi - lo < 1e-6) hi = lo + 1;
-        const W = 360, H = 150, X = t => 8 + (t - s[0].t) / (s[s.length - 1].t - s[0].t || 1) * (W - 16), Y = v => 8 + (hi - v) / (hi - lo) * (H - 16);
-        ch = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><polyline points="${s.map(p => `${X(p.t).toFixed(1)},${Y(p.v).toFixed(1)}`).join(' ')}" fill="none" stroke="#111115" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>${s.map(p => `<circle cx="${X(p.t).toFixed(1)}" cy="${Y(p.v).toFixed(1)}" r="3" fill="#111115"/>`).join('')}</svg>`; }
-    }
-    const lastE = s.length ? s[s.length - 1] : null;
-    el.innerHTML = `<div class="ms-pgh"><button type="button" class="ms-rb" id="mB" aria-label="Back">${MS_BACK}</button><span class="t">${lab}</span><span style="width:44px"></span></div>
-      <div class="ms-kick" style="margin-top:20px"><span>${lastE ? 'LAST · ' + msFmtD(lastE.t).toUpperCase() : 'NO DATA YET'}</span><span class="ms-per" id="mP">${Object.entries(MS_PER).map(([q, [l]]) => `<button type="button" data-v="${q}"${q === m.per ? ' class="on"' : ''}>${l}</button>`).join('')}</span></div>
-      ${lastE ? (k === 'folds' ? `<span class="ms-mbig">${Math.round(lastE.v)}<u>mm</u></span>` : msBig(lastE.v, u, 'ms-mbig')) : ''}
-      <div class="ms-msub">${sub}</div><div class="ms-mch">${ch}</div>${s.length > 1 ? `<div class="ms-ax2"><span>${shortDate(s[0].t)}</span><span>today</span></div>` : ''}
-      <div class="ms-wk"><span>Entries</span><span></span></div>
-      ${[...all].reverse().map((p, i, a) => { const pv = a[i + 1]; const dl = pv ? p.v - pv.v : null;
-        return msHRow(p.e, msFmtV(k, p.v), u, fmtDate(p.e.d), dl != null ? `<em><b>${dl >= 0 ? '+' : '−'}${msFmtV(k, Math.abs(dl))}</b> ${u}</em>` : '', false); }).join('')}`;
-    el.querySelector('#mB').addEventListener('click', () => { haptic(); msClosePage(); });
-    el.querySelector('#mP').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; haptic(); m.per = b.dataset.v; save(); msRender(); msRefreshPage(); });
-    el.querySelectorAll('.ms-hr').forEach(r => msBindRow(r));
-  });
-}
 /* the toast hides the banner while it is up */
 (() => { const t = $('#toast'); if (!t) return; new MutationObserver(() => document.body.classList.toggle('toast-on', t.classList.contains('show'))).observe(t, { attributes: true, attributeFilter: ['class'] }); })();
-addEventListener('resize', () => { if (S.ui.tab === 'measure' && $('#msChart')) msDrawChart(); });
+addEventListener('resize', () => { if (S.ui.tab === 'measure') { msRender(); M6.pages.forEach(p => p.draw()); } });
 
 /* ---- import: a weekly table pasted from a spreadsheet (one row per week, Mon–Fri weigh-ins, weekly skinfolds and waist) ---- */
 function msParse(txt) {
@@ -6855,24 +6586,331 @@ function msParse(txt) {
   const sw = W[s].w.filter(v => v != null), start = { phase: last, d: day(s, 0), w: sw.length ? Math.round(sw.reduce((a, b) => a + b, 0) / sw.length * 10) / 10 : null };
   return { log, wk, start, weeks: W.length, from: day(0, 0), to: log.length ? log[log.length - 1].d : day(W.length - 1, 0) };
 }
+/* ================= Measure (26 Dec, canvas «Measure · финал», rows 16–19) =================
+   One question per screen: the weight, how it goes against the plan, what to do. Everything else is one level down:
+   Body (every other measurement), History, Schedule. Entering anything is the same ruler: full screen on a weigh-in morning, a glass panel otherwise. */
+const M6 = { pages: [], scrub: null };
+const m6Num = (v, u, dp = 1) => { const [a, b] = v.toFixed(dp).split('.'); return `<b>${a}${b != null ? `<i>.${b}</i>` : ''}</b><u>${u}</u>`; };
+const m6Sg = (v, dp = 1) => { const x = +v.toFixed(dp); return (x > 0 ? '+' : x < 0 ? '−' : '') + Math.abs(x).toFixed(dp); };
+const m6D = t => { const d = new Date(t); return `${d.getDate()} ${MS_MON[d.getMonth()]}`; };
+const m6WD = t => `${new Date(t).toLocaleDateString('en-GB', { weekday: 'short' })} ${m6D(t)}`;
+const M6CH = '<svg width="7" height="12" viewBox="0 0 7 12" fill="none" aria-hidden="true"><path d="M1 1l5 5-5 5" stroke="rgba(60,60,67,.45)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const M6DN = '<svg width="9" height="6" viewBox="0 0 9 6" fill="none" aria-hidden="true"><path d="M1 1l3.5 3.5L8 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const M6PL = '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="8.75" stroke="currentColor" stroke-width="1.5"/><path d="M10 7v6M13 10H7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>';
+const M6BIN = '<svg width="24" height="18" viewBox="0 0 24 18" fill="none" aria-hidden="true"><path d="M8 1.500h13a1.500 1.500 0 011.500 1.500v12a1.500 1.500 0 01-1.500 1.500H8L1.500 9 8 1.500zM12 6l6 6M18 6l-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const M6PER = { m: ['1 month', 30, 'this month'], q: ['3 months', 91, 'in 3 months'], h: ['6 months', 182, 'in 6 months'], a: ['All time', 0, 'yet'] };
+const m6Lnk = (id, l, r = '') => `<button type="button" class="m6-l" id="${id}"><span>${l}</span><em>${r}</em>${M6CH}</button>`;
+/* what is measured with a tape or a caliper; until it is chosen — whatever was measured before, else the waist */
+function m6Circ() { const m = msS(); if (Array.isArray(m.circ)) return m.circ; const had = MS_CIRC.map(x => x[0]).filter(k => S.log.some(e => e.circ && e.circ[k] > 0)); return had.length ? had : ['waist']; }
+function m6Sites() { const m = msS(), sex = S.body && S.body.sex === 'f' ? 'f' : 'm'; if (m.folds === false) return []; if (m.folds == null && !S.log.some(e => e.sf || e.sf7)) return []; return MS_SITES7[sex].slice(0, m.sites).map(x => x[0]); }
+function m6Defs() {                          // every thing that can be entered
+  const o = { w: { k: 'w', lab: 'Weight', u: 'kg', dp: 1, lo: 20, hi: 300, def: 70, get: e => e.w } };
+  MS_CIRC.forEach(([k, lab]) => o[k] = { k, lab, u: 'cm', dp: 1, lo: 5, hi: 250, def: { waist: 80, neck: 38, chest: 100, shoulders: 115, arm: 34, forearm: 28, hips: 96, thigh: 56, calf: 37 }[k] || 50, get: e => e.circ && e.circ[k] });
+  Object.keys(MS_FOLD).forEach(k => o['f_' + k] = { k: 'f_' + k, lab: MS_FOLD[k], u: 'mm', dp: 0, lo: 1, hi: 90, def: 12, get: e => msFold(e, k) });
+  return o;
+}
+const m6BodyKeys = () => [...m6Circ(), ...m6Sites().map(k => 'f_' + k)];
+function m6Put(e, k, v) {
+  if (k === 'w') { if (v == null) delete e.w; else e.w = Math.round(v * 100) / 100; return; }
+  if (k.startsWith('f_')) { const c = k.slice(2), m3 = MS_3[S.body && S.body.sex === 'f' ? 'f' : 'm'], a = Object.keys(m3).find(x => m3[x] === c);
+    if (v == null) { if (e.sf && a) delete e.sf[a]; if (e.sf7) delete e.sf7[c]; } else { if (a) (e.sf = e.sf || {})[a] = v; (e.sf7 = e.sf7 || {})[c] = v; }
+    if (e.sf && !Object.keys(e.sf).length) delete e.sf; if (e.sf7 && !Object.keys(e.sf7).length) delete e.sf7; return; }
+  if (v == null) { if (e.circ) delete e.circ[k]; } else (e.circ = e.circ || {})[k] = v;
+  if (e.circ && !Object.keys(e.circ).length) delete e.circ;
+}
+function m6Set(d, k, v) { let i = S.log.findIndex(e => e.d === d); if (i < 0) { if (v == null) return; S.log.push({ id: uid(), d }); i = S.log.length - 1; }
+  const e = S.log[i]; m6Put(e, k, v); if (e.w == null && !e.sf && !e.sf7 && !e.circ) S.log.splice(i, 1); }
+const m6Snap = () => JSON.stringify(S.log);
+const m6Back = j => { S.log = JSON.parse(j); save(); m6All(); };
+function m6All() { renderHeader(); msRender(); M6.pages.forEach(p => p.draw()); }
+function m6Pts(met) { return logSorted().map(e => ({ t: dnum(e.d), v: met.get(e), d: e.d })).filter(p => p.v != null && isFinite(p.v) && p.v > 0); }
+const m6Need = () => { const t = msToday(); return t.k && !t.w ? 'w' : t.k === 2 && !t.b && m6BodyKeys().length ? 'b' : ''; };
+
+/* ---- the chart: the line goes from edge to edge, «plan» and «you» stand at its end; no scale, no legend ---- */
+function m6Chart(el, o) {                    // o = { met, per, goal, mark }
+  const W = el.clientWidth || 376, H = 260, T0 = 56, B0 = 232, now = dnum(todayISO()), isW = o.met.k === 'w', span = M6PER[o.per][1];
+  const all = m6Pts(o.met); let pts = all.filter(p => !span || p.t >= now - span * DAY);
+  if (pts.length < (isW ? 1 : 2)) { el.innerHTML = all.length && all.length > pts.length ? `<p class="m6-no">${isW ? 'No weigh-ins' : 'Nothing'} ${M6PER[o.per][2]}</p>` : ''; return null; }
+  const t0 = Math.min(pts[0].t, now - (isW ? 13 : 7) * DAY), g = goal(), ck = isW ? msCheck2() : null, sg = S.ui.msSm ?? 4;
+  const line = !isW ? pts : sg > 0 ? msSmooth(all, pts[0].t, pts[pts.length - 1].t, sg) : pts;
+  const pf = isW && ck.kind !== 'learn' && ck.kind !== 'empty' ? msPlanFn(g) : null, sd = g.sd ? dnum(g.sd) : 0, LW = msLaneW();
+  const young = pf && now - sd < 10 * DAY, x1 = W - (young ? 98 : 86), t1 = young ? now + (now - t0) * .28 : now;   // a plan that has just started is drawn ahead
+  const X = t => -4 + (x1 + 4) * (t - t0) / (t1 - t0 || 1), lane = [];
+  if (pf) for (let t = Math.max(t0, sd); t <= t1 + 1; t += DAY) { const v = pf(t); if (v != null) lane.push([t, v]); }
+  const vs = line.map(p => p.v).concat(lane.length ? [lane[0][1] + LW, lane[0][1] - LW, lane[lane.length - 1][1] + LW, lane[lane.length - 1][1] - LW] : [], o.goal ? [o.goal] : [], o.mark ? [o.mark.v] : []);
+  let lo = Math.min(...vs), hi = Math.max(...vs); const mn = isW ? 1.6 : o.met.dp ? .8 : 4; if (hi - lo < mn) { const c = (hi + lo) / 2; lo = c - mn / 2; hi = c + mn / 2; }
+  const Y = v => B0 - (v - lo) / (hi - lo) * (B0 - T0), side = p => { if (!pf || p.t < sd) return 0; const v = pf(p.t); return v == null ? 0 : p.v < v - LW ? -1 : p.v > v + LW ? 1 : 0; };
+  const col = k => k < 0 ? MS_BLUE : k > 0 ? MS_RED : '#111115', P = line.map(p => [X(p.t), Y(p.v), side(p)]);
+  let s = '';
+  if (lane.length > 1) { const a = lane[0], b = lane[lane.length - 1], mid = lane.map(([t, v]) => [X(t), v]);
+    s += `<g opacity=".13"><polygon points="${mid.map(([x, v]) => `${x.toFixed(1)},${Y(v + LW).toFixed(1)}`).concat(mid.slice().reverse().map(([x, v]) => `${x.toFixed(1)},${Y(v - LW).toFixed(1)}`)).join(' ')}" fill="${MS_BLUE}" stroke="${MS_BLUE}" stroke-width="5" stroke-linejoin="round"/></g>`; }
+  if (o.goal) s += `<line x1="26" x2="${x1}" y1="${Y(o.goal).toFixed(1)}" y2="${Y(o.goal).toFixed(1)}" stroke="${MS_BLUE}" stroke-opacity=".6" stroke-width="1.5"/>`;
+  for (let i = 0; i < P.length - 1;) { let j = i; while (j < P.length - 1 && P[j + 1][2] === P[i][2]) j++; const e = Math.min(P.length - 1, j + 1);
+    s += `<polyline points="${P.slice(i, e + 1).map(p => `${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(' ')}" stroke="${col(P[i][2])}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`; i = e; }
+  const L = P[P.length - 1], lv = line[line.length - 1].v, f = v => v.toFixed(o.met.dp);
+  if (o.mark) { const x = X(o.mark.t).toFixed(1); s += `<line x1="${x}" x2="${x}" y1="${T0 - 14}" y2="${B0 + 6}" stroke="#111115" stroke-opacity=".25"/><circle cx="${x}" cy="${Y(o.mark.v).toFixed(1)}" r="6" fill="#111115" stroke="#f6f6fa" stroke-width="3"/>`; }
+  else s += `<circle cx="${L[0].toFixed(1)}" cy="${L[1].toFixed(1)}" r="6" fill="${col(L[2])}" stroke="#f6f6fa" stroke-width="3"/>`;
+  let h = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" fill="none" aria-hidden="true">${s}</svg>`;
+  const lab = (y, a, b, c = '') => `<span class="m6-lb ${c}" style="left:${x1 + 14}px;top:${(y - 16).toFixed(0)}px">${a}<b>${b}</b></span>`;
+  if (!o.mark) {
+    if (young) { const e = lane[lane.length - 1]; h += `<span class="m6-lb bl" style="left:${x1 + 14}px;top:${(Y(e[1]) - 16).toFixed(0)}px">plan<br>from ${m6D(sd) === m6D(now) ? 'today' : m6D(sd)}</span>`; }
+    else { if (isW) h += lab(L[1], 'you', f(lv)); else h += `<span class="m6-lb" style="left:${x1 + 14}px;top:${(L[1] - 10).toFixed(0)}px"><b>${f(lv)}</b></span>`;
+      const pv = o.goal || (lane.length ? lane[lane.length - 1][1] : null); if (pv != null && Math.abs(Y(pv) - L[1]) > 36) h += lab(Y(pv), o.goal ? 'limit' : 'plan', o.goal ? String(o.goal) : f(pv), 'bl'); } }
+  if (!isW && !o.goal && P.length > 2 && Math.abs(P[0][1] - L[1]) > 30) h += `<span class="m6-lb" style="left:26px;top:${(P[0][1] + (P[0][1] > L[1] ? 8 : -28)).toFixed(0)}px"><b class="q">${f(line[0].v)}</b></span>`;
+  el.innerHTML = h;
+  return { X, t0, t1, pts, now, W, pf, x1, lv, side: L[2] };
+}
+function m6Months(c) {                       // month names under the chart, years when it is long
+  if (!c) return ''; const { X, t0, now, W } = c, days = (now - t0) / DAY, d = new Date(t0), out = []; let last = -99;
+  const put = (t, l) => { const x = X(t); if (x >= 20 && x < W - 116 && x - last > 44) { out.push(`<span style="left:${x.toFixed(0)}px">${l}</span>`); last = x; } };
+  if (days > 400) for (let y = d.getFullYear() + 1; y <= new Date(now).getFullYear(); y++) put(new Date(y, 0, 1).getTime(), y);
+  else for (let k = 1; k < 16; k++) { const t = new Date(d.getFullYear(), d.getMonth() + k, 1).getTime(); if (t > now) break; put(t, MS_MON[new Date(t).getMonth()]); }
+  return out.join('');
+}
+const m6Axis = (c, per) => `<div class="m6-x">${m6Months(c)}<button type="button" data-per aria-label="Period: ${M6PER[per][0]}">${M6PER[per][0]} ${M6DN}</button></div>`;
+function m6PerBind(box, draw) { box.querySelector('[data-per]').addEventListener('click', ev => { haptic(); const m = msS();
+  menu(ev.currentTarget, Object.keys(M6PER).map(k => ({ label: M6PER[k][0], check: m.per === k, do: () => { m.per = k; save(); draw(); } }))); }); }
+/* a finger on the chart: the big number and the line under it show that day */
+function m6Scrub(el, c, on, off) {
+  if (!c || el._sb) { el._sc = c; return; } el._sb = 1; el._sc = c; let P = null, last = null;
+  const at = ev => { const c = el._sc, x = ev.clientX - el.getBoundingClientRect().left; return c.pts.reduce((a, b) => Math.abs(c.X(b.t) - x) < Math.abs(c.X(a.t) - x) ? b : a); };
+  const go = ev => { const p = at(ev); if (p.d !== last) { last = p.d; haptic(); on(p); } };
+  el.addEventListener('pointerdown', ev => { P = { x: ev.clientX, y: ev.clientY, on: false }; });
+  el.addEventListener('pointermove', ev => { if (!P) return; if (!P.on) { const dx = Math.abs(ev.clientX - P.x), dy = Math.abs(ev.clientY - P.y); if (dx < 6 || dy > dx) return; P.on = true; try { el.setPointerCapture(ev.pointerId); } catch (e) {} } go(ev); });
+  const up = () => { if (P && P.on) off(); P = null; last = null; }; el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
+}
+
+/* ---- the weight screen ---- */
+function m6State() {                         // the words and the action for today
+  const m = msS(), g = goal(), ck = msCheck2(), L = msWLog(), now = dnum(todayISO()); if (!L.length) return { kind: 'empty', ck };
+  const last = L[L.length - 1], lt = dnum(last.d), sg = S.ui.msSm ?? 4, sm = sg > 0 ? msSmooth(L.map(e => ({ t: dnum(e.d), v: e.w })), lt, lt, sg) : [], v = sm.length ? sm[0].v : last.w;
+  const st = m.chk && m.chk.d === ck.d ? m.chk : {}, pf = ck.kind === 'learn' ? null : msPlanFn(g), pl = pf ? pf(lt) : null, df = pl == null ? 0 : v - pl, LW = msLaneW(), kc = x => `<span class="mn">${x}</span>`;
+  const idle = (a, b = '') => `<div class="m6-i"><span>${a}</span><em>${b}</em></div>`, nx = m6WD(ck.next), next = idle('Next check', nx);
+  const act = (a, b, btn) => `<div class="m6-a"><div><span>${a}</span><small>${b}</small></div>${btn}</div>`;
+  const out = (line, c, a) => ({ kind: ck.kind, v, line, c, act: a, ck });
+  if (now - lt > 14 * DAY) return out(`Last weighed ${m6D(lt)}`, 'q', idle('Weigh in to get advice'));
+  if (ck.kind === 'learn') return out('Learning your trend', 'q', idle('First advice', `in ${ck.left} ${ck.left === 1 ? 'day' : 'days'}`));
+  const r = g.rate || 0, tw = g.tw, hit = r && tw && (r > 0 ? v >= tw - .05 : v <= tw + .05);
+  if (hit) return out('You’re at your goal', '', act('What’s next?', 'keep it, cut or go further', '<button type="button" class="p w" data-a="goal">New goal</button>'));
+  const more = ck.adj > 0, wrong = ck.kind === 'adj' && r && Math.sign(ck.rate) !== Math.sign(r) && Math.abs(ck.rate) > .03, off = pl != null && Math.abs(df) > LW;
+  let line, c = '';
+  if (ck.kind === 'big') { line = `Big ${ck.last < 0 ? 'drop' : 'jump'} this week, often it’s water`; c = 'q'; }
+  else if (wrong) { line = r > 0 ? 'Losing instead of gaining' : 'Gaining instead of losing'; c = more ? 'bl' : 'rd'; }
+  else if (off) { line = `${msNw(Math.abs(df).toFixed(1) + ' kg')} ${df < 0 ? 'below' : 'above'} the plan`; c = df < 0 ? 'bl' : 'rd'; }
+  else if (ck.kind === 'adj' && st.act !== 'apply') { line = !r ? (ck.rate > 0 ? 'Slowly gaining' : 'Slowly losing') : `${r > 0 ? 'Gaining' : 'Losing'} ${Math.abs(ck.rate) < Math.abs(r) ? 'slower' : 'faster'} than the plan`; c = more ? 'bl' : 'rd'; }
+  else line = r ? 'On the plan' : 'Holding steady';
+  if (st.act === 'apply') return out(line, c, idle(`Now ${kc(r0(g.k))} a day`, `was ${st.was}`));
+  if (ck.kind === 'big') return out(line, c, idle('Food stays the same', `next check ${nx}`));
+  if (ck.fresh && !st.ans) return out(line, c, act(`Did you eat ${kc(r0(g.k))} a day?`, 'last week, roughly', '<button type="button" class="n" data-a="n">No</button><button type="button" class="p" data-a="y">Yes</button>'));
+  if (st.ans === 'n') return out(line, c, idle(`Stick to ${kc(r0(g.k))} this week`, `next check ${nx}`));
+  if (ck.kind === 'adj' && st.act !== 'later') return { ...out(line, c, act(`Eat ${Math.abs(ck.adj)} kcal ${more ? 'more' : 'less'}`, `${kc(`${r0(g.k)} → ${Math.max(1000, r0(g.k) + ck.adj)}`)} a day`, '<button type="button" class="t" data-a="later">Later</button><button type="button" class="p w" data-a="apply">Apply</button>')), adj: ck.adj };
+  return out(line, c, next);
+}
+function msRender() {
+  const sec = $('#secMeasure'); if (!sec) return;
+  let root = $('#msr'); if (!root) { root = document.createElement('div'); root.id = 'msr'; sec.appendChild(root); }
+  const m = msS(), q = m6State(), mets = msMetrics().filter(x => x.k !== 'w'), wk = msWeeks(), n = msWLog().length; if (!M6PER[m.per]) m.per = 'q';
+  // + at the right of the title; on a weigh-in day it is a black «Weigh in» until that is done
+  const top = $('#msHistTop'), need = m6Need(); if (top) { top.className = 'm6-top' + (need ? ' on' : ''); top.innerHTML = need ? (need === 'w' ? 'Weigh in' : 'Measure') : M6PL; top.setAttribute('aria-label', need === 'b' ? 'Measure body' : 'Weigh in'); top.hidden = q.kind === 'empty';
+    if (!top._b) { top._b = 1; top.addEventListener('click', () => { haptic(); const nd = m6Need(); if (nd === 'b') msEnter({ keys: m6BodyKeys() }); else msEnter({ keys: ['w'] }); }); } }
+  m6Dot();
+  const days = `${new Set([...m.days, m.body]).size} days a week`;
+  if (q.kind === 'empty') {
+    root.innerHTML = `<div class="m6"><h2 class="m6-h">Start with your&nbsp;weight</h2><p class="m6-s q">The first advice comes in two weeks</p><button type="button" class="m6-go" id="m6Go">Weigh in</button><div class="m6-ls b">${m6Lnk('m6Imp', 'Import a table')}${m6Lnk('m6Sch', 'Schedule', days)}</div></div>`;
+    $('#m6Go').addEventListener('click', () => { haptic(); msEnter({ keys: ['w'], full: true }); }); $('#m6Imp').addEventListener('click', () => { haptic(); msImport(); }); $('#m6Sch').addEventListener('click', () => { haptic(); msSchedule(); });
+    return;
+  }
+  const lastV = x => { const p = m6Pts(x); return p[p.length - 1].v; }, two = [...mets.filter(x => x.k === 'fat'), ...mets.filter(x => x.k !== 'fat')].slice(0, 2);
+  const bt = two.length ? two.map(x => `${x.k === 'fat' ? 'fat' : x.lab.toLowerCase()} <b>${+lastV(x).toFixed(x.dp)}</b>${x.u === '%' ? '%' : ' ' + x.u}`).join(' · ') : 'not measured';
+  const a = wk[wk.length - 1], b = wk[wk.length - 2], tw = a && a.t === wkStart(dnum(todayISO()));
+  const ht = tw && b ? `<b>${msGs(a.avg - b.avg)}</b> g this week` : `<b>${n}</b> ${n === 1 ? 'weigh-in' : 'weigh-ins'}`;
+  root.innerHTML = `<div class="m6"><div class="m6-n" id="m6N">${m6Num(q.v, 'kg')}</div><p class="m6-s ${q.c}" id="m6S">${q.line}</p><div class="m6-ch" id="m6C"></div><div id="m6X"></div>${q.act}
+    <div class="m6-ls">${m6Lnk('m6Body', 'Body', bt)}${m6Lnk('m6His', 'History', ht)}${m6Lnk('m6Sch', 'Schedule', days)}</div></div>`;
+  const met = m6Defs().w, el = $('#m6C');
+  const draw = mark => m6Chart(el, { met, per: m.per, mark }), c = draw(); $('#m6X').innerHTML = m6Axis(c, m.per); m6PerBind(root, msRender);
+  if (c) m6Scrub(el, c, p => { draw(p); const v = c.pf ? c.pf(p.t) : null; $('#m6N').innerHTML = m6Num(p.v, 'kg'); const s = $('#m6S'); s.className = 'm6-s q'; s.innerHTML = `${m6WD(p.t)}${v != null && p.t >= (goal().sd ? dnum(goal().sd) : 0) ? `, plan <span class="mn">${v.toFixed(1)}</span>` : ''}`; },
+    () => { draw(); $('#m6N').innerHTML = m6Num(q.v, 'kg'); const s = $('#m6S'); s.className = 'm6-s ' + q.c; s.innerHTML = q.line; });
+  $('#m6Body').addEventListener('click', () => { haptic(); m6Page(m6BodyPage); }); $('#m6His').addEventListener('click', () => { haptic(); m6Page(m6Hist); }); $('#m6Sch').addEventListener('click', () => { haptic(); msSchedule(); });
+  root.querySelectorAll('.m6-a [data-a]').forEach(x => x.addEventListener('click', () => { haptic(); const a = x.dataset.a, g = goal(), d = q.ck.d;
+    if (a === 'goal') return goalMenu();
+    if (a === 'y' || a === 'n') { m.chk = { d, ans: a, k: r0(g.k) }; save(); return msRender(); }
+    if (a === 'later') { m.chk = { ...(m.chk && m.chk.d === d ? m.chk : { d }), act: 'later' }; save(); return msRender(); }
+    const was = r0(g.k), w = msWeeks().filter(w => w.t < wkStart(q.ck.t)).pop(); applyKcal(q.adj); if (w) { g.sd = q.ck.d; g.sw = Math.round(q.v * 10) / 10; }
+    m.chk = { ...(m.chk && m.chk.d === d ? m.chk : { d }), act: 'apply', was }; save(); renderHeader(); msRender();
+    toast(`${g.name} is now ${r0(goal().k)} kcal`, { label: 'Balance', fn: () => { switchTab('meal'); setTimeout(() => balanceSheet(), 520); } }); }));
+}
+/* a dot on the tab while a weigh-in is due; the first visit that day opens the ruler */
+function m6Dot() { const t = document.querySelector('.tab[data-tab="Measure"]'); if (t) t.classList.toggle('due', !!m6Need() && S.ui.tab !== 'measure'); }
+function m6Morning() { const m = msS(), d = todayISO(); if (!m6Need() || m.asked === d || openSheet || M6.full || !msWLog().length) return; if (m.when === 'e' && new Date().getHours() < 16) return;
+  m.asked = d; save(); msEnter({ keys: [...(m6Need() === 'w' ? ['w'] : []), ...(msToday().k === 2 ? m6BodyKeys() : [])], full: true, morning: true }); }
+
+/* ---- pages over the tab: Body, a measurement, History, What to measure ---- */
+function m6Page(render, arg) {
+  const p = document.createElement('div'); p.className = 'm6-pg'; p.innerHTML = '<div class="in"></div>'; document.body.append(p); document.body.classList.add('ms-page');
+  const pg = { p, draw: () => { const y = p.scrollTop; render(p.firstChild, pg, arg); p.scrollTop = y; } }; M6.pages.push(pg); pg.draw();
+  requestAnimationFrame(() => requestAnimationFrame(() => p.classList.add('show')));
+  let T = null;   // swipe from the left edge goes back, like iOS
+  p.addEventListener('touchstart', e => { const t = e.touches[0]; T = t.clientX < 28 ? { x: t.clientX, on: false } : null; }, { passive: true });
+  p.addEventListener('touchmove', e => { if (!T) return; const dx = e.touches[0].clientX - T.x; if (dx > 8) T.on = true; if (T.on) { p.style.transition = 'none'; p.style.transform = `translateX(${Math.max(0, dx)}px)`; } }, { passive: true });
+  p.addEventListener('touchend', e => { if (!T) return; const dx = e.changedTouches[0].clientX - T.x, on = T.on; T = null; p.style.transition = ''; p.style.transform = ''; if (on && dx > 90) m6Close(); });
+  return pg;
+}
+function m6Close(fast) { const pg = M6.pages.pop(); if (!pg) return; if (!M6.pages.length) document.body.classList.remove('ms-page'); else M6.pages[M6.pages.length - 1].draw(); pg.p.classList.remove('show'); setTimeout(() => pg.p.remove(), fast ? 0 : 380); }
+const msClosePage = fast => { while (M6.pages.length) m6Close(fast); };
+const m6Bar = (t, plus) => `<div class="m6-bar"><button type="button" class="b" aria-label="Back">${M6CH}</button><h1>${t}</h1>${plus ? `<button type="button" class="a" aria-label="${plus}">${M6PL}</button>` : '<i></i>'}</div>`;
+const m6BarOn = (el, plus) => { el.querySelector('.m6-bar .b').addEventListener('click', () => { haptic(); m6Close(); }); const a = el.querySelector('.m6-bar .a'); if (a) a.addEventListener('click', () => { haptic(); plus(); }); };
+/* swipe a row left → ×; a full swipe deletes; a tap edits */
+function m6Row(r, tap, del) {
+  const rc = r.querySelector('.rc'), x = r.querySelector('.del'); let P = null;
+  rc.addEventListener('click', () => { if (r._mv) { r._mv = 0; return; } if (r.classList.contains('sw')) { r.classList.remove('sw'); rc.style.transform = ''; return; } haptic(); tap(); });
+  rc.addEventListener('pointerdown', e => { P = { x: e.clientX, y: e.clientY, o: r.classList.contains('sw') ? -44 : 0, go: false }; });
+  rc.addEventListener('pointermove', e => { if (!P) return; const dx = e.clientX - P.x; if (!P.go && Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(e.clientY - P.y)) { P.go = true; try { rc.setPointerCapture(e.pointerId); } catch (e) {} rc.style.transition = 'none'; }
+    if (P.go) { P.v = Math.min(0, P.o + dx); rc.style.transform = `translateX(${P.v}px)`; r.classList.toggle('sw', P.v < -10); } });
+  const up = () => { if (!P) return; const { go, v } = P; P = null; if (!go) return; r._mv = 1; setTimeout(() => { r._mv = 0; }, 60); rc.style.transition = ''; if (v < -r.offsetWidth * .55) return del(); const on = v < -22; if (on) haptic(); r.classList.toggle('sw', on); rc.style.transform = on ? 'translateX(-44px)' : ''; };
+  rc.addEventListener('pointerup', up); rc.addEventListener('pointercancel', up); x.addEventListener('click', del);
+}
+const m6RowH = (d, a, b, c = '') => `<div class="m6-r ${c}" data-d="${d}"><button type="button" class="del" aria-label="Delete"><svg width="12" height="12" viewBox="0 0 10 10" aria-hidden="true"><path d="M1.500 1.500l7 7M8.500 1.500l-7 7" stroke="#d02c2a" stroke-width="1.600" stroke-linecap="round"/></svg></button><div class="rc"><span>${a}</span>${b}</div></div>`;
+function m6Del(d, keys) { haptic(); const j = m6Snap(); keys.forEach(k => m6Set(d, k, null)); save(); m6All(); toast(`${m6WD(dnum(d))} deleted`, { label: 'Undo', fn: () => m6Back(j) }); }
+function m6Hist(el, pg) {
+  const L = msWLog(), now = dnum(todayISO()), wks = msWeeks(), tw = wkStart(now); if (pg.open === undefined) pg.open = wks.length ? wks[wks.length - 1].t : null;
+  let h = m6Bar('History');
+  if (!L.length) h += '<p class="m6-e">No weigh-ins yet</p>';
+  h += `<div class="m6-w">${wks.slice().reverse().map(w => { const i = wks.indexOf(w), dl = i ? w.avg - wks[i - 1].avg : null, e = w.t + 6 * DAY, a = new Date(w.t), b = new Date(e), on = pg.open === w.t;
+    const lab = w.t === tw ? 'This week' : `${a.getMonth() === b.getMonth() ? a.getDate() : m6D(w.t)} – ${m6D(e)}${b.getFullYear() !== new Date(now).getFullYear() ? ` ${b.getFullYear()}` : ''}`;
+    const days = on ? L.filter(x => wkStart(dnum(x.d)) === w.t).reverse().map(x => { const t = dnum(x.d); return m6RowH(x.d, t === now ? 'Today' : `${new Date(t).toLocaleDateString('en-GB', { weekday: 'short' })} ${new Date(t).getDate()}`, `<b>${msKg2(x.w)}</b>`, 'dy'); }).join('') : '';
+    return `<button type="button" class="m6-wk" data-w="${w.t}" aria-expanded="${on}"><span>${lab}</span><i class="${dl == null ? '' : msWkCol(dl)}">${dl == null ? '' : `<span class="mn">${msGs(dl)}</span> g`}</i><b>${msKg(w.avg)}<small> kg</small></b></button>${days ? `<div class="m6-dd">${days}</div>` : ''}`; }).join('')}</div><div class="m6-ls">${m6Lnk('m6Imp2', 'Import a table')}</div>`;
+  el.innerHTML = h; m6BarOn(el);
+  el.querySelectorAll('.m6-wk').forEach(b => b.addEventListener('click', () => { haptic(); pg.open = pg.open === +b.dataset.w ? null : +b.dataset.w; pg.draw(); }));
+  el.querySelectorAll('.m6-r').forEach(r => m6Row(r, () => msEnter({ keys: ['w'], d: r.dataset.d, edit: true }), () => m6Del(r.dataset.d, ['w'])));
+  el.querySelector('#m6Imp2').addEventListener('click', () => { haptic(); msImport(); });
+}
+function m6Spark(V) { const W = 76, H = 22, lo = Math.min(...V), k = Math.max(...V) - lo || 1, p = V.map((v, i) => [3 + (W - 6) * i / (V.length - 1), 3 + (H - 6) * (1 - (v - lo) / k)]);
+  return V.length < 2 ? '<svg width="76" height="22"></svg>' : `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" fill="none" aria-hidden="true"><polyline points="${p.map(a => a.map(x => x.toFixed(1)).join(',')).join(' ')}" stroke="rgba(17,17,21,.45)" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${p[p.length - 1][0]}" cy="${p[p.length - 1][1].toFixed(1)}" r="3" fill="#111115"/></svg>`; }
+const m6NoFat = () => !(S.body && S.body.sex && S.body.age) && S.log.some(e => e.sf || e.sf7);
+function m6BodyPage(el, pg) {
+  const mets = msMetrics().filter(x => x.k !== 'w'), g = goal(), noFat = m6NoFat();
+  if (!mets.length && !noFat) { el.innerHTML = m6Bar('Body') + `<h2 class="m6-h">See where<br>the weight goes</h2><p class="m6-s q">Once a week is enough</p><button type="button" class="m6-go">Measure</button><div class="m6-ls b">${m6Lnk('m6Tr', 'What to measure')}</div>`; m6BarOn(el);
+    el.querySelector('.m6-go').addEventListener('click', () => { haptic(); msEnter({ keys: m6BodyKeys() }); }); el.querySelector('#m6Tr').addEventListener('click', () => { haptic(); m6Page(m6Track); }); return; }
+  const from = x => { const P = m6Pts(x), sd = g.sd ? dnum(g.sd) : 0, Q = P.filter(p => p.t >= sd); return Q.length > 1 ? Q : P.slice(-9); };
+  const t0 = Math.min(...mets.map(x => from(x)[0].t)), row = x => { const Q = from(x), v = Q[Q.length - 1].v, d = v - Q[0].v;
+    return `<button type="button" class="m6-m" data-k="${x.k}"><span>${x.k.startsWith('f_') ? x.lab.replace(' fold', '') : x.lab}</span>${m6Spark(Q.slice(-14).map(p => p.v))}<em><b>${v.toFixed(x.dp)}<small> ${x.u}</small></b>${Q.length > 1 ? `<i>${m6Sg(d, x.dp) || '0'}</i>` : ''}</em></button>`; };
+  const A = mets.filter(x => !x.k.startsWith('f_')), F = mets.filter(x => x.k.startsWith('f_'));
+  el.innerHTML = m6Bar('Body', 'Measure now') + `<p class="m6-c r">since ${m6D(t0)}</p>${noFat ? '<button type="button" class="m6-m" id="m6Pf"><span>Body fat</span><em class="q">add sex and age</em></button>' : ''}${A.map(row).join('')}${F.length ? `<p class="m6-c">Folds</p>${F.map(row).join('')}` : ''}<div class="m6-ls">${m6Lnk('m6Tr', 'What to measure')}</div>`;
+  m6BarOn(el, () => msEnter({ keys: m6BodyKeys() }));
+  el.querySelectorAll('.m6-m[data-k]').forEach(b => b.addEventListener('click', () => { haptic(); m6Page(m6Met, b.dataset.k); }));
+  el.querySelector('#m6Tr').addEventListener('click', () => { haptic(); m6Page(m6Track); }); const pf = el.querySelector('#m6Pf'); if (pf) pf.addEventListener('click', () => { haptic(); m6Prof(); });
+}
+function m6Met(el, pg, k) {
+  const x = msMetrics().find(z => z.k === k), g = goal(), m = msS(); if (!x) { el.innerHTML = m6Bar(k === 'fat' ? 'Body fat' : (m6Defs()[k] || {}).lab || '') + '<p class="m6-e">Nothing here yet</p>'; return m6BarOn(el); }
+  const P = m6Pts(x), v = P[P.length - 1].v, sd = g.sd ? dnum(g.sd) : 0, Q = P.filter(p => p.t >= sd), a = (Q.length > 1 ? Q : P)[0], d = v - a.v, lim = k === 'fat' && g.tbf ? g.tbf : null, un = x.u === '%' ? '%' : ' ' + x.u, keys = k === 'fat' ? m6Sites().map(z => 'f_' + z) : [k];
+  let line = P.length < 2 ? 'Measure again next week' : Math.abs(d) < (x.dp ? .05 : .5) ? `Same as ${m6D(a.t)}` : `${Math.abs(d).toFixed(x.dp)}${un} ${d > 0 ? 'more' : 'less'} since ${m6D(a.t)}`, c = 'q';
+  if (lim) { const z = v - lim; line = `${Math.abs(z).toFixed(1)}% ${z > 0 ? 'over' : 'under'} your limit`; if (z > 0) c = 'rd'; }
+  el.innerHTML = m6Bar(x.lab, k !== 'fat' || keys.length ? 'Measure now' : '') + `<div class="m6-n">${m6Num(v, x.u, x.dp)}</div><p class="m6-s ${c}">${line}</p><div class="m6-ch"></div><div class="m6-xx"></div><h3 class="m6-t">History</h3><div class="m6-hs">${P.slice().reverse().map((p, i, R) => { const n = R[i + 1], t = p.t === dnum(todayISO()) ? 'Today' : m6D(p.t) + (new Date(p.t).getFullYear() !== new Date().getFullYear() ? ` ${new Date(p.t).getFullYear()}` : ''); return m6RowH(p.d, t, `<i>${n ? m6Sg(p.v - n.v, x.dp) || '0' : ''}</i><b>${p.v.toFixed(x.dp)}<small> ${x.u}</small></b>`); }).join('')}</div>`;
+  m6BarOn(el, () => msEnter({ keys }));
+  const ch = el.querySelector('.m6-ch'), nm = el.querySelector('.m6-n'), sl = el.querySelector('.m6-s'), draw = mark => m6Chart(ch, { met: x, per: m.per, goal: lim, mark }), cc = draw();
+  if (P.length > 1) { el.querySelector('.m6-xx').innerHTML = m6Axis(cc, m.per); m6PerBind(el, pg.draw); } else ch.classList.add('no');
+  if (cc) m6Scrub(ch, cc, p => { draw(p); nm.innerHTML = m6Num(p.v, x.u, x.dp); sl.className = 'm6-s q'; sl.textContent = m6WD(p.t); }, () => { draw(); nm.innerHTML = m6Num(v, x.u, x.dp); sl.className = 'm6-s ' + c; sl.textContent = line; });
+  el.querySelectorAll('.m6-r').forEach(r => m6Row(r, () => msEnter({ keys, d: r.dataset.d, edit: true }), () => m6Del(r.dataset.d, k === 'fat' ? Object.keys(MS_FOLD).map(z => 'f_' + z) : [k])));
+}
+function m6Track(el, pg) {
+  const m = msS(), on = m6Circ(), f = m6Sites().length, ck = '<svg width="12" height="10" viewBox="0 0 10 8" fill="none" aria-hidden="true"><path d="M1 4.270L3.670 7 9 1" stroke="#111115" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  el.innerHTML = m6Bar('What to measure') + `<div class="m6-f"><span>Folds</span><div class="m6-sg"><button type="button" data-f="3" class="${f === 3 ? 'on' : ''}" aria-pressed="${f === 3}">3 sites</button><button type="button" data-f="7" class="${f === 7 ? 'on' : ''}" aria-pressed="${f === 7}">7 sites</button></div></div><p class="m6-c">With a tape</p>${MS_CIRC.map(([k, l]) => `<button type="button" class="m6-k ${on.includes(k) ? 'on' : ''}" data-k="${k}" aria-pressed="${on.includes(k)}"><span>${l}</span>${on.includes(k) ? ck : ''}</button>`).join('')}`;
+  m6BarOn(el);
+  el.querySelectorAll('.m6-sg button').forEach(b => b.addEventListener('click', () => { haptic(); const n = +b.dataset.f; if (f === n) m.folds = false; else { m.folds = true; m.sites = n; } save(); pg.draw(); }));
+  el.querySelectorAll('.m6-k').forEach(b => b.addEventListener('click', () => { haptic(); const k = b.dataset.k; m.circ = on.includes(k) ? on.filter(x => x !== k) : MS_CIRC.map(x => x[0]).filter(x => x === k || on.includes(x)); save(); pg.draw(); }));
+}
+
+/* ---- the number pad and the ruler ---- */
+const gPad = () => `<div class="gs-pad">${['1', '2', '3', '4', '5', '6', '7', '8', '9', '.', '0', 'del'].map(k => `<button type="button" data-key="${k}" aria-label="${k === 'del' ? 'Delete' : k}">${k === 'del' ? M6BIN : k}</button>`).join('')}</div>`;
+const gKey = (s, k, dp) => { if (k === 'del') return s.slice(0, -1); if (k === '.') return !dp || s.includes('.') ? s : (s || '0') + '.'; if (s.includes('.') && s.split('.')[1].length >= dp) return s; return (s === '0' ? '' : s) + k; };
+function m6Ruler(host, get, set, def) {   // one tick = one step; the middle one is the value; def() — what is entered now
+  const draw = () => { const { dp, lo } = def(), st = 10 ** -dp, H = host.clientHeight, c = H / 2, n = Math.round(get() / st), half = c - 4; let h = '';
+    for (let k = -Math.floor(half / 16); k <= half / 16; k++) { const v = n - k; if (v * st < lo) continue; const big = v % 5 === 0, f = k ? Math.min(1, (half - Math.abs(k) * 16) / 56 + .12) : 1;
+      h += `<i style="top:${(c + k * 16 - 1).toFixed(1)}px;width:${k ? (big ? 42 : 26) : 66}px;opacity:${((k ? (big ? .24 : .12) : 1) * f).toFixed(2)}"></i>`; }
+    host.querySelector('.tk').innerHTML = h; };
+  let D = null;
+  host.addEventListener('pointerdown', e => { if (e.target.closest('button')) return; D = { y: e.clientY, v: get(), l: get(), mv: false }; try { host.setPointerCapture(e.pointerId); } catch (x) {} });
+  host.addEventListener('pointermove', e => { if (!D) return; if (Math.abs(e.clientY - D.y) > 6) D.mv = true; if (!D.mv) return; const { dp, lo, hi } = def(), st = 10 ** -dp, v = Math.min(hi, Math.max(lo, Math.round(D.v / st + (e.clientY - D.y) / 16) * st)); if (Math.abs(v - D.l) > st / 2) { D.l = v; haptic(); set(+v.toFixed(dp)); draw(); } });
+  const up = e => { const d = D; D = null; if (d && !d.mv && e.type === 'pointerup') { const r = host.querySelector('.nv').getBoundingClientRect(); if (e.clientX > r.left - 10 && e.clientY > r.top - 12 && e.clientY < r.bottom + 12) host.dispatchEvent(new CustomEvent('type')); } };
+  host.addEventListener('pointerup', up); host.addEventListener('pointercancel', up);
+  return draw;
+}
+/* enter one thing or a chain: keys, d — the day, full — over the whole tab, edit — an old entry */
+function msEnter({ keys, d = todayISO(), full = false, edit = false, morning = false }) {
+  if (!keys.length) return m6Page(m6Track);
+  { const t = $('#toast'); if (t) t.classList.remove('show'); }   // nothing may lie over the button
+  const DF = m6Defs(), before = m6Snap(), done = new Set(); let i = 0, typing = null, v = 0, touched = false;
+  const def = () => DF[keys[i]], ent = () => S.log.find(e => e.d === d), prev = () => { const L = logSorted().filter(e => e.d < d && def().get(e) > 0); return L[L.length - 1]; };
+  const load = () => { const e = ent(), x = e && def().get(e), p = prev(); v = x > 0 ? x : p ? def().get(p) : def().def; touched = false; typing = !(x > 0) && !p ? '' : null; };
+  load();
+  const html = `<div class="gs-h"></div><div class="gs-r" data-free><div class="tk"></div><button type="button" class="nv" aria-label="Type the number"></button><p class="ls"></p></div>${gPad()}<div class="gs-b"></div>`;
+  let box, close, draw;
+  const plan = () => { if (keys[i] !== 'w' || !full) return null; const f = msPlanFn(goal()), ck = msCheck2(); return f && ck.kind !== 'learn' && ck.kind !== 'empty' ? f(dnum(d)) : null; };
+  const put = x => { v = x; touched = true; num(); };
+  const num = () => { const x = def(), t = typing != null; box.querySelector('.nv').innerHTML = t ? `<b>${typing || '<s>0</s>'}</b><span class="cr"></span><u>${x.u}</u>` : m6Num(v, x.u, x.dp); };
+  const paint = () => {
+    const x = def(), p = prev(), one = keys.length === 1, H = box.querySelector('.gs-h'), left = i === keys.length - 1, today = d === todayISO();
+    box.classList.toggle('typ', typing != null);
+    H.innerHTML = (one ? `<span class="t">${full && morning ? new Date(dnum(d)).toLocaleDateString('en-GB', { weekday: 'long' }) : x.lab}</span>` : `<div class="st">${keys.map((k, j) => `<button type="button" data-j="${j}" class="${j === i ? 'on' : ''}" aria-pressed="${j === i}">${DF[k].lab}</button>`).join('')}</div>`) + (full ? '' : `<button type="button" class="dt">${today ? 'Today' : m6WD(dnum(d))} ${M6DN}</button>`);
+    const on = H.querySelector('.st .on'); if (on) on.parentElement.scrollLeft = Math.max(0, on.offsetLeft - 70);
+    num(); const pd = p ? (keys[i] === 'w' ? (dnum(d) - dnum(p.d) === DAY ? (today ? 'yesterday' : 'day before') : new Date(dnum(p.d)).toLocaleDateString('en-GB', { weekday: 'long' })) : dnum(d) - dnum(p.d) < 11 * DAY ? 'last week' : m6D(dnum(p.d))) : '';
+    if (p && keys[i] === 'w' && dnum(d) - dnum(p.d) > 6 * DAY) box.querySelector('.ls').innerHTML = `${m6D(dnum(p.d))} <span class="mn">${x.get(p).toFixed(x.dp)}</span>`; else box.querySelector('.ls').innerHTML = p ? `${pd} <span class="mn">${x.get(p).toFixed(x.dp)}</span>` : '';
+    const sec = edit ? '<button type="button" class="del">Delete</button>' : morning && !done.size && i === 0 ? '<button type="button" class="no">Not now</button>' : !one ? '<button type="button" class="sk">Skip</button>' : full ? '<button type="button" class="no">Cancel</button>' : '';
+    box.querySelector('.gs-b').innerHTML = `<button type="button" class="ok">${left ? 'Save' : 'Next'}</button>${sec}`;
+    const R = box.querySelector('.gs-r'), old = R.querySelector('.pl'); if (old) old.remove();
+    draw(); const pv = plan(); if (pv != null && typing == null) { const y = R.clientHeight / 2 - Math.round((pv - v) * 10) * 16; if (y > 20 && y < R.clientHeight - 20) R.insertAdjacentHTML('beforeend', `<span class="pl" style="top:${y.toFixed(0)}px"><i></i>plan <span class="mn">${pv.toFixed(1)}</span></span>`); }
+  };
+  const take = () => { const x = def(); if (typing != null) { const n = numIn(typing); if (!(n >= x.lo && n <= x.hi)) return false; v = +n.toFixed(x.dp || 0); } m6Set(d, keys[i], v); done.add(keys[i]); save(); return true; };
+  const end = () => { close(); m6All(); if (!done.size) return; const w = done.has('w') ? DF.w.get(ent() || {}) : null;
+    toast(edit ? 'Saved' : done.size === 1 ? `Saved, ${w != null ? w.toFixed(1) + ' kg' : `${DF[[...done][0]].get(ent()).toFixed(DF[[...done][0]].dp)} ${DF[[...done][0]].u}`}` : `Saved ${done.size} measurements`, { label: 'Undo', fn: () => m6Back(before) }); };
+  const go = j => { i = j; load(); paint(); };
+  const bind = el => { box = el; const R = el.querySelector('.gs-r'); draw = m6Ruler(R, () => v, x => { put(x); const p = R.querySelector('.pl'); if (p) { const pv = plan(); if (pv != null) p.style.top = (R.clientHeight / 2 - Math.round((pv - v) * 10) * 16) + 'px'; } }, def);
+    R.addEventListener('type', () => { haptic(); typing = ''; paint(); });
+    el.addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b || !el.contains(b)) return;
+      if (b.dataset.key) { haptic(); typing = gKey(typing || '', b.dataset.key, def().dp); if (typing.length > 5) typing = typing.slice(0, 5); return num(); }
+      if (b.dataset.j != null) { haptic(); if (touched || typing) take(); return go(+b.dataset.j); }
+      if (b.classList.contains('nv')) { haptic(); if (typing == null) { typing = ''; return paint(); } if (prev() || ent()) { const n = numIn(typing); if (n >= def().lo && n <= def().hi) v = n; typing = null; return paint(); } return; }
+      if (b.classList.contains('dt')) return dates(b);
+      if (b.classList.contains('ok')) { haptic(); if (!take()) { nudge(box.querySelector('.nv')); return; } return i === keys.length - 1 ? end() : go(i + 1); }
+      if (b.classList.contains('sk')) { haptic(); return i === keys.length - 1 ? end() : go(i + 1); }
+      if (b.classList.contains('no')) { haptic(); return close(); }
+      if (b.classList.contains('del')) { close(); return m6Del(d, keys); } }); };
+  const dates = b => { haptic(); const now = dnum(todayISO()), x = def(), it = [0, 1, 2, 3].map(n => { const t = now - n * DAY, e = S.log.find(z => z.d === iso(t)), q = e && x.get(e); return { label: n === 0 ? 'Today' : n === 1 ? 'Yesterday' : m6WD(t), check: d === iso(t), right: q > 0 ? q.toFixed(x.dp) : null, do: () => { d = iso(t); load(); paint(); } }; });
+    it.push({ label: 'Other date', do: () => { const q = document.createElement('input'); q.type = 'date'; q.max = todayISO(); q.value = d; q.className = 'gs-date'; box.append(q); q.addEventListener('change', () => { if (q.value && q.value <= todayISO()) { d = q.value; load(); paint(); } }); q.addEventListener('blur', () => q.remove()); q.focus(); try { q.showPicker(); } catch (e) { q.click(); } } }); menu(b, it); };
+  if (full) {
+    const p = document.createElement('div'); p.className = 'm6-full'; p.innerHTML = html; document.body.append(p); document.body.classList.add('m6-fs'); M6.full = p; bind(p); paint();
+    close = () => { M6.full = null; document.body.classList.remove('m6-fs'); p.classList.remove('show'); setTimeout(() => p.remove(), 320); }; requestAnimationFrame(() => requestAnimationFrame(() => p.classList.add('show')));
+  } else sheet(html, s => { close = () => closeSheet(); bind(s); requestAnimationFrame(paint); paint(); }, 'ps gs gs-e');
+}
+/* ---- schedule, sex and age, import: the same glass panel ---- */
+function msSchedule() {
+  const m = msS(), ORD = [1, 2, 3, 4, 5, 6, 0], L = 'SMTWTFS', NM = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']; let days = [...new Set([...m.days, m.body])], bd = m.body, when = m.when;
+  const row = (id, on) => `<div class="gs-days" id="${id}">${ORD.map(i => `<button type="button" data-v="${i}" aria-label="${NM[i]}" aria-pressed="${on(i)}" class="${on(i) ? 'on' : ''}">${L[i]}</button>`).join('')}</div>`;
+  sheet('<div id="scB"></div><div class="gs-b"><button type="button" class="ok" id="scOk">Save</button></div>', s => {
+    const paint = () => { s.querySelector('#scB').innerHTML = `<div class="gs-h"><span class="t">Weigh in</span><em><b>${days.length}</b> a week</em></div>${row('scD', i => days.includes(i))}<p class="gs-tip">Five is best, one at the weekend. Weight swings by up to a kilo a day.</p><div class="gs-sg" id="scW"><button type="button" data-v="m" class="${when !== 'e' ? 'on' : ''}" aria-pressed="${when !== 'e'}">Morning</button><button type="button" data-v="e" class="${when === 'e' ? 'on' : ''}" aria-pressed="${when === 'e'}">Evening</button></div><div class="gs-h h2"><span class="t">Measure body</span><em>once a week</em></div>${row('scM', i => bd === i)}`; };
+    paint(); s.querySelector('#scB').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; haptic(); const p = b.parentElement.id, v = b.dataset.v;
+      if (p === 'scD') { const i = +v; if (days.includes(i)) { if (days.length > 1 && i !== bd) days = days.filter(x => x !== i); } else days.push(i); } else if (p === 'scM') { bd = +v; if (!days.includes(bd)) days.push(bd); } else when = v; paint(); });
+    s.querySelector('#scOk').addEventListener('click', () => { haptic(); m.days = days; m.body = bd; m.when = when; save(); closeSheet(); m6All(); });
+  }, 'ps gs');
+}
+function m6Prof() {
+  const b = S.body || (S.body = {}); let sex = b.sex || 'm', age = b.age ? String(b.age) : '';
+  sheet(`<div class="gs-h"><span class="t">To count body fat</span></div><p class="gs-tip">The formula needs both. Asked once.</p><div class="gs-l"><span>Sex</span><div class="gs-sg r" id="pfS"><button type="button" data-v="m">Male</button><button type="button" data-v="f">Female</button></div></div><label class="gs-l"><span>Age</span><input id="pfA" inputmode="numeric" maxlength="3" placeholder="0" value="${age}" autocomplete="off"></label><div class="gs-b"><button type="button" class="ok" id="pfOk">Save</button></div>`, s => {
+    const paint = () => s.querySelectorAll('#pfS button').forEach(x => { x.classList.toggle('on', x.dataset.v === sex); x.setAttribute('aria-pressed', x.dataset.v === sex); }); paint();
+    s.querySelector('#pfS').addEventListener('click', e => { const x = e.target.closest('button'); if (x) { haptic(); sex = x.dataset.v; paint(); } });
+    s.querySelector('#pfOk').addEventListener('click', () => { const i = s.querySelector('#pfA'), n = numIn(i.value); if (!(n >= 10 && n <= 110)) { nudge(i); i.focus(); return; } haptic(); b.sex = sex; b.age = Math.round(n); save(); closeSheet(); m6All(); });
+  }, 'ps gs');
+}
 function msImport(txt) {
   let R = txt ? msParse(txt) : null;
-  const sum = () => {
-    if (!R) return `<div class="ms-tip"><b>Paste your table</b>One row per week: workouts, dates, up to five weigh-ins (Mon–Fri), average, change, kcal, phase, then chest, belly, hip, fat and waist. Weeks are counted from the first row.</div>`;
-    const b = R.log.filter(e => e.sf || e.circ).length, g = goal(), mt = R.start.phase && g.type === R.start.phase;
-    return `<div class="ms-imp">
-      <div class="r"><span>Weeks</span><b>${R.weeks}</b></div>
-      <div class="r"><span>Dates</span><b>${shortDate(dnum(R.from))} ${R.from.slice(0, 4)} – ${shortDate(dnum(R.to))} ${R.to.slice(0, 4)}</b></div>
-      <div class="r"><span>Weigh-ins</span><b>${R.log.length}</b></div>
-      <div class="r"><span>Body measurements</span><b>${b}</b></div>
-      ${mt && R.start.w ? `<div class="r"><span>${esc(g.name)} starts</span><b>${shortDate(dnum(R.start.d))} at ${msKg(R.start.w)} kg</b></div>` : ''}
-    </div><div class="ms-tip"><b>Replaces History</b>${S.log.length ? `The ${S.log.length} entries there now go away. You can undo right after.` : 'History is empty now.'}</div>`;
-  };
-  sheet(`<div class="ps-bar"><button type="button" class="ps-c" id="imX" aria-label="Close">${PSI.x}</button><span class="ps-kick ps-ttl">Import</span><button type="button" class="ps-c ps-ok" id="imOk" aria-label="Import" style="margin-left:auto">${PSI.ok}</button></div>
-    ${txt ? '' : '<textarea class="ms-ta" id="imT" placeholder="Paste here" spellcheck="false" autocapitalize="off"></textarea>'}<div id="imS">${sum()}</div>`, s => {
-    const q = id => s.querySelector('#' + id), ok = q('imOk'), upd = () => { q('imS').innerHTML = sum(); ok.disabled = !R || !R.log.length; }; upd();
-    const ta = q('imT'); if (ta) ta.addEventListener('input', () => { R = msParse(ta.value); upd(); });
-    q('imX').addEventListener('click', () => { haptic(); closeSheet(); });
+  sheet(`<div class="gs-h"><span class="t">Import a table</span></div><div id="imS"></div><div class="gs-b"><button type="button" class="ok" id="imOk">Import</button></div>`, s => {
+    const q = id => s.querySelector('#' + id), ok = q('imOk');
+    const paint = () => { const good = R && R.log.length; ok.disabled = !good; ok.textContent = good && S.log.length ? 'Replace' : 'Import';
+      if (!good) { if (!q('imT')) { q('imS').innerHTML = '<textarea class="gs-ta" id="imT" placeholder="Paste here" spellcheck="false" autocapitalize="off"></textarea><p class="gs-tip" id="imP">One row per week: dates, weigh-ins, kcal, phase, then body measurements.</p>';
+        q('imT').addEventListener('input', () => { R = msParse(q('imT').value); if (!(R && R.log.length) && q('imT').value.trim()) { q('imP').textContent = 'No weigh-ins found in this text. One row per week, copied straight from the table.'; q('imP').classList.add('rd'); } paint(); }); } return; }
+      const n = R.log.filter(e => e.sf || e.circ).length, g = goal(), r = (a, b) => `<div class="gs-l"><span>${a}</span><b>${b}</b></div>`;
+      q('imS').innerHTML = r('Weeks', R.weeks) + r('Weigh-ins', R.log.length) + r('Body measurements', n) + `<div class="gs-l"><span>Dates</span><em>${m6D(dnum(R.from))} ${R.from.slice(0, 4)} – ${m6D(dnum(R.to))} ${R.to.slice(0, 4)}</em></div>` + (g.type === R.start.phase && R.start.w ? `<div class="gs-l"><span>${esc(g.name)} starts</span><em>${m6D(dnum(R.start.d))} at ${msKg(R.start.w)} kg</em></div>` : '') + (S.log.length ? `<p class="gs-tip rd">Replaces the ${S.log.length} entries you have now. You can undo right after.</p>` : ''); };
+    paint();
     ok.addEventListener('click', () => { if (!R || !R.log.length) return; haptic();
       const g = goal(), before = { log: S.log, wk: S.wk, gid: g.id, sd: g.sd, sw: g.sw, ms: JSON.parse(JSON.stringify(msS())) };
       S.log = R.log; S.wk = R.wk;
@@ -6881,7 +6919,7 @@ function msImport(txt) {
       save(); closeSheet(); msClosePage(true); if (S.ui.tab !== 'measure') switchTab('measure'); renderHeader(); msRender();
       toast(`${R.log.length} weigh-ins imported`, { label: 'Undo', fn: () => { S.log = before.log; S.wk = before.wk; const gg = S.goals.find(x => x.id === before.gid); if (gg) { gg.sd = before.sd; gg.sw = before.sw; } S.ms = before.ms; save(); renderHeader(); msRender(); } });
     });
-  }, 'ps');
+  }, 'ps gs');
 }
 /* a link with the table packed into the hash (#import=…) opens the import with it; the hash never leaves the phone */
 async function msHashImport() {
@@ -6896,6 +6934,8 @@ async function msHashImport() {
 syncTabs(); renderAll(false); $('#planName').textContent = plan().name;
 setTimeout(ndbAuto, 1200);
 msHashImport(); addEventListener('hashchange', msHashImport);
+m6Dot(); if (S.ui.tab === 'measure') setTimeout(m6Morning, 500);
+document.addEventListener('visibilitychange', () => { if (document.hidden) return; m6Dot(); if (S.ui.tab === 'measure') { msRender(); m6Morning(); } });
 if (!RM) document.querySelectorAll('.plan > *, .tabsec:not([hidden]) > .list-head, .tabsec:not([hidden]) .list > *').forEach((el, i) => el.animate(
   [{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { duration: 520, delay: Math.min(i, 14) * 28, easing: SPRING, fill: 'backwards' }));
 })();
