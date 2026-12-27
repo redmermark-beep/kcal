@@ -2769,6 +2769,18 @@ html body.tab-measure #app header.plan .title-row #msHistTop.m6-top{display:flex
 html body.tab-measure #app header.plan .title-row #msHistTop.m6-top.on{width:auto;height:36px;padding:0 14px!important;margin:-8px -10px -8px auto!important;border-radius:18px;background:#1f1f22;color:#fff;font:510 15px/20px var(--sans);letter-spacing:-.15px}
 html body.tab-measure #msHistTop[hidden]{display:none!important}
 .tab.due::after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-17px 0 0 9px;border-radius:4px;background:#2669ed;box-shadow:0 0 0 2px rgba(255,255,255,.9)}
+/* the weight in one tile: blue when short of the plan, red when past it, grey when fine */
+.m6-cd{position:relative;display:block;width:calc(100% - 32px);height:288px;margin:-5px 16px 0;border-radius:20px;overflow:hidden;background:rgba(118,118,128,.12);text-align:left;touch-action:pan-y;-webkit-user-select:none;user-select:none;cursor:pointer;transition:background .3s}
+.m6{--k:#111115;--k2:rgba(60,60,67,.78)}.m6-cd.bl{background:rgba(38,105,237,.12);--k:#2669ed;--k2:#2669ed}.m6-cd.rd{background:rgba(208,44,42,.12);--k:#d02c2a;--k2:#d02c2a}
+.m6-cd>*{position:absolute}.m6-cd .lb{left:10px;top:10px;font:590 12px/16px var(--sans);letter-spacing:0;color:var(--k);display:flex;align-items:center;gap:5px}.m6-cd .lb svg{width:5px;height:9px;opacity:.6}.m6-cd .lb svg path{stroke:currentColor;stroke-width:2}
+.m6 .m6-cd .pr{right:10px;top:10px;display:flex;align-items:center;gap:5px;font:400 12px/16px var(--sans);letter-spacing:0;color:var(--k2)}.m6-cd .pr::after{content:"";position:absolute;inset:-14px -10px}
+.m6-cd .nm{left:8px;top:34px;white-space:nowrap;display:flex;align-items:baseline;color:var(--k)}.m6-cd .nm b{font:600 48px/48px var(--mono);letter-spacing:-2.4px}.m6-cd .nm b i{font-style:normal;font-size:30px;letter-spacing:-1.5px}.m6-cd .nm u{font:510 15px/20px var(--sans);letter-spacing:0;text-decoration:none;color:var(--k2);margin-left:6px}
+.m6-cd .st{left:10px;right:10px;top:88px;margin:0;font:400 13px/18px var(--sans);letter-spacing:0;color:var(--k2)}
+.m6-cd .cv{inset:0;pointer-events:none}.m6-cd .cv svg{position:absolute;left:0;top:0}.m6-cd .cv span{position:absolute;white-space:nowrap;font:400 12px/16px var(--sans);letter-spacing:0;color:var(--k2)}.m6-cd .cv .to{font:590 13px/18px var(--mono);color:var(--k);transform:translateX(-50%)}.m6-cd .cv .dt{transform:translateX(-50%)}
+.m6 .m6-a,.m6 .m6-i{margin-top:16px}
+.m6-hd{display:flex;align-items:center;height:20px;margin:24px 26px 11px}.m6-hd button{position:relative}.m6-hd .o{display:flex;align-items:center;gap:8px}.m6-hd .o svg{margin-top:1px}.m6-hd .a{margin-left:auto;width:20px;height:20px}.m6-hd button::after{content:"";position:absolute;inset:-12px}
+#m6First{grid-template-columns:auto 0 1fr!important}.m6 .m6-m{white-space:nowrap;display:grid;grid-template-columns:1fr 76px 1fr;align-items:center;gap:8px;width:100%;height:54px;padding:0 26px;text-align:left}.m6 .m6-c{margin-top:18px}
+.sheet.gs .m6-l{display:flex;gap:10px;align-items:center;width:100%;height:52px;text-align:left}
 /* pages */
 .m6-pg{position:fixed;inset:0;z-index:28;background:#f6f6fa;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;transform:translateX(100%);transition:transform .42s var(--spring)}.m6-pg.show{transform:none}
 .m6-pg .in{max-width:430px;margin:0 auto;padding:calc(var(--sat,env(safe-area-inset-top,0px)) + 4px) 0 120px;min-height:100%;box-sizing:border-box}
@@ -6262,7 +6274,7 @@ function msParse(txt) {
 }
 /* ================= Measure (26 Dec, canvas «Measure · финал», rows 16–19) =================
    One question per screen: the weight, how it goes against the plan, what to do. Everything else is one level down:
-   Body (every other measurement), History, Schedule. Entering anything is the same ruler: full screen on a weigh-in morning, a glass panel otherwise. */
+   the weight tile opens History, Body has every other measurement under it, «···» — what to measure and the schedule. Entering anything is the same ruler: full screen on a weigh-in morning, a glass panel otherwise. */
 const M6 = { pages: [], scrub: null };
 const m6Num = (v, u, dp = 1) => { const [a, b] = v.toFixed(dp).split('.'); return `<b>${a}${b != null ? `<i>.${b}</i>` : ''}</b><u>${u}</u>`; };
 const m6Sg = (v, dp = 1) => { const x = +v.toFixed(dp); return (x > 0 ? '+' : x < 0 ? '−' : '') + Math.abs(x).toFixed(dp); };
@@ -6334,6 +6346,37 @@ function m6Chart(el, o) {                    // o = { met, per, goal, mark }
   el.innerHTML = h;
   return { X, t0, t1, pts, now, W, pf, x1, lv, side: L[2] };
 }
+/* the weight tile's chart: your line up to today, then the way the plan leads FROM your weight — it starts at the dot, so it can never hang out of reach (27 Dec).
+   Holding a weight is the exception: there the band lies on the target all along. */
+function m6Way(g, v, t) {                     // planned weight on a later day, counted from weight v on day t; the target rounds it off softly
+  const r = g.rate || 0, tw = g.tw; if (!r) return tw ? () => tw : null; if (tw && (r > 0 ? v >= tw : v <= tw)) return () => tw;
+  const raw = x => { const y = v + r * (x - t) / (7 * DAY); return !tw ? y : r > 0 ? Math.min(y, tw) : Math.max(y, tw); };
+  return x => { let a = 0; for (let k = -3; k <= 3; k++) a += raw(Math.max(t, x + k * 2 * DAY)); return a / 7 - (x - t < 6 * DAY ? (() => { let b = 0; for (let k = -3; k <= 3; k++) b += raw(Math.max(t, t + k * 2 * DAY)); return (b / 7 - v) * (1 - (x - t) / (6 * DAY)); })() : 0); };
+}
+function m6Wt(el, o) {                        // o = { per, mark, c } — c: '' fine, 'bl' short, 'rd' past
+  const W = el.clientWidth || 344, H = 288, T0 = 146, B0 = 226, now = dnum(todayISO()), span = M6PER[o.per][1], g = goal(), sg = S.ui.msSm ?? 4;
+  const all = m6Pts(m6Defs().w), pts = all.filter(p => !span || p.t >= now - span * DAY), ink = o.c === 'bl' ? MS_BLUE : o.c === 'rd' ? MS_RED : '#111115';
+  if (!pts.length) { el.innerHTML = `<span style="left:10px;top:150px">No weigh-ins ${M6PER[o.per][2]}</span>`; return null; }
+  const lt = pts[pts.length - 1].t, line = sg > 0 ? msSmooth(all, pts[0].t, lt, sg) : pts, lv = line[line.length - 1].v, t0 = Math.min(pts[0].t, lt - 13 * DAY);
+  const way = now - lt > 14 * DAY ? null : m6Way(g, lv, lt), flat = !g.rate, ahead = Math.max(14, Math.min(120, Math.round((lt - t0) / DAY * .42))) * DAY, te = lt + ahead;
+  const xe = way ? W - 44 : W - 24, tx = way ? te : lt, X = t => -2 + (xe + 2) * (t - t0) / (tx - t0 || 1), end = way ? way(te) : null;
+  const vs = line.map(p => p.v).concat(way ? [end] : [], o.mark ? [o.mark.v] : []); let lo = Math.min(...vs), hi = Math.max(...vs); if (hi - lo < 1.6) { const c = (hi + lo) / 2; lo = c - .8; hi = c + .8; }
+  const Y = v => B0 - (v - lo) / (hi - lo) * (B0 - T0), f = x => x.toFixed(1); let s = '', h = '';
+  if (way) {
+    const a = flat ? -30 : X(lt), b = W + 30, N = 36, C = Array.from({ length: N + 1 }, (_, i) => { const x = a + (b - a) * i / N, t = t0 + (x + 2) / (xe + 2) * (tx - t0), u = i / N; return [x, Y(way(t)), flat ? Math.max(11, msLaneW() / (hi - lo) * (B0 - T0)) : 3 + 16 * Math.sin(Math.min(1, u * 1.7) * Math.PI / 2)]; });
+    s += `<path d="M${C.map(([x, y, w]) => `${f(x)} ${f(y - w)}`).join('L')}L${C.slice().reverse().map(([x, y, w]) => `${f(x)} ${f(y + w)}`).join('L')}Z" fill="${ink}" fill-opacity="${o.c ? .2 : .1}"/>`;
+    if (!o.mark) h += `<span class="to" style="left:${f(xe)}px;top:${(Y(end) - 9).toFixed(0)}px">${end.toFixed(1)}</span>${flat ? '' : `<span class="dt" style="left:${f(xe)}px;top:262px">${m6D(te)}</span>`}`;
+  }
+  s += `<polyline points="${line.map(p => `${f(X(p.t))},${f(Y(p.v))}`).join(' ')}" stroke="${ink}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`;
+  const dot = (x, y) => `<circle cx="${f(x)}" cy="${f(y)}" r="7.500" fill="#fff"/><circle cx="${f(x)}" cy="${f(y)}" r="5" fill="${ink}"/>`;
+  if (o.mark) { const x = f(X(o.mark.t)); s += `<line x1="${x}" x2="${x}" y1="116" y2="254" stroke="${ink}" stroke-opacity=".3"/>` + dot(X(o.mark.t), Y(o.mark.v)); } else s += dot(X(lt), Y(lv));
+  const days = (lt - t0) / DAY, d = new Date(t0), stop = way && !flat ? xe - 76 : W - 40; let last = -99;
+  const put = (t, l) => { const x = X(t); if (x >= 10 && x < stop && x - last > 44) { h += `<span style="left:${x.toFixed(0)}px;top:262px">${l}</span>`; last = x; } };
+  if (days > 400) for (let y = d.getFullYear() + 1; y <= new Date(tx).getFullYear(); y++) put(new Date(y, 0, 1).getTime(), y);
+  else for (let k = 1; k < 20; k++) { const t = new Date(d.getFullYear(), d.getMonth() + k, 1).getTime(); if (t > tx) break; put(t, MS_MON[new Date(t).getMonth()]); }
+  el.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" fill="none" aria-hidden="true">${s}</svg>${h}`;
+  return { X, pts };
+}
 function m6Months(c) {                       // month names under the chart, years when it is long
   if (!c) return ''; const { X, t0, now, W } = c, days = (now - t0) / DAY, d = new Date(t0), out = []; let last = -99;
   const put = (t, l) => { const x = X(t); if (x >= 20 && x < W - 116 && x - last > 44) { out.push(`<span style="left:${x.toFixed(0)}px">${l}</span>`); last = x; } };
@@ -6358,7 +6401,7 @@ function m6Scrub(el, c, on, off) {
 function m6State() {                         // the words and the action for today
   const m = msS(), g = goal(), ck = msCheck2(), L = msWLog(), now = dnum(todayISO()); if (!L.length) return { kind: 'empty', ck };
   const last = L[L.length - 1], lt = dnum(last.d), sg = S.ui.msSm ?? 4, sm = sg > 0 ? msSmooth(L.map(e => ({ t: dnum(e.d), v: e.w })), lt, lt, sg) : [], v = sm.length ? sm[0].v : last.w;
-  const st = m.chk && m.chk.d === ck.d ? m.chk : {}, pf = ck.kind === 'learn' ? null : msPlanFn(g), pl = pf ? pf(lt) : null, df = pl == null ? 0 : v - pl, LW = msLaneW(), kc = x => `<span class="mn">${x}</span>`;
+  const st = m.chk && m.chk.d === ck.d ? m.chk : {}, pl = ck.kind !== 'learn' && !g.rate && g.tw ? g.tw : null, df = pl == null ? 0 : v - pl, LW = msLaneW(), kc = x => `<span class="mn">${x}</span>`;
   const idle = (a, b = '') => `<div class="m6-i"><span>${a}</span><em>${b}</em></div>`, nx = m6WD(ck.next), next = idle('Next check', nx);
   const act = (a, b, btn) => `<div class="m6-a"><div><span>${a}</span><small>${b}</small></div>${btn}</div>`;
   const out = (line, c, a) => ({ kind: ck.kind, v, line, c, act: a, ck });
@@ -6370,9 +6413,9 @@ function m6State() {                         // the words and the action for tod
   let line, c = '';
   if (ck.kind === 'big') { line = `Big ${ck.last < 0 ? 'drop' : 'jump'} this week, often it’s water`; c = 'q'; }
   else if (wrong) { line = r > 0 ? 'Losing instead of gaining' : 'Gaining instead of losing'; c = more ? 'bl' : 'rd'; }
-  else if (off) { line = `${msNw(Math.abs(df).toFixed(1) + ' kg')} ${df < 0 ? 'below' : 'above'} the plan`; c = df < 0 ? 'bl' : 'rd'; }
-  else if (ck.kind === 'adj' && st.act !== 'apply') { line = !r ? (ck.rate > 0 ? 'Slowly gaining' : 'Slowly losing') : `${r > 0 ? 'Gaining' : 'Losing'} ${Math.abs(ck.rate) < Math.abs(r) ? 'slower' : 'faster'} than the plan`; c = more ? 'bl' : 'rd'; }
-  else line = r ? 'On the plan' : 'Holding steady';
+  else if (off) { line = `${msNw(Math.abs(df).toFixed(1) + ' kg')} ${df < 0 ? 'below' : 'above'} your ${kc(tw)}`; c = df < 0 ? 'bl' : 'rd'; }
+  else if (ck.kind === 'adj' && st.act !== 'apply') { line = !r ? (ck.rate > 0 ? 'Slowly gaining' : 'Slowly losing') : `${r > 0 ? 'Gaining' : 'Losing'} ${kc(msG(ck.rate))} g a week, plan ${kc(msG(r))}`; c = more ? 'bl' : 'rd'; }
+  else line = !r ? 'Holding steady' : st.act === 'apply' ? 'New plan from today’s weight' : `${r > 0 ? 'Gaining' : 'Losing'} ${kc(msG(ck.rate))} g a week, on plan`;
   if (st.act === 'apply') return out(line, c, idle(`Now ${kc(r0(g.k))} a day`, `was ${st.was}`));
   if (ck.kind === 'big') return out(line, c, idle('Food stays the same', `next check ${nx}`));
   if (ck.fresh && !st.ans) return out(line, c, act(`Did you eat ${kc(r0(g.k))} a day?`, 'last week, roughly', '<button type="button" class="n" data-a="n">No</button><button type="button" class="p" data-a="y">Yes</button>'));
@@ -6383,7 +6426,7 @@ function m6State() {                         // the words and the action for tod
 function msRender() {
   const sec = $('#secMeasure'); if (!sec) return;
   let root = $('#msr'); if (!root) { root = document.createElement('div'); root.id = 'msr'; sec.appendChild(root); }
-  const m = msS(), q = m6State(), mets = msMetrics().filter(x => x.k !== 'w'), wk = msWeeks(), n = msWLog().length; if (!M6PER[m.per]) m.per = 'q';
+  const m = msS(), q = m6State(); if (!M6PER[m.per]) m.per = 'q';
   // + at the right of the title; on a weigh-in day it is a black «Weigh in» until that is done
   const top = $('#msHistTop'), need = m6Need(); if (top) { top.className = 'm6-top' + (need ? ' on' : ''); top.innerHTML = need ? (need === 'w' ? 'Weigh in' : 'Measure') : M6PL; top.setAttribute('aria-label', need === 'b' ? 'Measure body' : 'Weigh in'); top.hidden = q.kind === 'empty';
     if (!top._b) { top._b = 1; top.addEventListener('click', () => { haptic(); const nd = m6Need(); if (nd === 'b') msEnter({ keys: m6BodyKeys() }); else msEnter({ keys: ['w'] }); }); } }
@@ -6394,17 +6437,15 @@ function msRender() {
     $('#m6Go').addEventListener('click', () => { haptic(); msEnter({ keys: ['w'], full: true }); }); $('#m6Imp').addEventListener('click', () => { haptic(); msImport(); }); $('#m6Sch').addEventListener('click', () => { haptic(); msSchedule(); });
     return;
   }
-  const lastV = x => { const p = m6Pts(x); return p[p.length - 1].v; }, two = [...mets.filter(x => x.k === 'fat'), ...mets.filter(x => x.k !== 'fat')].slice(0, 2);
-  const bt = two.length ? two.map(x => `${x.k === 'fat' ? 'fat' : x.lab.toLowerCase()} <b>${+lastV(x).toFixed(x.dp)}</b>${x.u === '%' ? '%' : ' ' + x.u}`).join(' · ') : 'not measured';
-  const a = wk[wk.length - 1], b = wk[wk.length - 2], tw = a && a.t === wkStart(dnum(todayISO()));
-  const ht = tw && b ? `<b>${msGs(a.avg - b.avg)}</b> g this week` : `<b>${n}</b> ${n === 1 ? 'weigh-in' : 'weigh-ins'}`;
-  root.innerHTML = `<div class="m6"><div class="m6-n" id="m6N">${m6Num(q.v, 'kg')}</div><p class="m6-s ${q.c}" id="m6S">${q.line}</p><div class="m6-ch" id="m6C"></div><div id="m6X"></div>${q.act}
-    <div class="m6-ls">${m6Lnk('m6Body', 'Body', bt)}${m6Lnk('m6His', 'History', ht)}${m6Lnk('m6Sch', 'Schedule', days)}</div></div>`;
-  const met = m6Defs().w, el = $('#m6C');
-  const draw = mark => m6Chart(el, { met, per: m.per, mark }), c = draw(); $('#m6X').innerHTML = m6Axis(c, m.per); m6PerBind(root, msRender);
-  if (c) m6Scrub(el, c, p => { draw(p); const v = c.pf ? c.pf(p.t) : null; $('#m6N').innerHTML = m6Num(p.v, 'kg'); const s = $('#m6S'); s.className = 'm6-s q'; s.innerHTML = `${m6WD(p.t)}${v != null && p.t >= (goal().sd ? dnum(goal().sd) : 0) ? `, plan <span class="mn">${v.toFixed(1)}</span>` : ''}`; },
-    () => { draw(); $('#m6N').innerHTML = m6Num(q.v, 'kg'); const s = $('#m6S'); s.className = 'm6-s ' + q.c; s.innerHTML = q.line; });
-  $('#m6Body').addEventListener('click', () => { haptic(); m6Page(m6BodyPage); }); $('#m6His').addEventListener('click', () => { haptic(); m6Page(m6Hist); }); $('#m6Sch').addEventListener('click', () => { haptic(); msSchedule(); });
+  const tc = q.c === 'bl' || q.c === 'rd' ? q.c : '', noFat = m6NoFat(), B = m6Rows(), dots = '<svg width="17" height="4" viewBox="0 0 17 4" fill="currentColor" aria-hidden="true"><circle cx="1.500" cy="2" r="1.500"/><circle cx="8.500" cy="2" r="1.500"/><circle cx="15.500" cy="2" r="1.500"/></svg>';
+  root.innerHTML = `<div class="m6"><div class="m6-cd ${tc}" id="m6Cd" role="button" tabindex="0" aria-label="Weight history"><div class="cv" id="m6C"></div><span class="lb">WEIGHT ${M6CH}</span><div class="nm" id="m6N">${m6Num(q.v, 'kg')}</div><p class="st" id="m6S">${q.line}</p><button type="button" class="pr" data-per aria-label="Period: ${M6PER[m.per][0]}">${M6PER[m.per][0]} ${M6DN}</button></div>${q.act}
+    <div class="m6-hd"><button type="button" class="o" id="m6More" aria-label="Body, more">Body ${dots}</button><button type="button" class="a" id="m6Add" aria-label="Measure body">${M6PL}</button></div>${noFat ? '<button type="button" class="m6-m" id="m6Pf"><span>Body fat</span><em class="q">add sex and age</em></button>' : ''}${B || (noFat ? '' : '<button type="button" class="m6-m" id="m6First"><span>Waist, arm, folds</span><em class="q">not measured yet</em></button>')}</div>`;
+  const el = $('#m6C'), cd = $('#m6Cd'), draw = mark => m6Wt(el, { per: m.per, mark, c: tc }), c = draw(); m6PerBind(root, msRender); cd.querySelector('.pr').addEventListener('click', e => e.stopPropagation()); let sc = 0;
+  m6Scrub(cd, c, p => { sc = 1; draw(p); $('#m6N').innerHTML = m6Num(p.v, 'kg'); $('#m6S').innerHTML = m6WD(p.t); }, () => { draw(); $('#m6N').innerHTML = m6Num(q.v, 'kg'); $('#m6S').innerHTML = q.line; setTimeout(() => { sc = 0; }, 60); });
+  const hist = () => { if (sc) return; haptic(); m6Page(m6Hist); }; cd.addEventListener('click', hist); cd.addEventListener('keydown', e => { if (e.target === cd && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); hist(); } });
+  $('#m6Add').addEventListener('click', () => { haptic(); msEnter({ keys: m6BodyKeys() }); }); if ($('#m6First')) $('#m6First').addEventListener('click', () => { haptic(); msEnter({ keys: m6BodyKeys() }); }); if ($('#m6Pf')) $('#m6Pf').addEventListener('click', () => { haptic(); m6Prof(); });
+  root.querySelectorAll('.m6-m[data-k]').forEach(b => b.addEventListener('click', () => { haptic(); m6Page(m6Met, b.dataset.k); }));
+  $('#m6More').addEventListener('click', () => { haptic(); sheet(`${m6Lnk('m6Tr', 'What to measure')}${m6Lnk('m6Sch', 'Schedule', days)}`, s => { s.querySelector('#m6Tr').addEventListener('click', () => { haptic(); closeSheet(); m6Page(m6Track); }); s.querySelector('#m6Sch').addEventListener('click', () => { haptic(); closeSheet(); setTimeout(msSchedule, RM ? 0 : 320); }); }, 'ps gs'); });
   root.querySelectorAll('.m6-a [data-a]').forEach(x => x.addEventListener('click', () => { haptic(); const a = x.dataset.a, g = goal(), d = q.ck.d;
     if (a === 'goal') return goalMenu();
     if (a === 'y' || a === 'n') { m.chk = { d, ans: a, k: r0(g.k) }; save(); return msRender(); }
@@ -6461,18 +6502,12 @@ function m6Hist(el, pg) {
 function m6Spark(V) { const W = 76, H = 22, lo = Math.min(...V), k = Math.max(...V) - lo || 1, p = V.map((v, i) => [3 + (W - 6) * i / (V.length - 1), 3 + (H - 6) * (1 - (v - lo) / k)]);
   return V.length < 2 ? '<svg width="76" height="22"></svg>' : `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" fill="none" aria-hidden="true"><polyline points="${p.map(a => a.map(x => x.toFixed(1)).join(',')).join(' ')}" stroke="rgba(17,17,21,.45)" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${p[p.length - 1][0]}" cy="${p[p.length - 1][1].toFixed(1)}" r="3" fill="#111115"/></svg>`; }
 const m6NoFat = () => !(S.body && S.body.sex && S.body.age) && S.log.some(e => e.sf || e.sf7);
-function m6BodyPage(el, pg) {
-  const mets = msMetrics().filter(x => x.k !== 'w'), g = goal(), noFat = m6NoFat();
-  if (!mets.length && !noFat) { el.innerHTML = m6Bar('Body') + `<h2 class="m6-h">See where<br>the weight goes</h2><p class="m6-s q">Once a week is enough</p><button type="button" class="m6-go">Measure</button><div class="m6-ls b">${m6Lnk('m6Tr', 'What to measure')}</div>`; m6BarOn(el);
-    el.querySelector('.m6-go').addEventListener('click', () => { haptic(); msEnter({ keys: m6BodyKeys() }); }); el.querySelector('#m6Tr').addEventListener('click', () => { haptic(); m6Page(m6Track); }); return; }
-  const from = x => { const P = m6Pts(x), sd = g.sd ? dnum(g.sd) : 0, Q = P.filter(p => p.t >= sd); return Q.length > 1 ? Q : P.slice(-9); };
-  const t0 = Math.min(...mets.map(x => from(x)[0].t)), row = x => { const Q = from(x), v = Q[Q.length - 1].v, d = v - Q[0].v;
+function m6Rows() {                           // every body measurement: name, its line, the value and the change since the plan's start
+  const mets = msMetrics().filter(x => x.k !== 'w'), g = goal(), from = x => { const P = m6Pts(x), sd = g.sd ? dnum(g.sd) : 0, Q = P.filter(p => p.t >= sd); return Q.length > 1 ? Q : P.slice(-9); };
+  const row = x => { const Q = from(x), v = Q[Q.length - 1].v, d = v - Q[0].v;
     return `<button type="button" class="m6-m" data-k="${x.k}"><span>${x.k.startsWith('f_') ? x.lab.replace(' fold', '') : x.lab}</span>${m6Spark(Q.slice(-14).map(p => p.v))}<em><b>${v.toFixed(x.dp)}<small> ${x.u}</small></b>${Q.length > 1 ? `<i>${m6Sg(d, x.dp) || '0'}</i>` : ''}</em></button>`; };
   const A = mets.filter(x => !x.k.startsWith('f_')), F = mets.filter(x => x.k.startsWith('f_'));
-  el.innerHTML = m6Bar('Body', 'Measure now') + `<p class="m6-c r">since ${m6D(t0)}</p>${noFat ? '<button type="button" class="m6-m" id="m6Pf"><span>Body fat</span><em class="q">add sex and age</em></button>' : ''}${A.map(row).join('')}${F.length ? `<p class="m6-c">Folds</p>${F.map(row).join('')}` : ''}<div class="m6-ls">${m6Lnk('m6Tr', 'What to measure')}</div>`;
-  m6BarOn(el, () => msEnter({ keys: m6BodyKeys() }));
-  el.querySelectorAll('.m6-m[data-k]').forEach(b => b.addEventListener('click', () => { haptic(); m6Page(m6Met, b.dataset.k); }));
-  el.querySelector('#m6Tr').addEventListener('click', () => { haptic(); m6Page(m6Track); }); const pf = el.querySelector('#m6Pf'); if (pf) pf.addEventListener('click', () => { haptic(); m6Prof(); });
+  return A.map(row).join('') + (F.length ? `<p class="m6-c">Folds</p>${F.map(row).join('')}` : '');
 }
 function m6Met(el, pg, k) {
   const x = msMetrics().find(z => z.k === k), g = goal(), m = msS(); if (!x) { el.innerHTML = m6Bar(k === 'fat' ? 'Body fat' : (m6Defs()[k] || {}).lab || '') + '<p class="m6-e">Nothing here yet</p>'; return m6BarOn(el); }
@@ -6519,7 +6554,7 @@ function msEnter({ keys, d = todayISO(), full = false, edit = false, morning = f
   load();
   const html = `<div class="gs-h"></div><div class="gs-r" data-free><div class="tk"></div><button type="button" class="nv" aria-label="Type the number"></button><p class="ls"></p></div>${gPad()}<div class="gs-b"></div>`;
   let box, close, draw;
-  const plan = () => { if (keys[i] !== 'w' || !full) return null; const f = msPlanFn(goal()), ck = msCheck2(); return f && ck.kind !== 'learn' && ck.kind !== 'empty' ? f(dnum(d)) : null; };
+  const plan = () => { if (keys[i] !== 'w' || !full) return null; const g = goal(); return !g.rate && g.tw ? g.tw : null; };
   const put = x => { v = x; touched = true; num(); };
   const num = () => { const x = def(), t = typing != null; box.querySelector('.nv').innerHTML = t ? `<b>${typing || '<s>0</s>'}</b><span class="cr"></span><u>${x.u}</u>` : m6Num(v, x.u, x.dp); };
   const paint = () => {
